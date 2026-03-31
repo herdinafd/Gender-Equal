@@ -1,0 +1,173 @@
+/* === DASHBOARD PAGE STYLE === */
+/* === HERO SECTION (Gender Equality 1) === */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 100px;
+  background-color: #fdf9fb;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.hero-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.text-content {
+  flex: 1;
+  min-width: 300px;
+  max-width: 500px;
+}
+
+.text-content h2 {
+  color: #6c6e6ee1;
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  line-height: 1.3;
+}
+
+.text-content p {
+  color: #555;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.read-more-btn {
+  background: #d11b6c;
+  color: white;
+  padding: 0.8rem 1.8rem;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.read-more-btn:hover {
+  background-color: #2196f3;
+  transform: translateY(-2px);
+}
+
+.hero-img-container {
+  flex: 1;
+  max-width: 550px;
+  text-align: center;
+}
+
+.hero-illustration {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* === HIGHLIGHT SECTION (Gender Equality 2) === */
+.highlight-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 100px;
+  background: #fdf9fb;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.highlight-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.highlight-img-container {
+  flex: 1;
+  max-width: 550px;
+  text-align: center;
+}
+
+.highlight-illustration {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.highlight-text-container {
+  flex: 1;
+  min-width: 300px;
+  max-width: 500px;
+}
+
+.highlight-title {
+  font-size: 2.5rem;
+  color: #222121;
+  margin-bottom: 1.5rem;
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+.bold-text {
+  color: #2196f3;
+}
+
+.button-group-highlight {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0.9rem 1.6rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #2196f3;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(209, 27, 108, 0.3);
+}
+
+.btn-action:hover {
+  background-color: #a81555;
+  transform: translateY(-2px);
+}
+
+.btn-icon {
+  width: 24px;
+  height: 24px;
+}
+
+@media screen and (max-width: 768px) {
+  .hero-section,
+  .highlight-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 20px;
+  }
+
+  .text-content p,
+  .highlight-title {
+    text-align: center;
+  }
+
+  .button-group-highlight {
+    align-items: center;
+  }
+
+  .main-header {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+}

@@ -1,0 +1,224 @@
+/* ========== LAYOUT UTAMA ========== */
+.kontainer-pembayaran {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 40px;
+  font-family: "Poppins", sans-serif;
+  background-color: #f9f9f9;
+}
+
+.header-pembayaran {
+  margin-bottom: 30px;
+}
+
+.judul-utama {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.breadcrumb {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+/* Form Pembayaran */
+.layout-form-pembayaran {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* ===== KOLOM KIRI ===== */
+.kolom-pembayaran.kiri {
+  flex: 1;
+  min-width: 300px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Judul Section */
+.judul-bagian {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Input & Checkbox */
+.grup-input {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.grup-input label {
+  margin-bottom: 5px;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.grup-input input[type="text"],
+.grup-input input[type="email"],
+.grup-input input[type="tel"] {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+.grup-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.grup-checkbox input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+}
+
+/* Metode Pembayaran */
+.bagian-metode-pembayaran .grid-metode-pembayaran {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.kartu-metode {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  background-color: #fafafa;
+}
+
+.kartu-metode:hover {
+  border-color: #2196f3;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.kartu-metode.terpilih {
+  border-color: #2196f3;
+  background-color: #e3f2fd;
+}
+
+.logo-metode {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.nama-metode {
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.info-keamanan {
+  font-size: 0.8rem;
+  color: #555;
+}
+
+/* Tombol Lanjutkan */
+.tombol-lanjutkan {
+  width: 100%;
+  padding: 12px;
+  background-color: #2196f3;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.tombol-lanjutkan:disabled {
+  background-color: #90caf9;
+  cursor: not-allowed;
+}
+
+.tombol-lanjutkan:hover:not(:disabled) {
+  background-color: #1976d2;
+}
+
+/* ===== KOLOM KANAN ===== */
+.kolom-pembayaran.kanan {
+  flex: 0.4;
+  min-width: 250px;
+}
+
+.bagian-ringkasan-donasi {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.detail-ringkasan {
+  margin-top: 10px;
+}
+
+.item-ringkasan {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.item-ringkasan.total {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.total-label {
+  font-size: 1rem;
+}
+
+.total-nilai {
+  font-size: 1rem;
+  color: #2196f3;
+}
+
+.pemisah {
+  height: 1px;
+  background-color: #ddd;
+  margin: 10px 0;
+}
+
+/* Kotak Dampak */
+.kotak-dampak {
+  margin-top: 15px;
+  padding: 15px;
+  background-color: #fff3e0;
+  border-left: 4px solid #ff9800;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #5d4037;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .layout-form-pembayaran {
+    flex-direction: column;
+  }
+
+  .kolom-pembayaran.kiri,
+  .kolom-pembayaran.kanan {
+    width: 100%;
+  }
+
+  .grid-metode-pembayaran {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+}

@@ -1,0 +1,165 @@
+/* ========== HALAMAN PROGRAM ========== */
+.program-page {
+  padding: 100px 8%;
+  text-align: center;
+  background: linear-gradient(
+    rgba(233, 30, 99, 0.2),
+    rgba(33, 150, 243, 0.2)
+  );
+  min-height: 100vh;
+  font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  animation: fadeIn 1s ease-out;
+}
+
+/* === JUDUL DAN SUBJUDUL === */
+.page-title {
+  color: #e91e63; /* Warna utama: pink keunguan */
+  font-size: 2.6em;
+  font-weight: bold;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+.page-subtitle {
+  color: #444;
+  font-size: 1.15em;
+  font-weight: bold;
+  margin-bottom: 50px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* === GRID PROGRAM === */
+.program-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 35px;
+  justify-content: center;
+  align-items: stretch;
+  width: 100%;
+}
+
+/* === CARD PROGRAM === */
+.program-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 35px 25px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.06);
+  text-align: left;
+  transition: all 0.35s ease;
+  border: 2px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Efek hover elegan */
+.program-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  border-color: #f48fb1;
+}
+
+/* === KONTEN CARD === */
+.card-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+}
+
+.card-title {
+  color: #e91e63;
+  font-size: 1.5em;
+  font-weight: bold;
+  margin-bottom: 15px;
+  transition: color 0.3s ease;
+}
+
+.program-card:hover .card-title {
+  color: #c2185b;
+}
+
+.card-description {
+  color: #555;
+  margin-bottom: 25px;
+  line-height: 1.7;
+  font-size: 1em;
+  font-weight: 600;
+}
+
+/* === TOMBOL LIHAT DETAIL === */
+.card-button {
+  align-self: flex-start;
+  background-color: #e91e63;
+  color: #ffffff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(230, 0, 140, 0.25);
+}
+
+.card-button:hover {
+  background-color: #e91e63;
+  box-shadow: 0 5px 12px rgba(199, 0, 125, 0.35);
+  transform: scale(1.05);
+}
+
+/* === ANIMASI MASUK === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 768px) {
+  .program-page {
+    padding: 80px 6%;
+  }
+
+  .page-title {
+    font-size: 2em;
+  }
+
+  .page-subtitle {
+    font-size: 1em;
+    margin-bottom: 40px;
+  }
+
+  .program-card {
+    padding: 25px 20px;
+  }
+
+  .card-title {
+    font-size: 1.3em;
+  }
+
+  .card-description {
+    font-size: 0.95em;
+  }
+}
+
+@media (max-width: 480px) {
+  .program-page {
+    padding: 60px 5%;
+  }
+
+  .page-title {
+    font-size: 1.8em;
+  }
+
+  .card-button {
+    width: 100%;
+    text-align: center;
+  }
+}

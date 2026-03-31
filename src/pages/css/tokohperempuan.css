@@ -1,0 +1,146 @@
+/* ========== SECTION UTAMA ========== */
+.artikel-detail {
+  background-color: #ffffff;
+  font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  color: #333;
+  padding-top: 40px;
+}
+
+/* ========== CONTAINER ========== */
+.artikel-detail .container {
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 25px;
+  background-color: #fff;
+}
+
+/* ========== JUDUL UTAMA ========== */
+.artikel-detail h1 {
+  color: #222;
+  text-align: center;
+  font-size: 2.1rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  border-bottom: 3px solid #E75480;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+/* ========== GAMBAR UTAMA ========== */
+.artikel-detail img.artikel-gambar {
+  width: 100%;
+  max-height: 450px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 30px 0 40px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease;
+}
+
+.artikel-detail img.artikel-gambar:hover {
+  transform: scale(1.02);
+}
+
+/* ========== SUBJUDUL (H2) ========== */
+.artikel-detail h2 {
+  margin-top: 45px;
+  font-size: 1.45rem;
+  color: #D6336C;
+  font-weight: 600;
+  border-left: 5px solid #D6336C;
+  padding-left: 14px;
+  transition: color 0.3s ease;
+}
+
+.artikel-detail h2:hover {
+  color: #b32058;
+}
+
+/* ========== PARAGRAF ========== */
+.artikel-detail p {
+  margin-top: 15px;
+  text-align: justify;
+  font-size: 1.05rem;
+  color: #444;
+  letter-spacing: 0.3px;
+}
+
+/* ========== QUOTE (BLOCKQUOTE) ========== */
+.artikel-detail blockquote {
+  margin: 50px 0;
+  font-style: italic;
+  background-color: #fafafa;
+  padding: 25px 30px;
+  border-left: 6px solid #D6336C;
+  font-size: 1.1rem;
+  color: #555;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+}
+
+.artikel-detail blockquote::before {
+  content: "❝";
+  font-size: 2rem;
+  color: #D6336C;
+  margin-right: 8px;
+  vertical-align: top;
+}
+
+.artikel-detail blockquote::after {
+  content: "❞";
+  font-size: 2rem;
+  color: #D6336C;
+  margin-left: 5px;
+  vertical-align: bottom;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 992px) {
+  .artikel-detail .container {
+    padding: 40px 20px;
+  }
+
+  .artikel-detail h1 {
+    font-size: 1.9rem;
+  }
+
+  .artikel-detail img.artikel-gambar {
+    max-height: 380px;
+  }
+}
+
+@media (max-width: 768px) {
+  .artikel-detail .container {
+    padding: 30px 15px;
+  }
+
+  .artikel-detail h1 {
+    font-size: 1.7rem;
+  }
+
+  .artikel-detail img.artikel-gambar {
+    max-height: 300px;
+  }
+
+  .artikel-detail h2 {
+    font-size: 1.2rem;
+    padding-left: 10px;
+  }
+
+  .artikel-detail {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .artikel-detail h1 {
+    font-size: 1.5rem;
+  }
+
+  .artikel-detail blockquote {
+    font-size: 1rem;
+    padding: 20px;
+  }
+}

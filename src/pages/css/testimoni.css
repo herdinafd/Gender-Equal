@@ -1,0 +1,193 @@
+/* =======================
+   TESTIMONI PAGE STYLE
+   ======================= */
+
+/* === HERO SECTION === */
+.testimoni-hero {
+  text-align: center;
+  background: linear-gradient(
+    rgba(233, 30, 99, 0.1),
+    rgba(33, 150, 243, 0.1)
+  );
+  padding: 100px 20px 60px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.hero-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--pink);
+  margin-bottom: 20px;
+}
+
+.hero-subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 750px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* === TESTIMONI GRID === */
+.testimoni-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 60px 80px;
+  background-color: #fff;
+}
+
+/* === KARTU TESTIMONI === */
+.testimoni-card {
+  background-color: #fdfdfd;
+  border-radius: 20px;
+  padding: 30px 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  text-align: center;
+  animation: fadeInUp 0.8s ease both;
+}
+
+.testimoni-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.quote-mark {
+  font-size: 2.5rem;
+  color: var(--blue);
+  opacity: 0.2;
+  position: absolute;
+  top: 15px;
+  left: 20px;
+}
+
+.testimoni-quote {
+  font-size: 1rem;
+  color: #444;
+  margin: 25px 0;
+  line-height: 1.7;
+  font-style: italic;
+}
+
+.testimoni-author {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.author-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 8px;
+  border: 2px solid var(--pink);
+}
+
+.author-name {
+  font-weight: 600;
+  color: var(--pink);
+  font-size: 1rem;
+}
+
+/* === SHARE STORY SECTION === */
+.share-story {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #fce4ec, #cce4f6);
+}
+
+.share-story h2 {
+  color: var(--pink);
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.share-story p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  font-size: 1.05rem;
+  color: #333;
+  line-height: 1.8;
+}
+
+.share-btn {
+  background-color: #d11b6c;
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 3px 8px rgba(233, 30, 99, 0.3);
+}
+
+.share-btn:hover {
+  background-color: var(--blue);
+  box-shadow: 0 5px 12px rgba(33, 150, 243, 0.3);
+  transform: translateY(-2px);
+}
+
+.btn-icon {
+  font-size: 1.2rem;
+}
+
+/* === ANIMATIONS === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .testimoni-grid {
+    padding: 40px 30px;
+  }
+
+  .share-story h2 {
+    font-size: 1.8rem;
+  }
+
+  .share-story p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .testimoni-card {
+    padding: 20px 15px;
+  }
+
+  .testimoni-quote {
+    font-size: 0.95rem;
+  }
+}

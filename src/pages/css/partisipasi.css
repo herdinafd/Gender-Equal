@@ -1,0 +1,112 @@
+/* === ARTIKEL DETAIL (khusus halaman Partisipasi) === */
+.artikel-detail {
+  background-color: #ffffff;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.artikel-detail .container {
+  max-width: 900px;
+  width: 100%;
+  font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.8;
+  color: #333;
+}
+
+/* Judul utama artikel */
+.artikel-detail h1 {
+  font-size: 2rem;
+  color: #d11b6c;
+  font-weight: 700;
+  margin-bottom: 25px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* Gambar artikel */
+.artikel-detail .artikel-gambar {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 25px 0 35px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.artikel-detail .artikel-gambar:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+/* Subjudul */
+.artikel-detail h2 {
+  color: #d11b6c;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-top: 45px;
+  margin-bottom: 16px;
+  border-left: 5px solid #d11b6c;
+  padding-left: 12px;
+  letter-spacing: 0.3px;
+}
+
+/* Paragraf isi artikel */
+.artikel-detail p {
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+  text-align: justify;
+  color: #444;
+}
+
+/* Kutipan penting */
+.artikel-detail blockquote {
+  margin: 40px 0;
+  padding: 25px 30px;
+  background-color: #fce4ec;
+  border-left: 6px solid #d11b6c;
+  font-style: italic;
+  font-size: 1.05rem;
+  color: #555;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsiveness */
+@media (max-width: 900px) {
+  .artikel-detail {
+    padding: 50px 16px;
+  }
+  .artikel-detail h1 {
+    font-size: 1.8rem;
+  }
+  .artikel-detail h2 {
+    font-size: 1.25rem;
+  }
+  .artikel-detail p,
+  .artikel-detail blockquote {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .artikel-detail {
+    padding: 40px 14px;
+  }
+  .artikel-detail .artikel-gambar {
+    max-height: 280px;
+    border-radius: 10px;
+  }
+  .artikel-detail h1 {
+    font-size: 1.6rem;
+  }
+  .artikel-detail p {
+    font-size: 0.98rem;
+  }
+  .artikel-detail blockquote {
+    padding: 20px;
+    font-size: 0.95rem;
+  }
+}

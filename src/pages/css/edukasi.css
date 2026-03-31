@@ -1,0 +1,297 @@
+/* === EDUKASI SECTION === */
+.edukasi {
+  padding: 60px 0;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.edukasi-container {
+  display: flex;
+  justify-content: center; /* pusatkan semua box */
+  align-items: stretch; /* tinggi sejajar */
+  flex-wrap: nowrap; /* cegah box turun ke baris berikut */
+  gap: 100px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.edukasi-box {
+  flex: 0 0 23%; /* pastikan tiap box ~¼ dari lebar container */
+  height: 260px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  background-color: #ffffff;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+/* Overlay pink transparan */
+.edukasi-box.pink::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(255, 192, 203, 0.55);
+  z-index: 1;
+  border-radius: 20px;
+}
+
+.edukasi-box img {
+  width: 55px;
+  height: 55px;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 2;
+  transition: transform 0.3s ease;
+}
+
+.edukasi-box p {
+  font-family: 'Poppins', 'Lucida Sans', 'Lucida Grande', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+  position: relative;
+  z-index: 2;
+  margin: 0;
+}
+
+/* Hover effect */
+.edukasi-box:hover {
+  transform: scale(1.07);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.edukasi-box:hover img {
+  transform: scale(1.1);
+}
+
+/* === ARTIKEL EDUKASI SECTION === */
+.artikel-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  padding: 60px 80px;
+  background-color: #ffffff;
+}
+
+.artikel-box {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.artikel-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.artikel-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.artikel-box:hover img {
+  transform: scale(1.05);
+}
+
+.artikel-content {
+  padding: 22px;
+  text-align: left;
+}
+
+.artikel-content h3 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  color: #222;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.artikel-content p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+
+.btn-article {
+  background-color: #467ed3;
+  color: #fff;
+  padding: 0.55rem 1.1rem;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  display: inline-block;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-article:hover {
+  background-color: #325fa9;
+  transform: translateY(-2px);
+}
+
+/* =======================================================
+   VIDEO SECTION
+   ======================================================= */
+.video-section {
+  padding: 80px 20px;
+  background-color: #faf7fa;
+  text-align: center;
+}
+
+.video-section h2 {
+  color: #e91e63;
+  font-size: 2rem;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.video-section p {
+  max-width: 700px;
+  margin: 0 auto 35px;
+  color: #555;
+  font-size: 1.05rem;
+}
+
+.video-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.video-container iframe {
+  width: 100%;
+  max-width: 720px;
+  height: 405px;
+  border-radius: 16px;
+  border: none;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* =======================================================
+   CTA SECTION
+   ======================================================= */
+.cta-section {
+  text-align: center;
+  background: linear-gradient(180deg, #ffffff 0%, #fff0f7 100%);
+  padding: 90px 20px;
+}
+
+.cta-section h2 {
+  color: #e91e63;
+  font-size: 2.2rem;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.cta-section p {
+  color: #555;
+  margin-bottom: 30px;
+  font-size: 1.05rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-button {
+  background-color: #d6336c;
+  color: #fff;
+  padding: 15px 40px;
+  font-size: 1.05rem;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(214, 51, 108, 0.3);
+  transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #b82859;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(184, 40, 89, 0.35);
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 1024px) {
+  .edukasi-container {
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .edukasi-box {
+    width: 220px;
+    height: 220px;
+  }
+
+  .artikel-section {
+    padding: 40px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .edukasi-box {
+    width: 180px;
+    height: 180px;
+  }
+
+  .edukasi-box img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .edukasi-box p {
+    font-size: 14px;
+  }
+
+  .artikel-section {
+    padding: 30px;
+  }
+
+  .artikel-content h3 {
+    font-size: 1rem;
+  }
+
+  .artikel-content p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .edukasi-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .edukasi-box {
+    width: 90%;
+    height: 200px;
+  }
+
+  .artikel-section {
+    padding: 25px 15px;
+    gap: 20px;
+  }
+
+  .artikel-content {
+    text-align: center;
+  }
+
+  .btn-article {
+    font-size: 0.85rem;
+    padding: 0.5rem 1rem;
+  }
+}

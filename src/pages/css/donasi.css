@@ -1,0 +1,232 @@
+/* ========== HERO SECTION ========== */
+.hero-donasi {
+  position: relative;
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+}
+
+.hero-donasi .hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-donasi .overlay-hero {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-donasi .overlay-hero h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.hero-donasi .overlay-hero p {
+  font-size: 1rem;
+  max-width: 600px;
+}
+
+/* ========== KONTEN DONASI ========== */
+.konten-donasi {
+  display: flex;
+  gap: 30px;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+/* ===== KOLON KIRI ===== */
+.kolom-kiri {
+  flex: 1;
+  min-width: 300px;
+}
+
+.kolom-kiri h2 {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.deretan-kartu {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+/* ===== KARTU DONASI ===== */
+.kartu-donasi {
+  background-color: #fff;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  padding: 20px;
+  cursor: pointer;
+  width: 150px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.kartu-donasi:hover {
+  border-color: #e91e63;
+  transform: translateY(-3px);
+}
+
+.kartu-donasi.aktif {
+  border-color: #e91e63;
+  background-color: #fce4ec;
+}
+
+.kartu-donasi h3 {
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.kartu-donasi p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ===== FORM NOMINAL KHUSUS ===== */
+.form-nominal {
+  margin-bottom: 20px;
+}
+
+.form-nominal label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.form-nominal input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* ===== PILIHAN PROGRAM ===== */
+.pilihan-program {
+  margin-bottom: 20px;
+}
+
+.pilihan-program select {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* ===== TOMBOL DONASI ===== */
+.btn-donasi {
+  display: inline-block;
+  background-color: #e91e63;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.btn-donasi:hover {
+  background-color: #d81b60;
+}
+
+/* ===== JAMINAN ===== */
+.jaminan {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ===== KOLON KANAN ===== */
+.kolom-kanan {
+  flex: 0.6;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* WIDGET */
+.widget {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.widget h3 {
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.widget ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.widget ul li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.widget ul li:last-child {
+  border-bottom: none;
+}
+
+.widget .nama {
+  font-weight: 500;
+}
+
+.widget .jumlah {
+  font-weight: bold;
+  color: #e91e63;
+}
+
+.widget .waktu {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+/* LOGO METODE PEMBAYARAN */
+.logo-pembayaran {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo-metode {
+  background-color: #f5f5f5;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: #333;
+}
+
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width: 900px) {
+  .konten-donasi {
+    flex-direction: column;
+  }
+
+  .deretan-kartu {
+    justify-content: center;
+  }
+}

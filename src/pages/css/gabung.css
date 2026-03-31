@@ -1,0 +1,168 @@
+/* === GABUNG KOMUNITAS PAGE === */
+
+/* === WRAPPER UTAMA === */
+.gabung-komunitas-container {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 50px 40px;
+  background: #fff8fb;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  font-family: "Poppins", "Open Sans", sans-serif;
+  color: #333;
+  animation: fadeInUp 0.8s ease-in-out;
+}
+
+.gabung-komunitas-container h1 {
+  text-align: center;
+  color: var(--pink, #e91e63);
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.gabung-komunitas-container p {
+  text-align: center;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 50px;
+  color: #555;
+}
+
+/* === MANFAAT SECTION === */
+.manfaat-section {
+  margin-bottom: 50px;
+}
+
+.manfaat-section h2 {
+  color: #d11b6c;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.manfaat-section ul {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.manfaat-section ul li {
+  background: #ffffff;
+  border-left: 6px solid var(--pink, #e91e63);
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.manfaat-section ul li:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(233, 30, 99, 0.15);
+}
+
+/* === FORM SECTION === */
+.form-section {
+  text-align: center;
+}
+
+.form-section h2 {
+  color: #d11b6c;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.form-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.form-section input,
+.form-section textarea,
+.form-section select {
+  padding: 13px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+  font-family: inherit;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-section input:focus,
+.form-section textarea:focus,
+.form-section select:focus {
+  outline: none;
+  border-color: var(--pink, #e91e63);
+  box-shadow: 0 0 6px rgba(233, 30, 99, 0.2);
+}
+
+.form-section label {
+  text-align: left;
+  font-weight: 500;
+  color: #444;
+  margin-top: 5px;
+}
+
+.form-section textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-section button {
+  padding: 13px;
+  background-color: var(--pink, #e91e63);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+.form-section button:hover {
+  background-color: #c2185b;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(194, 24, 91, 0.3);
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .gabung-komunitas-container {
+    margin: 60px 20px;
+    padding: 30px 20px;
+  }
+
+  .gabung-komunitas-container h1 {
+    font-size: 1.7rem;
+  }
+
+  .manfaat-section ul li {
+    font-size: 0.95rem;
+  }
+
+  .form-section button {
+    font-size: 0.95rem;
+  }
+}
+
+/* === ANIMATION === */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

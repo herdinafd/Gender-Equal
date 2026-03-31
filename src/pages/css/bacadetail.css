@@ -1,0 +1,131 @@
+/* Variabel Dasar (Pastikan konsisten dengan file CSS lainnya) */
+:root {
+    --color-primary: #4d4d4d; /* Ungu Utama */
+    --color-secondary: #d11b6c; /* Aksen Teal/Hijau */
+    --color-pink: #d11b6c; /* Pink */
+    --color-text: #333;
+    --color-white: #ffffff;
+    --color-shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* ================================================================= */
+/* DETAIL PAGE STYLING (Untuk Readmore.jsx) */
+/* ================================================================= */
+
+.loading-text, .error-container {
+    text-align: center;
+    padding: 100px 20px;
+    font-size: 1.2em;
+    color: var(--color-primary);
+}
+
+.error-title {
+    color: #d11b6c;
+    margin-bottom: 15px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--color-secondary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Kontainer Utama Halaman Detail */
+.detail-page-container {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    font-family: 'Arial', sans-serif;
+}
+
+.detail-content-wrapper {
+    background-color: var(--color-white);
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px var(--color-shadow);
+}
+
+/* Tombol Kembali */
+.back-button {
+    display: inline-block;
+    margin-bottom: 25px;
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+    font-size: 1em;
+}
+
+.back-button:hover {
+    color: var(--color-pink);
+}
+
+/* Gambar Utama */
+.detail-main-image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Judul dan Ringkasan */
+.detail-page-title {
+    color: var(--color-primary);
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid var(--color-pink); /* Garis pemisah yang menarik */
+    font-weight: 800;
+}
+
+.detail-page-summary {
+    font-size: 1.1em;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    font-style: italic; /* Memberi penekanan pada ringkasan */
+}
+
+/* Bagian Detail Lengkap */
+.full-details-section .detail-item {
+    margin-bottom: 40px;
+    padding: 20px;
+    border-left: 5px solid var(--color-secondary); /* Aksen warna di samping */
+    background-color: #fcfcfc;
+    border-radius: 0 8px 8px 0;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.full-details-section .detail-subtitle {
+    color: var(--color-pink);
+    font-size: 1.5em;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.full-details-section .detail-text {
+    line-height: 1.8;
+    color: var(--color-text);
+    text-align: justify;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .detail-page-container {
+        padding: 30px 10px;
+    }
+    .detail-content-wrapper {
+        padding: 20px 20px;
+    }
+    .detail-page-title {
+        font-size: 2em;
+    }
+    .full-details-section .detail-subtitle {
+        font-size: 1.3em;
+    }
+}

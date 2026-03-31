@@ -1,0 +1,127 @@
+/* HEADER */
+
+.edukasi-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+}
+
+.edukasi-header h2{
+  font-size:20px;
+  color:#333;
+}
+
+/* FORM */
+
+.edukasi-form{
+  display:flex;
+  gap:10px;
+}
+
+.edukasi-form input{
+  padding:10px 14px;
+  border:1px solid #ddd;
+  border-radius:6px;
+  font-size:14px;
+  width:250px;
+}
+
+.edukasi-form input:focus{
+  outline:none;
+  border-color:#2f80ed;
+}
+
+/* BUTTON TAMBAH */
+
+.btn-tambah{
+  background:#27ae60;
+  color:white;
+  border:none;
+  padding:10px 16px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.btn-tambah:hover{
+  background:#1f8a4c;
+}
+
+/* TABLE */
+
+.admin-table{
+  width:100%;
+  border-collapse:collapse;
+  background:white;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+
+.admin-table th{
+  background:#2f80ed;
+  color:white;
+  padding:14px;
+  text-align:left;
+}
+
+.admin-table td{
+  padding:14px;
+  border-bottom:1px solid #eee;
+}
+
+/* ROW HOVER */
+
+.admin-table tbody tr:hover{
+  background:#f5f9ff;
+}
+
+/* BUTTON EDIT */
+
+.btn-edit{
+  background:#f2c94c;
+  border:none;
+  padding:6px 12px;
+  border-radius:5px;
+  margin-right:6px;
+  cursor:pointer;
+}
+
+.btn-edit:hover{
+  background:#d4a72c;
+}
+
+/* BUTTON HAPUS */
+
+.btn-hapus{
+  background:#eb5757;
+  color:white;
+  border:none;
+  padding:6px 12px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.btn-hapus:hover{
+  background:#c0392b;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .edukasi-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+  }
+
+  .edukasi-form{
+    width:100%;
+  }
+
+  .edukasi-form input{
+    width:100%;
+  }
+
+}

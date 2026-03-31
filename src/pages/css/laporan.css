@@ -1,0 +1,122 @@
+/* ========== LAPORAN PAGE ========== */
+.laporan-page {
+  background-color: #fafafa;
+  min-height: 100vh;
+  padding: 80px 10% 100px;
+  font-family: "Poppins", "Segoe UI", Tahoma, sans-serif;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Judul Halaman */
+.page-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #d11b6c; /* Warna pink utama */
+  margin-bottom: 10px;
+}
+
+.page-subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+/* ========== DAFTAR LAPORAN ========== */
+.laporan-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+/* Item Laporan */
+.laporan-item {
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 14px;
+  padding: 18px 25px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.laporan-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+/* Ikon PDF */
+.laporan-icon {
+  font-size: 2rem;
+  color: #d11b6c;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+
+/* Detail Laporan */
+.laporan-details {
+  text-align: left;
+  flex-grow: 1;
+}
+
+.laporan-title {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.laporan-date {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* Tombol Unduh */
+.download-button {
+  background-color: #d11b6c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.download-button:hover {
+  background-color: #b9155b;
+  transform: scale(1.05);
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .laporan-item {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    gap: 10px;
+  }
+
+  .download-button {
+    align-self: flex-end;
+  }
+}
+
+/* Animasi Masuk */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

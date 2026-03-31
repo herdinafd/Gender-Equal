@@ -1,0 +1,85 @@
+/* === READMORE SECTION === */
+.readmore-container {
+  max-width: 960px;
+  margin: 100px auto 80px auto; /* memberi jarak lebih besar dari navbar */
+  padding: 0 20px;
+  font-family: "Poppins", "Open Sans", sans-serif;
+  color: #333;
+  line-height: 1.8;
+}
+
+.readmore-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #e91e63; /* selaras dengan tema utama di style.css */
+  margin-bottom: 12px;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.readmore-meta {
+  font-size: 0.95rem;
+  color: #666;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #f8d7e0;
+  color: #c2185b;
+  padding: 4px 10px;
+  border-radius: 14px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-left: 5px;
+}
+
+.readmore-image {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 0 auto 35px auto;
+  display: block;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.readmore-content {
+  font-size: 1.05rem;
+  color: #333;
+}
+
+.readmore-content p {
+  margin-bottom: 18px;
+  text-align: justify;
+}
+
+.readmore-content strong {
+  color: #d6336c;
+}
+
+.readmore-content em {
+  color: #444;
+  font-style: italic;
+}
+
+/* === Responsivitas === */
+@media (max-width: 768px) {
+  .readmore-container {
+    margin: 80px 15px;
+    padding: 0 10px;
+  }
+
+  .readmore-title {
+    font-size: 1.6rem;
+  }
+
+  .readmore-image {
+    max-height: 300px;
+  }
+
+  .readmore-content {
+    font-size: 1rem;
+  }
+}

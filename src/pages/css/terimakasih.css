@@ -1,0 +1,124 @@
+/* === TERIMA KASIH PAGE === */
+/* === Halaman Terima Kasih === */
+
+.thankyou-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #fef6f8, #ffe0eb);
+  padding: 20px;
+  font-family: "Poppins", "Open Sans", sans-serif;
+  color: #333;
+}
+
+/* === Kartu Utama === */
+.thankyou-card {
+  background: #fff;
+  padding: 45px 35px;
+  border-radius: 20px;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  animation: fadeInUp 0.8s ease-out;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.thankyou-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.15);
+}
+
+/* === Gambar Ilustrasi === */
+.thankyou-img {
+  width: 170px;
+  margin-bottom: 25px;
+  animation: fadeZoom 1s ease-in-out;
+}
+
+/* === Judul & Teks === */
+.thankyou-card h1 {
+  color: #e91e63;
+  font-size: 2.2em;
+  margin-bottom: 15px;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+.thankyou-card p {
+  color: #555;
+  font-size: 1.1em;
+  margin-bottom: 15px;
+  line-height: 1.7;
+}
+
+/* === Tombol Kembali === */
+.btn-back {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  background-color: #e91e63;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(233, 30, 99, 0.3);
+}
+
+.btn-back:hover {
+  background-color: #c2185b;
+  box-shadow: 0 6px 16px rgba(194, 24, 91, 0.35);
+  transform: translateY(-2px);
+}
+
+/* === Animasi === */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeZoom {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* === Responsivitas === */
+@media (max-width: 768px) {
+  .thankyou-card {
+    padding: 30px 20px;
+    border-radius: 15px;
+  }
+
+  .thankyou-img {
+    width: 130px;
+    margin-bottom: 20px;
+  }
+
+  .thankyou-card h1 {
+    font-size: 1.8em;
+  }
+
+  .thankyou-card p {
+    font-size: 1rem;
+  }
+
+  .btn-back {
+    padding: 10px 22px;
+    font-size: 0.95rem;
+  }
+}

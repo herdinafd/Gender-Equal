@@ -1,0 +1,104 @@
+.admin-content h2{
+  margin-bottom:20px;
+}
+
+/* FORM */
+
+.laporan-form{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+.laporan-form input{
+  padding:10px;
+  border:1px solid #ddd;
+  border-radius:6px;
+  font-size:14px;
+}
+
+.btn-tambah{
+  background:#27ae60;
+  color:white;
+  border:none;
+  padding:10px 16px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.btn-tambah:hover{
+  background:#1e874b;
+}
+
+/* TABLE */
+
+.admin-table{
+  width:100%;
+  border-collapse:collapse;
+  background:white;
+  margin-bottom:30px;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+
+.admin-table th{
+  background:#2f80ed;
+  color:white;
+  padding:12px;
+  text-align:left;
+}
+
+.admin-table td{
+  padding:12px;
+  border-bottom:1px solid #eee;
+}
+
+.admin-table tbody tr:hover{
+  background:#f5f9ff;
+}
+
+/* BUTTON */
+
+.btn-download{
+  background:#2f80ed;
+  color:white;
+  border:none;
+  padding:6px 12px;
+  margin-right:6px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.btn-download:hover{
+  background:#1c60b8;
+}
+
+.btn-hapus{
+  background:#eb5757;
+  color:white;
+  border:none;
+  padding:6px 12px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.btn-hapus:hover{
+  background:#c0392b;
+}
+
+/* DONASI BACKEND */
+
+.donasi-laporan{
+  margin-top:30px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .laporan-form{
+    flex-direction:column;
+  }
+
+}

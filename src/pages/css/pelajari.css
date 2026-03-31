@@ -1,0 +1,158 @@
+/* Variabel Dasar (Opsional, tapi membantu konsistensi) */
+:root {
+    --color-primary: #5a189a; /* Warna Ungu Utama */
+    --color-secondary: #00bfa5; /* Warna Aksen Teal/Hijau */
+    --color-pink: #ff69b4; /* Warna Pink Khusus untuk Tombol/Aksen */
+    --color-text: #333;
+    --color-background: #fdf9fb;
+    --color-white: #ffffff;
+    --color-shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* ================================================================= */
+/* HERO SECTION */
+/* ================================================================= */
+.hero {
+  background: linear-gradient(
+      rgba(233, 30, 99, 0.65),
+      rgba(33, 150, 243, 0.65)
+    );
+  color: #fff;
+  text-align: center;
+  padding: 90px 20px 70px;
+  border-radius: 0 0 40px 40px;
+  animation: fadeInDown 1s ease-in-out;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-content h1 {
+    font-size: 3em;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+/* ================================================================= */
+/* EDUKASI BOX SECTION (MAIN CONTENT) */
+/* ================================================================= */
+.edukasi-page-container {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: 'Arial', sans-serif;
+    color: var(--color-text);
+}
+
+.edukasi-main-title {
+    text-align: center;
+    color: #d11b6c;
+    margin-bottom: 50px;
+    font-size: 2.5em;
+    font-weight: 700;
+}
+
+/* Container Grid */
+.edukasi-box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Edukasi Card Box */
+.edukasi-box {
+    background-color: var(--color-white);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px var(--color-shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-top: 5px solid var(--color-secondary);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    min-height: 350px; 
+}
+
+.edukasi-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.edukasi-box-image {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.edukasi-box-title {
+    color: #d11b6c;
+    font-size: 1.4em;
+    font-weight: 700;
+    /* Margin tambahan untuk spasi di bawah title (sesuai Perintah 1) */
+    margin-bottom: 10px; 
+}
+
+.edukasi-box-summary {
+    font-size: 0.95em;
+    color: #d11b6c;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* ================================================================= */
+/* TOMBOL NAVIGASI 'BACA DETAIL' (Anchor Tag) */
+/* ================================================================= */
+
+.edukasi-box-cta.modal-trigger-btn {
+    display: block; /* Agar anchor tag mengisi lebar penuh */
+    padding: 10px 20px;
+    
+    /* Perintah 3: Warna Pink dan Tulisan Putih */
+    background-color: #d11b6c; 
+    color: var(--color-white) !important; /* Gunakan !important jika style.css mengganggu */
+    
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 500;
+    text-transform: capitalize;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s ease, transform 0.2s;
+    width: 50%; 
+    margin-top: auto; /* Memastikan tombol ada di paling bawah */
+    text-align: center;
+    text-decoration: none; /* Menghilangkan garis bawah pada link */
+    box-sizing: border-box;
+}
+
+.edukasi-box-cta.modal-trigger-btn:hover {
+    background-color: #ff4d94; /* Pink sedikit lebih gelap saat hover */
+    transform: translateY(-2px);
+}
+
+/* ================================================================= */
+/* RESPONSIF */
+/* ================================================================= */
+@media (max-width: 768px) {
+    .hero {
+        padding: 50px 15px;
+    }
+    .hero-content h1 {
+        font-size: 2.2em;
+    }
+    .edukasi-main-title {
+        font-size: 2em;
+    }
+    .edukasi-box-container {
+        grid-template-columns: 1fr;
+    }
+}
