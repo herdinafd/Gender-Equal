@@ -1,9 +1,12 @@
 import React, { useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import axios from "axios"; // === DITAMBAHKAN ===
 import "./css/register.css";
 import "./css/style.css";
 
 function Register() {
+
+  const navigate = useNavigate();
 
   // === STATE ROLE (DITAMBAHKAN) ===
   const [role, setRole] = useState("user");
@@ -21,43 +24,55 @@ function Register() {
   const handleSubmit = async (event) => {
     event.preventDefault();
 
-    const name = document.getElementById("name").value;
-    const email = document.getElementById("email").value;
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
     const password = document.getElementById("password").value;
 
     try {
 
-      // === KIRIM DATA KE BACKEND ===
-      await axios.post("http://localhost:5000/api/auth/register", {
-        name: name,
-        email: email,
-        password: password,
-        role: role
-      });
+      // Register ke backend
+      const response = await axios.post(
+        "http://localhost:5000/api/auth/register",
+        {
+          name,
+          email,
+          password,
+          role,
+        }
+      );
 
-      // Simpan data user ke localStorage
-      const userData = {
-        name: name,
-        email: email,
-        role: role,
-        joined: new Date().toLocaleDateString("id-ID"),
-        storiesCount: 0,
-        likesCount: 0,
-        photo: "/assets/profile-default.png",
-      };
+      // ==========================
+      // SIMPAN TOKEN & USER
+      // ==========================
+      localStorage.setItem(
+        "token",
+        response.data.token
+      );
 
-      localStorage.setItem("userData", JSON.stringify(userData));
+      localStorage.setItem(
+        "user",
+        JSON.stringify(response.data.user)
+      );
 
-      alert("Registrasi berhasil! Selamat datang, " + name + " 🎉");
+      alert(`Registrasi berhasil! Selamat datang, ${response.data.user.name}`);
 
-      window.location.href = "/dashboard";
+      // Redirect sesuai role
+      if (response.data.user.role === "admin") {
+        navigate("/admin/dashboard");
+      } else {
+        navigate("/dashboard");
+      }
 
     } catch (error) {
-      console.log(error);
-      alert("Register gagal!");
+      console.error(error);
+
+      alert(
+        error.response?.data?.message ||
+        "Registrasi gagal!"
+      );
     }
   };
-
+  
   return (
     <>
       {/* ========== REGISTER SECTION ========== */}

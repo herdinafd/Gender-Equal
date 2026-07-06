@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import { getUser, deleteUser } from "../../services/memberServices";
 
 import "../styles/admin.css";
 import "../styles/adminPengguna.css";
@@ -7,14 +8,23 @@ import AdminLayout from "../components/adminLayout";
 
 export default function AdminPengguna() {
 
-  const [users, setUsers] = useState([
-    {
-      id: 1,
-      name: "Admin",
-      email: "admin@email.com",
-      role: "Admin"
+  const [user, setUser] = useState([]);
+  const [totalUser, setTotalUser] = useState(0);
+
+  useEffect(() => {
+    loadUser();
+}, []);
+
+const loadUser = async () => {
+    try {
+        const res = await getUser();
+        const data = res.data.data || [];
+        setUser(data);
+        setTotalUser(data.length);
+    } catch(err){
+        console.log(err);
     }
-  ]);
+};
 
   const [search, setSearch] = useState("");
   const [showModal, setShowModal] = useState(false);
@@ -27,30 +37,48 @@ export default function AdminPengguna() {
   });
 
   /* =====================
+     🔥 DEBUG DI SINI (SUDAH DIPERBAIKI)
+  ===================== */
+  useEffect(() => {
+    console.log("🚀 useEffect jalan");
+
+    getUser()
+      .then(res => {
+        console.log("🔥 DATA API:", res.data);
+
+        // ✅ FIX AMAN (hindari undefined)
+        if (res.data && res.data.data) {
+          setUser(res.data.data);
+        } else {
+          setUser([]);
+        }
+      })
+      .catch(err => {
+        console.log("❌ ERROR API:", err);
+      });
+  }, []);
+
+  /* =====================
      HANDLE INPUT
   ===================== */
-
   const handleChange = (e) => {
-
     setFormData({
       ...formData,
       [e.target.name]: e.target.value
     });
-
   };
 
   /* =====================
      TAMBAH / EDIT USER
   ===================== */
-
   const handleSubmit = (e) => {
 
     e.preventDefault();
 
     if (editId) {
 
-      setUsers(
-        users.map((user) =>
+      setUser(
+        user.map((user) =>
           user.id === editId ? { ...user, ...formData } : user
         )
       );
@@ -62,53 +90,50 @@ export default function AdminPengguna() {
         ...formData
       };
 
-      setUsers([...users, newUser]);
+      setUser([...user, newUser]);
 
     }
 
     setFormData({ name: "", email: "", role: "User" });
     setEditId(null);
     setShowModal(false);
-
   };
 
   /* =====================
      EDIT USER
   ===================== */
-
   const handleEdit = (user) => {
-
     setFormData({
       name: user.name,
       email: user.email,
-      role: user.role
+      role: user.role || "User"
     });
 
     setEditId(user.id);
     setShowModal(true);
-
   };
 
   /* =====================
      DELETE USER
   ===================== */
+  const handleDelete = async(id)=>{
+      if(!window.confirm("Hapus pengguna ini?")) return;
 
-  const handleDelete = (id) => {
+      try{
+          await deleteUser(id);
+          loadUser();
+      }
 
-    if (window.confirm("Hapus pengguna ini?")) {
-
-      setUsers(users.filter((user) => user.id !== id));
-
-    }
-
-  };
+      catch(err){
+          console.log(err);
+      }
+  }
 
   /* =====================
      SEARCH USER
   ===================== */
-
-  const filteredUsers = users.filter((user) =>
-    user.name.toLowerCase().includes(search.toLowerCase())
+  const filteredUser = user.filter((user) =>
+    user.name?.toLowerCase().includes(search.toLowerCase())
   );
 
   return (
@@ -118,10 +143,7 @@ export default function AdminPengguna() {
       <div className="admin-content">
 
         {/* HEADER */}
-
         <div className="pengguna-header">
-
-          <h2>Data Pengguna</h2>
 
           <div className="pengguna-actions">
 
@@ -149,13 +171,11 @@ export default function AdminPengguna() {
         </div>
 
         {/* TOTAL USER */}
-
         <div className="total-user">
-          Total Pengguna: <b>{users.length}</b>
+          Total Pengguna: <b>{totalUser}</b>
         </div>
 
         {/* TABLE */}
-
         <table className="admin-table">
 
           <thead>
@@ -170,7 +190,7 @@ export default function AdminPengguna() {
 
           <tbody>
 
-            {filteredUsers.map((user, index) => (
+            {filteredUser.map((user, index) => (
 
               <tr key={user.id}>
 
@@ -181,8 +201,8 @@ export default function AdminPengguna() {
                 <td>{user.email}</td>
 
                 <td>
-                  <span className={`role ${user.role.toLowerCase()}`}>
-                    {user.role}
+                  <span className={`role ${user.role?.toLowerCase() || "user"}`}>
+                    {user.role || "User"}
                   </span>
                 </td>
 
@@ -214,10 +234,7 @@ export default function AdminPengguna() {
 
       </div>
 
-      {/* ======================
-         MODAL FORM
-      ====================== */}
-
+      {/* MODAL */}
       {showModal && (
 
         <div className="modal-overlay">
@@ -280,7 +297,5 @@ export default function AdminPengguna() {
       )}
 
     </AdminLayout>
-
   );
-
 }

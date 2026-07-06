@@ -1,0 +1,280 @@
+/* ==========================================================
+   KONFIRMASI DONASI
+========================================================== */
+
+.konfirmasi-page{
+    min-height:100vh;
+    background:#f6f8fc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:70px 20px;
+}
+
+/* ==========================================================
+   LOADING
+========================================================== */
+
+.konfirmasi-loading{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:20px;
+    font-weight:600;
+    color:#d11b6c;
+    background:#f6f8fc;
+}
+
+/* ==========================================================
+   CARD
+========================================================== */
+
+.konfirmasi-card{
+    width:100%;
+    max-width:760px;
+    background:#ffffff;
+    border-radius:24px;
+    box-shadow:
+        0 18px 45px rgba(0,0,0,.08);
+    overflow:hidden;
+}
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.konfirmasi-header{
+    background:linear-gradient(
+        135deg,
+        #d11b6c,
+        #2196f3
+    );
+    color:#fff;
+    text-align:center;
+    padding:45px 35px;
+}
+
+.konfirmasi-header h1{
+    margin:0;
+    font-size:34px;
+    font-weight:700;
+}
+
+.konfirmasi-header p{
+    margin-top:12px;
+    font-size:15px;
+    line-height:1.8;
+    opacity:.95;
+}
+
+/* ==========================================================
+   BODY
+========================================================== */
+
+.konfirmasi-body{
+    padding:40px;
+}
+
+/* ==========================================================
+   ROW
+========================================================== */
+
+.konfirmasi-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    padding:18px 0;
+    border-bottom:1px solid #edf0f6;
+}
+
+.konfirmasi-row:last-child{
+    border-bottom:none;
+}
+
+.konfirmasi-row span{
+    color:#666;
+    font-size:15px;
+    font-weight:500;
+}
+
+.konfirmasi-row strong{
+    color:#222;
+    font-size:16px;
+    font-weight:700;
+    text-align:right;
+    word-break:break-word;
+}
+
+/* ==========================================================
+   STATUS
+========================================================== */
+
+.pending{
+    background:#fff4d6;
+    color:#d08b00 !important;
+    padding:7px 16px;
+    border-radius:30px;
+    font-size:13px !important;
+}
+
+.success{
+    background:#e6f8ee;
+    color:#1c9b57 !important;
+    padding:7px 16px;
+    border-radius:30px;
+    font-size:13px !important;
+}
+
+/* ==========================================================
+   HR
+========================================================== */
+
+.konfirmasi-body hr{
+    border:none;
+    border-top:1px dashed #ddd;
+    margin:30px 0;
+}
+
+/* ==========================================================
+   TOTAL
+========================================================== */
+
+.konfirmasi-total{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#fafbff;
+    border:2px solid #eef2f8;
+    border-radius:18px;
+    padding:25px 28px;
+}
+
+.konfirmasi-total span{
+    color:#666;
+    font-size:17px;
+    font-weight:600;
+}
+
+.konfirmasi-total h2{
+    margin:0;
+    font-size:33px;
+    color:#d11b6c;
+    font-weight:800;
+}
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+.konfirmasi-footer{
+    display:flex;
+    justify-content:flex-end;
+    gap:18px;
+    padding:35px 40px;
+    background:#fafbfc;
+    border-top:1px solid #ececec;
+}
+
+/* ==========================================================
+   BUTTON
+========================================================== */
+
+.btn-kembali,
+.btn-bayar{
+    border:none;
+    cursor:pointer;
+    border-radius:14px;
+    padding:15px 30px;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-kembali{
+    background:#eceff4;
+    color:#444;
+}
+
+.btn-kembali:hover{
+    background:#dfe5ed;
+    transform:translateY(-2px);
+}
+
+.btn-bayar{
+    background:linear-gradient(
+        135deg,
+        #d11b6c,
+        #2196f3
+    );
+    color:#fff;
+    box-shadow:
+        0 10px 22px rgba(209,27,108,.28);
+}
+
+.btn-bayar:hover{
+    transform:translateY(-3px);
+    box-shadow:
+        0 15px 28px rgba(33,150,243,.28);
+}
+
+.btn-bayar:disabled{
+    opacity:.7;
+    cursor:not-allowed;
+    transform:none;
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media(max-width:768px){
+
+    .konfirmasi-page{
+        padding:30px 15px;
+    }
+
+    .konfirmasi-header{
+        padding:35px 25px;
+    }
+
+    .konfirmasi-header h1{
+        font-size:28px;
+    }
+
+    .konfirmasi-body{
+        padding:25px;
+    }
+
+    .konfirmasi-row{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:8px;
+    }
+
+    .konfirmasi-row strong{
+        text-align:left;
+    }
+
+    .konfirmasi-total{
+        flex-direction:column;
+        gap:12px;
+        text-align:center;
+    }
+
+    .konfirmasi-total h2{
+        font-size:28px;
+    }
+
+    .konfirmasi-footer{
+        flex-direction:column;
+        padding:25px;
+    }
+
+    .btn-kembali,
+    .btn-bayar{
+        width:100%;
+    }
+
+}

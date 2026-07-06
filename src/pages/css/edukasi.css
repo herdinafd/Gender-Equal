@@ -1,297 +1,2878 @@
-/* === EDUKASI SECTION === */
-.edukasi {
-  padding: 60px 0;
-  background-color: #ffffff;
-  text-align: center;
+/* =====================================================
+   HERO SECTION
+=====================================================*/
+
+.edukasi-hero{
+    width:100%;
+    max-width:1400px;
+    margin:50px auto 70px;
+    padding:0 60px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
 }
 
-.edukasi-container {
-  display: flex;
-  justify-content: center; /* pusatkan semua box */
-  align-items: stretch; /* tinggi sejajar */
-  flex-wrap: nowrap; /* cegah box turun ke baris berikut */
-  gap: 100px;
-  max-width: 1200px;
-  margin: 0 auto;
+/*======================================================
+LEFT
+======================================================*/
+
+.edukasi-hero-left{
+    flex:1;
 }
 
-.edukasi-box {
-  flex: 0 0 23%; /* pastikan tiap box ~¼ dari lebar container */
-  height: 260px;
-  border-radius: 20px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 20px;
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
-  background-color: #ffffff;
-  background-size: cover;
-  background-position: center;
-  position: relative;
-  color: #ffffff;
-  overflow: hidden;
+.edukasi-hero-label{
+
+    display:inline-block;
+
+    background:#ffe9f1;
+
+    color:#e91e63;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+    margin-bottom:25px;
+
 }
 
-/* Overlay pink transparan */
-.edukasi-box.pink::before {
-  content: "";
-  position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
-  background: rgba(255, 192, 203, 0.55);
-  z-index: 1;
-  border-radius: 20px;
+.edukasi-hero-left h1{
+
+    font-size:60px;
+
+    line-height:1.15;
+
+    font-weight:800;
+
+    color:#1b2746;
+
+    margin-bottom:28px;
+
 }
 
-.edukasi-box img {
-  width: 55px;
-  height: 55px;
-  margin-bottom: 15px;
-  position: relative;
-  z-index: 2;
-  transition: transform 0.3s ease;
+.edukasi-hero-left h1 span{
+
+    color:#e91e63;
+
 }
 
-.edukasi-box p {
-  font-family: 'Poppins', 'Lucida Sans', 'Lucida Grande', sans-serif;
-  font-size: 16px;
-  font-weight: 700;
-  color: #333;
-  position: relative;
-  z-index: 2;
-  margin: 0;
+.edukasi-hero-left p{
+
+    font-size:18px;
+
+    line-height:34px;
+
+    color:#666;
+
+    max-width:620px;
+
+    margin-bottom:40px;
+
 }
 
-/* Hover effect */
-.edukasi-box:hover {
-  transform: scale(1.07);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+/*======================================================
+UPDATE CARD
+======================================================*/
+
+.edukasi-hero-update{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-bottom:40px;
+
 }
 
-.edukasi-box:hover img {
-  transform: scale(1.1);
+.edukasi-update-icon{
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:18px;
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #e91e63
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    font-size:26px;
+
+    box-shadow:0 12px 25px rgba(233,30,99,.25);
+
 }
 
-/* === ARTIKEL EDUKASI SECTION === */
-.artikel-section {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 30px;
-  padding: 60px 80px;
-  background-color: #ffffff;
+.edukasi-hero-update small{
+
+    display:block;
+
+    color:#888;
+
+    font-size:15px;
+
+    margin-bottom:6px;
+
 }
 
-.artikel-box {
-  background-color: #ffffff;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+.edukasi-hero-update h4{
+
+    color:#1b2746;
+
+    font-size:23px;
+
+    font-weight:700;
+
 }
 
-.artikel-box:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+/*======================================================
+BUTTON
+======================================================*/
+
+.edukasi-hero-buttons{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
 }
 
-.artikel-box img {
-  width: 100%;
-  height: auto;
-  display: block;
-  transition: transform 0.4s ease;
+.btn-primary{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    padding:15px 32px;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #e91e63
+    );
+
+    color:#fff;
+
+    font-weight:600;
+
+    transition:.35s;
+
+    box-shadow:0 12px 25px rgba(233,30,99,.25);
+
 }
 
-.artikel-box:hover img {
-  transform: scale(1.05);
+.btn-primary:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 18px 35px rgba(233,30,99,.35);
+
 }
 
-.artikel-content {
-  padding: 22px;
-  text-align: left;
+.btn-secondary{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    padding:15px 32px;
+
+    border-radius:50px;
+
+    border:2px solid #2196f3;
+
+    color:#2196f3;
+
+    font-weight:600;
+
+    transition:.35s;
+
 }
 
-.artikel-content h3 {
-  font-size: 1.2rem;
-  margin-bottom: 12px;
-  color: #222;
-  font-weight: 700;
-  line-height: 1.4;
+.btn-secondary:hover{
+
+    background:#2196f3;
+
+    color:#fff;
+
+    transform:translateY(-4px);
+
 }
 
-.artikel-content p {
-  font-size: 0.95rem;
-  color: #555;
-  margin-bottom: 18px;
-  line-height: 1.6;
+/*======================================================
+RIGHT
+======================================================*/
+
+.edukasi-hero-right{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:flex-end;
+
 }
 
-.btn-article {
-  background-color: #467ed3;
-  color: #fff;
-  padding: 0.55rem 1.1rem;
-  text-decoration: none;
-  border-radius: 6px;
-  font-weight: 600;
-  font-size: 0.95rem;
-  display: inline-block;
-  transition: background-color 0.3s ease, transform 0.3s ease;
+.edukasi-hero-right img{
+
+    width:100%;
+
+    max-width:650px;
+
+    animation:floatImage 5s ease-in-out infinite;
+
 }
 
-.btn-article:hover {
-  background-color: #325fa9;
-  transform: translateY(-2px);
+/*======================================================
+ANIMATION
+======================================================*/
+
+@keyframes floatImage{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
 }
 
-/* =======================================================
-   VIDEO SECTION
-   ======================================================= */
-.video-section {
-  padding: 80px 20px;
-  background-color: #faf7fa;
-  text-align: center;
+/*======================================================
+TABLET
+======================================================*/
+
+@media(max-width:992px){
+
+.edukasi-hero{
+
+    padding:0 40px;
+
+    gap:40px;
+
 }
 
-.video-section h2 {
-  color: #e91e63;
-  font-size: 2rem;
-  margin-bottom: 12px;
-  font-weight: 700;
+.edukasi-hero-left h1{
+
+    font-size:48px;
+
 }
 
-.video-section p {
-  max-width: 700px;
-  margin: 0 auto 35px;
-  color: #555;
-  font-size: 1.05rem;
+.edukasi-hero-left p{
+
+    font-size:17px;
+
+    line-height:30px;
+
 }
 
-.video-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
 }
 
-.video-container iframe {
-  width: 100%;
-  max-width: 720px;
-  height: 405px;
-  border-radius: 16px;
-  border: none;
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+/*======================================================
+MOBILE
+======================================================*/
+
+@media(max-width:768px){
+
+.edukasi-hero{
+
+    flex-direction:column-reverse;
+
+    text-align:center;
+
+    padding:40px 25px;
+
+    gap:40px;
+
 }
 
-/* =======================================================
-   CTA SECTION
-   ======================================================= */
-.cta-section {
-  text-align: center;
-  background: linear-gradient(180deg, #ffffff 0%, #fff0f7 100%);
-  padding: 90px 20px;
+.edukasi-hero-left p{
+
+    margin:auto auto 35px;
+
 }
 
-.cta-section h2 {
-  color: #e91e63;
-  font-size: 2.2rem;
-  margin-bottom: 18px;
-  font-weight: 700;
+.edukasi-hero-left h1{
+
+    font-size:38px;
+
 }
 
-.cta-section p {
-  color: #555;
-  margin-bottom: 30px;
-  font-size: 1.05rem;
-  max-width: 700px;
-  margin-left: auto;
-  margin-right: auto;
+.edukasi-hero-update{
+
+    justify-content:center;
+
+    margin-bottom:35px;
+
 }
 
-.cta-button {
-  background-color: #d6336c;
-  color: #fff;
-  padding: 15px 40px;
-  font-size: 1.05rem;
-  border-radius: 40px;
-  text-decoration: none;
-  font-weight: 600;
-  box-shadow: 0 4px 10px rgba(214, 51, 108, 0.3);
-  transition: all 0.3s ease;
+.edukasi-hero-buttons{
+
+    justify-content:center;
+
 }
 
-.cta-button:hover {
-  background-color: #b82859;
-  transform: translateY(-3px);
-  box-shadow: 0 6px 14px rgba(184, 40, 89, 0.35);
+.edukasi-hero-right{
+
+    justify-content:center;
+
 }
 
-/* === RESPONSIVE DESIGN === */
-@media (max-width: 1024px) {
-  .edukasi-container {
-    justify-content: center;
-    gap: 25px;
-  }
+.edukasi-hero-right img{
 
-  .edukasi-box {
-    width: 220px;
-    height: 220px;
-  }
+    max-width:420px;
 
-  .artikel-section {
-    padding: 40px 40px;
-  }
 }
 
-@media (max-width: 768px) {
-  .edukasi-box {
-    width: 180px;
-    height: 180px;
-  }
-
-  .edukasi-box img {
-    width: 45px;
-    height: 45px;
-  }
-
-  .edukasi-box p {
-    font-size: 14px;
-  }
-
-  .artikel-section {
-    padding: 30px;
-  }
-
-  .artikel-content h3 {
-    font-size: 1rem;
-  }
-
-  .artikel-content p {
-    font-size: 0.9rem;
-  }
 }
 
-@media (max-width: 480px) {
-  .edukasi-container {
-    flex-direction: column;
-    align-items: center;
-  }
+/*======================================================
+SMALL MOBILE
+======================================================*/
 
-  .edukasi-box {
-    width: 90%;
-    height: 200px;
-  }
+@media(max-width:480px){
 
-  .artikel-section {
-    padding: 25px 15px;
-    gap: 20px;
-  }
+.edukasi-hero{
 
-  .artikel-content {
-    text-align: center;
-  }
+    padding:30px 20px;
 
-  .btn-article {
-    font-size: 0.85rem;
-    padding: 0.5rem 1rem;
-  }
+}
+
+.edukasi-hero-left h1{
+
+    font-size:32px;
+
+}
+
+.edukasi-hero-left p{
+
+    font-size:15px;
+
+    line-height:28px;
+
+}
+
+.edukasi-hero-buttons{
+
+    flex-direction:column;
+
+}
+
+.btn-primary,
+.btn-secondary{
+
+    width:100%;
+
+}
+
+.edukasi-update-icon{
+
+    width:58px;
+
+    height:58px;
+
+    font-size:22px;
+
+}
+
+.edukasi-hero-update h4{
+
+    font-size:20px;
+
+}
+
+}
+
+/*======================================================
+FAKTA & STATISTIK
+======================================================*/
+
+.edukasi-statistik-section{
+    width:100%;
+    padding:90px 8%;
+    background:#fafcff;
+}
+
+.edukasi-section-title{
+    text-align:center;
+    margin-bottom:55px;
+}
+
+.edukasi-section-title h2{
+    font-size:2.3rem;
+    font-weight:700;
+    color:#24335b;
+    margin-bottom:12px;
+}
+
+.edukasi-section-title p{
+    font-size:1rem;
+    color:#6f7787;
+    line-height:1.8;
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.edukasi-statistik-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.edukasi-stat-card{
+    background:#fff;
+    border-radius:22px;
+
+    padding:28px 22px;
+
+    display:flex;
+    align-items:center;
+    gap:18px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.06);
+
+    transition:.35s;
+    border:1px solid #f0f2f8;
+}
+
+.edukasi-stat-card:hover{
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 18px 45px rgba(0,0,0,.10);
+}
+
+/*======================================================
+ICON
+======================================================*/
+
+.edukasi-stat-card img{
+    width:68px;
+    height:68px;
+    flex-shrink:0;
+    object-fit:contain;
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.edukasi-stat-card h3{
+    font-size:2rem;
+    font-weight:700;
+    margin-bottom:8px;
+    line-height:1;
+}
+
+.edukasi-stat-card p{
+    font-size:.92rem;
+    color:#555;
+    line-height:1.65;
+}
+
+/*======================================================
+MEMBUAT H3 & P BERADA DALAM 1 KOLOM
+======================================================*/
+
+.edukasi-stat-card h3,
+.edukasi-stat-card p{
+    display:block;
+}
+
+.edukasi-stat-card h3{
+    width:100%;
+}
+
+.edukasi-stat-card p{
+    width:100%;
+}
+
+.edukasi-stat-card{
+    flex-wrap:wrap;
+}
+
+.edukasi-stat-card img{
+    margin-right:6px;
+}
+
+.edukasi-stat-card h3{
+    margin-left:86px;
+    margin-top:-62px;
+}
+
+.edukasi-stat-card p{
+    margin-left:86px;
+    margin-top:-2px;
+}
+
+/*======================================================
+WARNA ANGKA SESUAI ICON
+======================================================*/
+
+.edukasi-stat-card:nth-child(1) h3{
+    color:#d81b60;
+}
+
+.edukasi-stat-card:nth-child(2) h3{
+    color:#1976d2;
+}
+
+.edukasi-stat-card:nth-child(3) h3{
+    color:#d81b60;
+}
+
+.edukasi-stat-card:nth-child(4) h3{
+    color:#1976d2;
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:1200px){
+
+.edukasi-statistik-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.edukasi-statistik-section{
+
+padding:70px 20px;
+
+}
+
+.edukasi-section-title h2{
+
+font-size:1.9rem;
+
+}
+
+.edukasi-statistik-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.edukasi-stat-card{
+
+padding:24px 20px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.edukasi-stat-card{
+
+display:block;
+text-align:center;
+
+}
+
+.edukasi-stat-card img{
+
+margin:auto;
+display:block;
+margin-bottom:18px;
+width:62px;
+height:62px;
+
+}
+
+.edukasi-stat-card h3{
+
+margin:0;
+margin-bottom:10px;
+
+}
+
+.edukasi-stat-card p{
+
+margin:0;
+
+}
+
+}
+
+
+/*======================================================
+~ ~ ~ ~ ~ ~ ~ ~  TOPIK EDUKASI ~ ~ ~ ~ ~ ~
+======================================================*/
+
+.edukasi{
+    width:100%;
+    padding:90px 8%;
+    background:#fafcff;
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.edukasi-section-title{
+    text-align:center;
+    margin-bottom:55px;
+}
+
+.edukasi-section-title h2{
+    font-size:2.3rem;
+    font-weight:700;
+    color:#24335b;
+    margin-bottom:12px;
+}
+
+.edukasi-section-title p{
+    color:#6d7485;
+    font-size:1rem;
+    line-height:1.8;
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.edukasi-container{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:22px;
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.edukasi-box-pink{
+
+    position:relative;
+    overflow:hidden;
+
+    height:280px;
+
+    border-radius:18px;
+
+    background-size:cover;
+    background-position:center;
+
+    cursor:pointer;
+
+    transition:.45s;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    padding:24px;
+
+    box-shadow:
+    0 12px 30px rgba(0,0,0,.10);
+}
+
+.edukasi-box-pink:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 20px 45px rgba(0,0,0,.18);
+}
+
+/*======================================================
+IMAGE ZOOM
+======================================================*/
+
+.edukasi-box-pink::before{
+
+    content:"";
+
+    position:absolute;
+    inset:0;
+
+    background-image:inherit;
+    background-size:cover;
+    background-position:center;
+
+    transition:.5s;
+}
+
+.edukasi-box-pink:hover::before{
+
+    transform:scale(1.08);
+}
+
+/*======================================================
+OVERLAY
+======================================================*/
+
+.edukasi-overlay{
+
+    position:absolute;
+    inset:0;
+
+    background:
+    linear-gradient(
+    180deg,
+    rgba(0,0,0,.10) 0%,
+    rgba(209,27,108,.18) 30%,
+    rgba(209,27,108,.72) 100%);
+
+    z-index:1;
+}
+
+/*======================================================
+ICON
+======================================================*/
+
+.edukasi-box-pink img{
+
+    width:64px;
+    height:64px;
+
+    background:#fff;
+
+    border-radius:50%;
+
+    padding:14px;
+
+    object-fit:contain;
+
+    position:relative;
+    z-index:2;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.15);
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.edukasi-box-pink p{
+
+    position:relative;
+    z-index:2;
+
+    color:#fff;
+
+    font-size:1.35rem;
+
+    font-weight:700;
+
+    line-height:1.45;
+
+    margin-top:auto;
+
+    padding-bottom:18px;
+
+    text-shadow:
+    0 3px 8px rgba(0,0,0,.35);
+}
+
+/*======================================================
+ARROW
+======================================================*/
+
+.edukasi-arrow{
+
+    position:absolute;
+
+    right:18px;
+    bottom:18px;
+
+    width:42px;
+    height:42px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:22px;
+
+    color:#d11b6c;
+
+    font-weight:bold;
+
+    z-index:2;
+
+    transition:.35s;
+}
+
+.edukasi-box-pink:hover .edukasi-arrow{
+
+    transform:translateX(5px);
+    background:#2196f3;
+    color:#fff;
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:1200px){
+
+.edukasi-container{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.edukasi{
+
+padding:70px 20px;
+
+}
+
+.edukasi-container{
+
+grid-template-columns:1fr;
+
+}
+
+.edukasi-box-pink{
+
+height:250px;
+
+}
+
+.edukasi-box-pink p{
+
+font-size:1.15rem;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.edukasi-box-pink{
+
+height:220px;
+padding:20px;
+
+}
+
+.edukasi-box-pink img{
+
+width:58px;
+height:58px;
+
+}
+
+.edukasi-box-pink p{
+
+font-size:1.05rem;
+
+}
+
+.edukasi-arrow{
+
+width:38px;
+height:38px;
+font-size:18px;
+
+}
+
+}
+
+/*======================================================
+~ ~ ~ ~ ~ ~  ARTIKEL EDUKASI  ~ ~ ~ ~ ~
+======================================================*/
+
+.edukasi-artikel-section{
+    width:100%;
+    padding:90px 7%;
+    background:#fafcff;
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.edukasi-section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.edukasi-section-title h2{
+    font-size:34px;
+    font-weight:700;
+    color:#22315a;
+    margin-bottom:10px;
+}
+
+.edukasi-section-title p{
+    font-size:15px;
+    color:#6d7485;
+    line-height:1.8;
+}
+
+/*======================================================
+CONTAINER
+======================================================*/
+
+.edukasi-artikel-container{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:35px;
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.edukasi-artikel-box{
+
+    display:flex;
+    align-items:center;
+
+    gap:24px;
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:14px;
+
+    border:1px solid #edf1f8;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.07);
+
+    transition:.35s;
+}
+
+.edukasi-artikel-box:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 18px 45px rgba(0,0,0,.12);
+
+}
+
+/*======================================================
+IMAGE
+======================================================*/
+
+.edukasi-artikel-box img{
+
+    width:180px;
+
+    height:150px;
+
+    object-fit:cover;
+
+    border-radius:14px;
+
+    flex-shrink:0;
+
+    transition:.4s;
+
+}
+
+.edukasi-artikel-box:hover img{
+
+    transform:scale(1.05);
+
+}
+
+/*======================================================
+CONTENT
+======================================================*/
+
+.edukasi-artikel-content{
+    font-size:20px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.edukasi-artikel-content p{
+    font-size:14px;
+}
+
+/*======================================================
+TAG
+======================================================*/
+
+.edukasi-artikel-tag{
+
+    width:max-content;
+
+    padding:4px 20px;
+
+    border-radius:50px;
+
+    background:#d11b6c;
+
+    color:#fff;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    margin-bottom:14px;
+
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.edukasi-artikel-content h3{
+
+    font-size:26px;
+
+    color:#1f2d55;
+
+    font-weight:700;
+
+    line-height:1.35;
+
+    margin-bottom:14px;
+
+}
+
+/*======================================================
+DESCRIPTION
+======================================================*/
+
+.edukasi-artikel-content p{
+
+    color:#666;
+
+    font-size:15px;
+
+    line-height:1.75;
+
+    margin-bottom:18px;
+
+}
+
+/*======================================================
+BUTTON
+======================================================*/
+
+.edukasi-btn-article{
+
+    width:max-content;
+
+    text-decoration:none;
+
+    color:#d11b6c;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    position:relative;
+
+}
+
+.edukasi-btn-article::after{
+
+    content:"→";
+
+    margin-left:8px;
+
+    transition:.3s;
+
+}
+
+.edukasi-btn-article:hover{
+
+    color:#2196f3;
+
+}
+
+.edukasi-btn-article:hover::after{
+
+    margin-left:14px;
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:1200px){
+
+.edukasi-artikel-container{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.edukasi-artikel-section{
+
+padding:70px 20px;
+
+}
+
+.edukasi-artikel-box{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+.edukasi-artikel-box img{
+
+width:100%;
+
+height:220px;
+
+}
+
+.edukasi-section-title h2{
+
+font-size:28px;
+
+}
+
+.edukasi-artikel-content h3{
+
+font-size:22px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.edukasi-artikel-box{
+
+padding:12px;
+
+}
+
+.edukasi-artikel-box img{
+
+height:190px;
+
+}
+
+.edukasi-artikel-content h3{
+
+font-size:20px;
+
+}
+
+.edukasi-artikel-content p{
+
+font-size:14px;
+
+}
+
+}
+
+/*======================================================
+INFOGRAFIS
+======================================================*/
+
+.edukasi-infografis-section{
+    width:100%;
+    padding:90px 7%;
+    background:#fafcff;
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.edukasi-section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.edukasi-section-title h2{
+    font-size:34px;
+    font-weight:700;
+    color:#22315a;
+    margin-bottom:10px;
+}
+
+.edukasi-section-title p{
+    font-size:15px;
+    color:#6d7485;
+    line-height:1.8;
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.edukasi-infografis-grid{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:24px;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.edukasi-info-card{
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+    border:1px solid #edf1f8;
+    box-shadow:
+    0 10px 28px rgba(0,0,0,.06);
+    transition:.35s;
+    cursor:pointer;
+
+    padding: 14px;
+}
+
+.edukasi-info-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 18px 45px rgba(0,0,0,.12);
+
+}
+
+/*======================================================
+IMAGE
+======================================================*/
+
+.edukasi-info-card img{
+    width:100%;
+    height:145px;
+    object-fit:cover;
+    display:block;
+    transition:.4s;
+
+    border-radius: 12px;
+}
+
+.edukasi-info-card:hover img{
+
+    transform:scale(1.05);
+
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.edukasi-info-card h4{
+    text-align:center;
+    padding:18px 15px 20px;
+    color:#24335b;
+    font-size:17px;
+    font-weight:700;
+    line-height:1.45;
+    text-transform:uppercase;
+    letter-spacing:.3px;
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:1200px){
+
+.edukasi-infografis-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.edukasi-infografis-section{
+
+padding:70px 20px;
+
+}
+
+.edukasi-section-title h2{
+
+font-size:28px;
+
+}
+
+.edukasi-infografis-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.edukasi-info-card img{
+
+height:220px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.edukasi-info-card h4{
+
+font-size:15px;
+
+padding:16px;
+
+}
+
+.edukasi-info-card img{
+height:180px;
+}
+
+}
+
+/*======================================================
+VIDEO EDUKASI
+======================================================*/
+
+.edukasi-video-section{
+    width:100%;
+    padding:100px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+}
+
+/*======================================================
+BACKGROUND DECORATION
+======================================================*/
+
+.edukasi-video-section::before{
+    content:"";
+    position:absolute;
+    width:320px;
+    height:320px;
+    background:rgba(209,27,108,.05);
+    border-radius:50%;
+    top:-120px;
+    left:-120px;
+    filter:blur(20px);
+}
+
+.edukasi-video-section::after{
+    content:"";
+    position:absolute;
+    width:260px;
+    height:260px;
+    background:rgba(33,150,243,.05);
+    border-radius:50%;
+    bottom:-100px;
+    right:-100px;
+    filter:blur(20px);
+}
+
+/*======================================================
+TITLE
+menggunakan class yang sama dengan section lain
+======================================================*/
+
+.edukasi-video-section .edukasi-section-title{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    margin-bottom:55px;
+}
+
+.edukasi-video-section .edukasi-section-title h2{
+
+    font-size:2.3rem;
+    font-weight:700;
+    color:#22315a;
+    margin-bottom:14px;
+
+}
+
+.edukasi-video-section .edukasi-section-title p{
+
+    max-width:720px;
+    margin:auto;
+
+    font-size:1rem;
+    line-height:1.8;
+
+    color:#6c7486;
+
+}
+
+/*======================================================
+VIDEO CARD
+======================================================*/
+
+.edukasi-video-container{
+
+    position:relative;
+    z-index:2;
+
+    width:100%;
+    max-width:980px;
+
+    margin:auto;
+
+    background:#ffffff;
+
+    border-radius:24px;
+
+    padding:18px;
+
+    border:1px solid rgba(0,0,0,.05);
+
+    box-shadow:
+    0 12px 35px rgba(0,0,0,.05);
+
+    transition:.35s ease;
+
+}
+
+.edukasi-video-container:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.10);
+
+}
+
+/*======================================================
+IFRAME
+======================================================*/
+
+.edukasi-video-container iframe{
+
+    width:100%;
+    aspect-ratio:16/9;
+
+    display:block;
+
+    border:none;
+
+    border-radius:18px;
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:992px){
+
+.edukasi-video-section{
+
+padding:80px 40px;
+
+}
+
+.edukasi-video-container{
+
+max-width:100%;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.edukasi-video-section{
+
+padding:70px 25px;
+
+}
+
+.edukasi-video-section .edukasi-section-title{
+
+margin-bottom:40px;
+
+}
+
+.edukasi-video-section .edukasi-section-title h2{
+
+font-size:2rem;
+
+}
+
+.edukasi-video-section .edukasi-section-title p{
+
+font-size:.95rem;
+
+}
+
+.edukasi-video-container{
+
+padding:14px;
+border-radius:20px;
+
+}
+
+.edukasi-video-container iframe{
+
+border-radius:14px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.edukasi-video-section{
+
+padding:60px 18px;
+
+}
+
+.edukasi-video-section .edukasi-section-title h2{
+
+font-size:1.7rem;
+
+}
+
+.edukasi-video-section .edukasi-section-title p{
+
+font-size:.9rem;
+
+line-height:1.7;
+
+}
+
+.edukasi-video-container{
+
+padding:10px;
+
+border-radius:16px;
+
+}
+
+.edukasi-video-container iframe{
+
+border-radius:12px;
+
+}
+
+}
+
+/*======================================================
+QUIZ INTERAKTIF
+======================================================*/
+
+.edukasi-quiz-section{
+    width:100%;
+    padding:100px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+}
+
+/*======================================================
+BACKGROUND DECORATION
+======================================================*/
+
+.edukasi-quiz-section::before{
+    content:"";
+    position:absolute;
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    top:-120px;
+    left:-120px;
+    filter:blur(30px);
+}
+
+.edukasi-quiz-section::after{
+    content:"";
+    position:absolute;
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    bottom:-120px;
+    right:-120px;
+    filter:blur(30px);
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.edukasi-quiz-section .edukasi-section-title{
+    text-align:center;
+    margin-bottom:55px;
+    position:relative;
+    z-index:2;
+}
+
+.edukasi-quiz-section .edukasi-section-title h2{
+    font-size:2.3rem;
+    font-weight:700;
+    color:#22315a;
+    margin-bottom:14px;
+}
+
+.edukasi-quiz-section .edukasi-section-title p{
+    max-width:650px;
+    margin:auto;
+    color:#6c7486;
+    font-size:1rem;
+    line-height:1.8;
+}
+
+/*======================================================
+QUIZ CARD
+======================================================*/
+
+.edukasi-quiz-card{
+
+    position:relative;
+    z-index:2;
+
+    max-width:760px;
+
+    margin:auto;
+
+    background:#fff;
+
+    border-radius:26px;
+
+    padding:50px;
+
+    border:1px solid rgba(0,0,0,.05);
+
+    box-shadow:
+        0 12px 35px rgba(0,0,0,.06);
+
+    transition:.35s;
+}
+
+.edukasi-quiz-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+        0 22px 50px rgba(0,0,0,.10);
+
+}
+
+/*======================================================
+QUESTION
+======================================================*/
+
+.edukasi-quiz-card h3{
+
+    font-size:1.6rem;
+
+    font-weight:600;
+
+    color:#22315a;
+
+    line-height:1.7;
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+/*======================================================
+OPTIONS
+======================================================*/
+
+.edukasi-quiz-options{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+/*======================================================
+BUTTON
+======================================================*/
+
+.edukasi-quiz-options button{
+
+    width:180px;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    background:#f5f7fc;
+
+    color:#22315a;
+
+    border:2px solid transparent;
+
+}
+
+/* Tombol Ya */
+
+.edukasi-quiz-options button:first-child{
+
+    background:linear-gradient(135deg,#d11b6c,#ff4f8b);
+
+    color:#fff;
+
+    box-shadow:
+        0 10px 25px rgba(209,27,108,.25);
+
+}
+
+/* Tombol Tidak */
+
+.edukasi-quiz-options button:last-child{
+
+    background:#fff;
+
+    color:#2196f3;
+
+    border:2px solid #2196f3;
+
+}
+
+/* Hover */
+
+.edukasi-quiz-options button:hover{
+
+    transform:translateY(-4px);
+
+}
+
+.edukasi-quiz-options button:first-child:hover{
+
+    box-shadow:
+        0 15px 30px rgba(209,27,108,.35);
+
+}
+
+.edukasi-quiz-options button:last-child:hover{
+
+    background:#2196f3;
+
+    color:#fff;
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:992px){
+
+.edukasi-quiz-section{
+
+padding:80px 40px;
+
+}
+
+.edukasi-quiz-card{
+
+padding:40px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.edukasi-quiz-section{
+
+padding:70px 25px;
+
+}
+
+.edukasi-quiz-section .edukasi-section-title{
+
+margin-bottom:40px;
+
+}
+
+.edukasi-quiz-section .edukasi-section-title h2{
+
+font-size:2rem;
+
+}
+
+.edukasi-quiz-card{
+
+padding:35px 25px;
+
+}
+
+.edukasi-quiz-card h3{
+
+font-size:1.3rem;
+
+margin-bottom:30px;
+
+}
+
+.edukasi-quiz-options{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.edukasi-quiz-options button{
+
+width:100%;
+max-width:320px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.edukasi-quiz-section{
+
+padding:60px 18px;
+
+}
+
+.edukasi-quiz-section .edukasi-section-title h2{
+
+font-size:1.7rem;
+
+}
+
+.edukasi-quiz-section .edukasi-section-title p{
+
+font-size:.9rem;
+
+}
+
+.edukasi-quiz-card{
+
+padding:30px 20px;
+
+border-radius:20px;
+
+}
+
+.edukasi-quiz-card h3{
+
+font-size:1.15rem;
+
+line-height:1.6;
+
+}
+
+.edukasi-quiz-options button{
+
+height:52px;
+
+font-size:15px;
+
+}
+
+}
+
+/*======================================================
+TESTIMONIAL SECTION
+======================================================*/
+
+.edukasi-testimonial-section{
+    width:100%;
+    padding:100px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+}
+
+/*======================================================
+BACKGROUND DECORATION
+======================================================*/
+
+.edukasi-testimonial-section::before{
+    content:"";
+    position:absolute;
+    top:-120px;
+    left:-120px;
+    width:320px;
+    height:320px;
+    background:rgba(209,27,108,.05);
+    border-radius:50%;
+    filter:blur(35px);
+}
+
+.edukasi-testimonial-section::after{
+    content:"";
+    position:absolute;
+    bottom:-120px;
+    right:-120px;
+    width:280px;
+    height:280px;
+    background:rgba(33,150,243,.05);
+    border-radius:50%;
+    filter:blur(35px);
+}
+
+/*======================================================
+SECTION TITLE
+======================================================*/
+
+.edukasi-testimonial-section .edukasi-section-title{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.edukasi-testimonial-section .edukasi-section-title h2{
+    font-size:2.3rem;
+    font-weight:700;
+    color:#22315a;
+    margin-bottom:14px;
+}
+
+.edukasi-testimonial-section .edukasi-section-title p{
+    max-width:720px;
+    margin:auto;
+    color:#6d7485;
+    font-size:1rem;
+    line-height:1.8;
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.edukasi-testimonial-container{
+    position:relative;
+    z-index:2;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:28px;
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.edukasi-testimonial-card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    padding:32px;
+
+    border:1px solid #edf1f8;
+
+    box-shadow:
+        0 12px 35px rgba(0,0,0,.05);
+
+    transition:.35s ease;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    min-height:260px;
+
+}
+
+.edukasi-testimonial-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 22px 50px rgba(0,0,0,.10);
+
+}
+
+/*======================================================
+QUOTE ICON
+======================================================*/
+
+.quote-icon{
+
+    font-size:32px;
+
+    color:#d11b6c;
+
+    margin-bottom:20px;
+
+}
+
+/*======================================================
+MESSAGE
+======================================================*/
+
+.edukasi-testimonial-card p{
+
+    color:#555;
+
+    font-size:15px;
+
+    line-height:1.9;
+
+    font-style:italic;
+
+    margin-bottom:28px;
+
+    flex:1;
+
+}
+
+/*======================================================
+USER
+======================================================*/
+
+.edukasi-testimonial-user{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding-top:18px;
+
+    border-top:1px solid #eef2f8;
+
+}
+
+/*======================================================
+AVATAR
+======================================================*/
+
+.edukasi-testimonial-user img{
+
+    width:56px;
+
+    height:56px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid #fff;
+
+    box-shadow:
+        0 6px 18px rgba(0,0,0,.10);
+
+}
+
+/*======================================================
+NAME
+======================================================*/
+
+.edukasi-testimonial-user span{
+
+    font-size:16px;
+
+    font-weight:600;
+
+    color:#22315a;
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:992px){
+
+.edukasi-testimonial-section{
+    padding:80px 40px;
+}
+
+}
+
+@media(max-width:768px){
+
+.edukasi-testimonial-section{
+    padding:70px 25px;
+}
+
+.edukasi-testimonial-section .edukasi-section-title{
+    margin-bottom:45px;
+}
+
+.edukasi-testimonial-section .edukasi-section-title h2{
+    font-size:2rem;
+}
+
+.edukasi-testimonial-section .edukasi-section-title p{
+    font-size:.95rem;
+}
+
+.edukasi-testimonial-card{
+    padding:26px;
+}
+
+.quote-icon{
+    font-size:28px;
+}
+
+}
+
+@media(max-width:480px){
+
+.edukasi-testimonial-section{
+    padding:60px 18px;
+}
+
+.edukasi-testimonial-section .edukasi-section-title h2{
+    font-size:1.7rem;
+}
+
+.edukasi-testimonial-section .edukasi-section-title p{
+    font-size:.9rem;
+    line-height:1.7;
+}
+
+.edukasi-testimonial-card{
+    padding:22px;
+    border-radius:18px;
+}
+
+.edukasi-testimonial-card p{
+    font-size:14px;
+}
+
+.edukasi-testimonial-user img{
+    width:50px;
+    height:50px;
+}
+
+.edukasi-testimonial-user span{
+    font-size:15px;
+}
+
+}
+
+/*======================================================
+FAQ SECTION
+======================================================*/
+
+.edukasi-faq-section{
+    width:100%;
+    padding:100px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+}
+
+/*======================================================
+BACKGROUND DECORATION
+======================================================*/
+
+.edukasi-faq-section::before{
+    content:"";
+    position:absolute;
+    width:320px;
+    height:320px;
+    top:-140px;
+    right:-140px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    filter:blur(35px);
+}
+
+.edukasi-faq-section::after{
+    content:"";
+    position:absolute;
+    width:280px;
+    height:280px;
+    bottom:-120px;
+    left:-120px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    filter:blur(35px);
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.edukasi-faq-section .edukasi-section-title{
+
+    position:relative;
+    z-index:2;
+
+    text-align:center;
+
+    margin-bottom:55px;
+
+}
+
+.edukasi-faq-section .edukasi-section-title h2{
+
+    font-size:2.3rem;
+
+    font-weight:700;
+
+    color:#22315a;
+
+    margin-bottom:14px;
+
+}
+
+.edukasi-faq-section .edukasi-section-title p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    color:#6d7485;
+
+    font-size:1rem;
+
+    line-height:1.8;
+
+}
+
+/*======================================================
+FAQ CONTAINER
+======================================================*/
+
+.edukasi-faq-container{
+
+    position:relative;
+    z-index:2;
+
+    max-width:900px;
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+/*======================================================
+DETAILS
+======================================================*/
+
+.edukasi-faq-container details{
+
+    background:#fff;
+
+    border:1px solid #edf1f8;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    transition:.35s;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.05);
+
+}
+
+.edukasi-faq-container details:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+        0 18px 40px rgba(0,0,0,.08);
+
+}
+
+/*======================================================
+SUMMARY
+======================================================*/
+
+.edukasi-faq-container summary{
+
+    list-style:none;
+
+    cursor:pointer;
+
+    padding:22px 28px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    color:#22315a;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    transition:.3s;
+
+}
+
+.edukasi-faq-container summary::-webkit-details-marker{
+
+    display:none;
+
+}
+
+/*======================================================
+CUSTOM ICON
+======================================================*/
+
+.edukasi-faq-container summary::after{
+
+    content:"+";
+
+    width:34px;
+
+    height:34px;
+
+    border-radius:50%;
+
+    background:#f4f6fb;
+
+    color:#d11b6c;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    transition:.35s;
+
+}
+
+.edukasi-faq-container details[open] summary::after{
+
+    content:"−";
+
+    background:#d11b6c;
+
+    color:#fff;
+
+    transform:rotate(180deg);
+
+}
+
+/*======================================================
+CONTENT
+======================================================*/
+
+.edukasi-faq-container details p{
+
+    padding:0 28px 24px;
+
+    color:#666;
+
+    font-size:15px;
+
+    line-height:1.9;
+
+    animation:faqFade .35s ease;
+
+}
+
+/*======================================================
+OPEN STATE
+======================================================*/
+
+.edukasi-faq-container details[open]{
+
+    border-color:#d11b6c;
+
+}
+
+/*======================================================
+ANIMATION
+======================================================*/
+
+@keyframes faqFade{
+
+    from{
+        opacity:0;
+        transform:translateY(-10px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:992px){
+
+.edukasi-faq-section{
+
+padding:80px 40px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.edukasi-faq-section{
+
+padding:70px 25px;
+
+}
+
+.edukasi-faq-section .edukasi-section-title{
+
+margin-bottom:40px;
+
+}
+
+.edukasi-faq-section .edukasi-section-title h2{
+
+font-size:2rem;
+
+}
+
+.edukasi-faq-container summary{
+
+padding:20px;
+
+font-size:16px;
+
+}
+
+.edukasi-faq-container details p{
+
+padding:0 20px 20px;
+
+font-size:14px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.edukasi-faq-section{
+
+padding:60px 18px;
+
+}
+
+.edukasi-faq-section .edukasi-section-title h2{
+
+font-size:1.7rem;
+
+}
+
+.edukasi-faq-container summary{
+
+font-size:15px;
+
+padding:18px;
+
+}
+
+.edukasi-faq-container summary::after{
+
+width:30px;
+height:30px;
+font-size:18px;
+
+}
+
+.edukasi-faq-container details p{
+
+padding:0 18px 18px;
+
+line-height:1.8;
+
+}
+
+}
+
+/*======================================================
+CTA SECTION
+======================================================*/
+
+.edukasi-cta-section{
+
+    width:100%;
+    padding:110px 7%;
+
+    position:relative;
+    overflow:hidden;
+
+    background:linear-gradient(
+        135deg,
+        #d11b6c 0%,
+        #c2185b 45%,
+        #2196f3 100%
+    );
+
+}
+
+/*======================================================
+BACKGROUND EFFECT
+======================================================*/
+
+.edukasi-cta-section::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:380px;
+    height:380px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.08);
+
+    top:-180px;
+    left:-120px;
+
+    filter:blur(15px);
+
+}
+
+.edukasi-cta-section::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:320px;
+    height:320px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.06);
+
+    bottom:-160px;
+    right:-120px;
+
+    filter:blur(15px);
+
+}
+
+/*======================================================
+CONTENT
+======================================================*/
+
+.edukasi-cta-content{
+
+    position:relative;
+    z-index:2;
+
+    max-width:850px;
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.edukasi-cta-content h2{
+
+    font-size:2.7rem;
+
+    font-weight:700;
+
+    color:#fff;
+
+    margin-bottom:20px;
+
+    letter-spacing:.3px;
+
+}
+
+/*======================================================
+DESCRIPTION
+======================================================*/
+
+.edukasi-cta-content p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    color:rgba(255,255,255,.92);
+
+    font-size:17px;
+
+    line-height:1.9;
+
+    margin-bottom:45px;
+
+}
+
+/*======================================================
+BUTTON GROUP
+======================================================*/
+
+.edukasi-cta-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:22px;
+
+    flex-wrap:wrap;
+
+}
+
+/*======================================================
+PRIMARY BUTTON
+======================================================*/
+
+.edukasi-cta-button{
+
+    text-decoration:none;
+
+    padding:16px 34px;
+
+    border-radius:50px;
+
+    background:#fff;
+
+    color:#d11b6c;
+
+    font-weight:600;
+
+    font-size:16px;
+
+    transition:.35s;
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,.18);
+
+}
+
+.edukasi-cta-button:hover{
+
+    transform:translateY(-5px);
+
+    background:#fafafa;
+
+    box-shadow:
+        0 18px 40px rgba(0,0,0,.25);
+
+}
+
+/*======================================================
+OUTLINE BUTTON
+======================================================*/
+
+.cta-button-outline{
+
+    text-decoration:none;
+
+    padding:16px 34px;
+
+    border-radius:50px;
+
+    border:2px solid rgba(255,255,255,.9);
+
+    color:#fff;
+
+    font-weight:600;
+
+    font-size:16px;
+
+    transition:.35s;
+
+}
+
+.cta-button-outline:hover{
+
+    background:#fff;
+
+    color:#2196f3;
+
+    transform:translateY(-5px);
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:992px){
+
+.edukasi-cta-section{
+
+padding:90px 40px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.edukasi-cta-section{
+
+padding:80px 25px;
+
+}
+
+.edukasi-cta-content h2{
+
+font-size:2.2rem;
+
+}
+
+.edukasi-cta-content p{
+
+font-size:15px;
+
+}
+
+.edukasi-cta-buttons{
+
+flex-direction:column;
+
+gap:18px;
+
+}
+
+.edukasi-cta-button,
+.cta-button-outline{
+
+width:260px;
+
+text-align:center;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.edukasi-cta-section{
+
+padding:70px 18px;
+
+}
+
+.edukasi-cta-content h2{
+
+font-size:1.8rem;
+
+}
+
+.edukasi-cta-content p{
+
+font-size:14px;
+
+line-height:1.8;
+
+}
+
+.edukasi-cta-button,
+.cta-button-outline{
+
+width:100%;
+
+padding:15px;
+
+font-size:15px;
+
+}
+
 }

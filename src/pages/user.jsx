@@ -1,211 +1,533 @@
 import React, { useEffect, useState } from "react";
-import axios from "axios"; // ✅ tambahan untuk API
+import axios from "axios";
+
+import {
+  FaPen,
+  FaUserShield,
+  FaEnvelope,
+  FaCalendarAlt,
+  FaBookOpen,
+  FaDonate,
+  FaGraduationCap,
+  FaUserEdit,
+  FaLock,
+  FaBell,
+  FaSignOutAlt,
+  FaChevronRight,
+  FaChartLine,
+  FaCog,
+} from "react-icons/fa";
+import "./css/style.css";
 import "./css/user.css";
-import "./css/style.css"; // style global
 
 const User = () => {
-  const [userData, setUserData] = useState({
-    name: "",
-    email: "",
-    role: "",
-    joined: "",
-    storiesCount: 0,
-    likesCount: 0,
-    photo: "",
+
+  /* ==========================================
+      USER LOGIN
+  ========================================== */
+
+  const [user, setUser] = useState(null);
+
+  /* ==========================================
+      USER ACTIVITY
+  ========================================== */
+
+  const [activity, setActivity] = useState({
+
+    storyCount: 0,
+
+    totalDonation: 0,
+
+    programCount: 0,
+
   });
 
-  const [isEditing, setIsEditing] = useState(false);
-  const [previewPhoto, setPreviewPhoto] = useState("");
+  /* ==========================================
+      LOAD USER
+  ========================================== */
 
   useEffect(() => {
 
-    // ✅ Ambil token jika ada login
-    const token = localStorage.getItem("token");
+    const userData = JSON.parse(
+      localStorage.getItem("user")
+    );
 
-    // ✅ Ambil data user dari backend
-    axios.get("http://localhost:5000/api/users", {
-      headers: {
-        Authorization: `Bearer ${token}`
-      }
-    })
-    .then(res => {
+    if (userData) {
 
-      const user = res.data;
+      setUser(userData);
 
-      const formattedUser = {
-        name: user.name,
-        email: user.email,
-        role: user.role || "Pengguna",
-        joined: user.created_at
-          ? new Date(user.created_at).toLocaleDateString("id-ID")
-          : "",
-        storiesCount: user.storiesCount || 0,
-        likesCount: user.likesCount || 0,
-        photo: user.photo || "/assets/profile-default.png",
-      };
-
-      setUserData(formattedUser);
-      setPreviewPhoto(formattedUser.photo);
-
-      // simpan juga ke localStorage (backup)
-      localStorage.setItem("userData", JSON.stringify(formattedUser));
-
-    })
-    .catch(() => {
-
-      // fallback jika backend tidak tersedia
-      const storedUser = JSON.parse(localStorage.getItem("userData")) || {
-        name: "Dina Kartika",
-        email: "dina.kartika@example.com",
-        role: "Pengguna",
-        joined: "12 Maret 2024",
-        storiesCount: 5,
-        likesCount: 132,
-        photo: "/assets/profile-dina.jpg",
-      };
-
-      setUserData(storedUser);
-      setPreviewPhoto(storedUser.photo);
-    });
+    }
 
   }, []);
 
-  // === Edit mode toggle ===
-  const handleEdit = () => {
-    setIsEditing(true);
-  };
+  /* ==========================================
+      LOAD USER ACTIVITY
+  ========================================== */
 
-  // === Menyimpan perubahan ===
-  const handleSave = (e) => {
-    e.preventDefault();
-    localStorage.setItem("userData", JSON.stringify(userData));
-    setIsEditing(false);
-    alert("Profil berhasil diperbarui ✅");
-  };
+  useEffect(() => {
 
-  // === Logout ===
-  const handleLogout = () => {
-    const confirmLogout = window.confirm("Apakah kamu yakin ingin logout?");
-    if (confirmLogout) {
-      localStorage.removeItem("userData");
-      localStorage.removeItem("token"); // ✅ tambahan
-      alert("Kamu telah logout. Sampai jumpa lagi! 👋");
-      window.location.href = "/login";
+    const token = localStorage.getItem("token");
+
+    if (token) {
+
+      fetchActivity();
+
     }
+
+  }, []);
+
+  /* ==========================================
+      GET ACTIVITY FROM BACKEND
+  ========================================== */
+
+  const fetchActivity = async () => {
+
+    try {
+
+      const token = localStorage.getItem("token");
+
+      if (!token) return;
+
+      const response = await axios.get(
+
+        "http://localhost:5000/api/user/activity",
+
+        {
+
+          headers: {
+
+            Authorization: `Bearer ${token}`,
+
+          },
+
+        }
+
+      );
+
+      setActivity(response.data);
+
+    } catch (error) {
+
+      console.error("Activity Error :", error);
+
+    }
+
   };
 
-  // === Ubah foto profil (preview) ===
-  const handlePhotoChange = (event) => {
-    const file = event.target.files[0];
-    if (file) {
-      const imageUrl = URL.createObjectURL(file);
-      setPreviewPhoto(imageUrl);
-      setUserData({ ...userData, photo: imageUrl });
-    }
+  /* ==========================================
+      FORMAT TANGGAL
+  ========================================== */
+
+  const formatDate = (date) => {
+
+    if (!date) return "-";
+
+    return new Date(date).toLocaleDateString(
+
+      "id-ID",
+
+      {
+
+        day: "numeric",
+
+        month: "long",
+
+        year: "numeric",
+
+      }
+
+    );
+
   };
 
   return (
-    <section className="user-container">
-      {/* === Header Profil === */}
-      <div className="user-header">
-        <div className="avatar-wrapper">
-          <img
-            src={previewPhoto || "/assets/profile-default.png"}
-            alt="User Avatar"
-            className="user-avatar"
-          />
-          {isEditing && (
-            <div className="avatar-overlay">
-              <label htmlFor="photo-upload" className="change-photo-text">
-                Ubah Foto
-              </label>
-              <input
-                id="photo-upload"
-                type="file"
-                accept="image/*"
-                onChange={handlePhotoChange}
-                style={{ display: "none" }}
-              />
+
+    <div className="user-page">
+
+      {/* ========== NAVBAR ========== */}
+      <header className="main-header">
+        <div className="logo">
+          <img src="/assets/logo-gambar.png" alt="Logo Icon" className="logo-img"/>
+          <img src="/assets/logo-nama.png" alt="Logo Nama"className="logo-text"/>
+        </div>
+        <div className="nav-wrapper">
+          <nav>
+            <a href="/dashboard" className="nav-link">Beranda</a>
+            <a href="/tentangkami" className="nav-link">Tentang Kami</a>
+            <a href="/edukasi" className="nav-link">Edukasi</a>
+            <div className="dropdown">
+              <a href="/program" className="dropdown-toggle nav-link">Program
+                <img src="/assets/icons-expand-arrow.png" className="nav-icon" alt="Expand Icon"/>
+              </a>
+              <div className="dropdown-menu">
+                <a href="/testimoni" className="nav-link">Testimoni</a>
+                <a href="/laporan" className="nav-link">Laporan</a>
+                <a href="/donasi" className="nav-link">Donasi</a> 
+                <a href="/user" className="nav-link active">User</a>
+              </div>
             </div>
-          )}
+          </nav>
+        </div>
+      </header>
+
+      {/* =======================================================
+                        HERO PROFILE
+      ======================================================== */}
+
+      <section className="user-hero">
+
+        <div className="user-profile-card">
+
+          {/* Background Decoration */}
+          <div className="user-bg-circle user-bg-circle1"></div>
+          <div className="user-bg-circle user-bg-circle2"></div>
+
+          {/* LEFT */}
+          <div className="user-profile-left">
+
+            <div className="user-profile-image">
+
+              <img
+                src="/assets/girl.jpeg"
+                alt="Profile"
+                className="user-profile"
+              />
+
+              <button className="user-edit-photo-btn">
+                <FaPen />
+              </button>
+
+            </div>
+
+          </div>
+
+          {/* RIGHT */}
+          <div className="user-profile-right">
+
+            <h1>{user?.name}</h1>
+
+            <div className="user-role">
+
+              <FaUserShield />
+
+              <span>
+              {
+              user?.role === "admin"
+              ? "Administrator"
+              : "User"
+              }
+              </span>
+
+            </div>
+
+            <div className="user-info">
+
+              <div className="user-info-item">
+
+                <FaEnvelope />
+
+                <span>{user?.email}</span>
+
+              </div>
+
+              <div className="user-info-item">
+
+                <FaCalendarAlt />
+
+                <span>
+                Bergabung sejak {formatDate(user?.created_at)}
+                </span>
+
+              </div>
+
+            </div>
+
+          </div>
+
         </div>
 
-        {isEditing ? (
-          <>
-            <input
-              type="text"
-              value={userData.name}
-              onChange={(e) => setUserData({ ...userData, name: e.target.value })}
-              className="edit-input"
-              placeholder="Nama Lengkap"
-            />
-            <input
-              type="email"
-              value={userData.email}
-              onChange={(e) => setUserData({ ...userData, email: e.target.value })}
-              className="edit-input"
-              placeholder="Email"
-            />
-          </>
-        ) : (
-          <>
-            <h2>{userData.name}</h2>
-            <p>{userData.email}</p>
-          </>
-        )}
-      </div>
+      </section>
 
-      {/* === Info Dasar === */}
-      <div className="user-info">
-        <div className="info-item">
-          <h4>Peran</h4>
-          <p>{userData.role}</p>
-        </div>
-        <div className="info-item">
-          <h4>Bergabung Sejak</h4>
-          <p>{userData.joined}</p>
-        </div>
-      </div>
 
-      {/* === Statistik === */}
-      <div className="user-stats">
-        <div className="stat-card">
-          <h3>{userData.storiesCount}</h3>
-          <p>Cerita Dibagikan</p>
-        </div>
-        <div className="stat-card">
-          <h3>{userData.likesCount}</h3>
-          <p>Dukungan Diterima ❤️</p>
-        </div>
-      </div>
+      {/* =======================================================
+                    AKTIVITAS SAYA
+      ======================================================= */}
 
-      {/* === Tombol Aksi === */}
-      <div className="user-actions">
-        {isEditing ? (
-          <>
-            <button className="save-btn" onClick={handleSave}>
-              Simpan Perubahan
+      <section className="user-activity-section">
+        
+        <div className="user-activity-container">
+          
+          <div className="user-activity-header">
+            
+            <h2>
+              
+              <FaChartLine className="section-icon" />
+              Aktivitas Saya
+            </h2>
+            
+            <p>Ringkasan aktivitas akun Anda.</p>
+            
+            </div>
+            
+            <div className="user-activity-grid">
+              
+              {/* ================= CERITA ================= */}
+          
+              <div className="user-activity-card">
+                
+                <div className="user-activity-icon pink">
+                  <FaBookOpen />
+                </div>
+                
+                <h3>Cerita Dibagikan</h3>
+                
+                <span className="user-activity-value">
+                  
+                  {activity.storyCount}
+
+                </span>
+                
+                <p>Cerita</p>
+
+              </div>
+
+              {/* ================= DONASI ================= */}
+
+              <div className="user-activity-card">
+
+                <div className="user-activity-icon gradient">
+                  <FaDonate />
+                </div>
+                
+                <h3>Total Donasi</h3>
+                
+                <span className="user-activity-value">
+                  
+                  Rp{" "}
+                  {Number(activity.totalDonation).toLocaleString("id-ID")}
+
+                </span>
+                
+                <p>Donasi</p>
+
+              </div>
+
+              
+              {/* ================= PROGRAM ================= */}
+
+              <div className="user-activity-card">
+                
+                <div className="user-activity-icon blue">
+                  <FaGraduationCap />
+                </div>
+                <h3>Program Diikuti</h3>
+                <span className="user-activity-value">
+                  {activity.programCount}
+                </span>
+                  <p>Program</p>
+
+              </div>
+            
+            </div>
+
+          </div>
+
+      </section>
+
+      {/* =======================================================
+                    PENGATURAN
+      ======================================================= */}
+
+      <section className="user-setting-section">
+
+        <div className="user-activity-container">
+
+          <div className="user-setting-header">
+
+            <h2>
+
+              <FaCog className="section-icon" />
+
+              Pengaturan
+
+            </h2>
+
+            <p>Kelola akun dan preferensi Anda.</p>
+
+          </div>
+
+          <div className="user-setting-list">
+
+            
+            {/* ================= EDIT PROFIL ================= */}
+
+            <button className="user-setting-item">
+
+              <div className="user-setting-left">
+
+                <div className="user-setting-icon pink">
+
+                  <FaUserEdit />
+
+                </div>
+
+                <span>Edit Profil</span>
+
+              </div>
+
+              <FaChevronRight className="user-setting-arrow" />
+
             </button>
+
+            {/* ================= PASSWORD ================= */}
+
+            <button className="user-setting-item">
+
+              <div className="user-setting-left">
+
+                <div className="user-setting-icon blue">
+
+                  <FaLock />
+
+                </div>
+
+                <span>Ubah Password</span>
+
+              </div>
+
+              <FaChevronRight className="user-setting-arrow" />
+
+            </button>
+
+            {/* ================= NOTIFIKASI ================= */}
+
+            <button className="user-setting-item">
+
+              <div className="user-setting-left">
+
+                <div className="user-setting-icon yellow">
+
+                  <FaBell />
+
+                </div>
+
+                <span>Notifikasi</span>
+
+              </div>
+
+              <FaChevronRight className="user-setting-arrow" />
+
+            </button>
+
+            {/* ================= LOGOUT ================= */}
+
             <button
-              className="cancel-btn"
-              onClick={() => setIsEditing(false)}
+              className="user-setting-item logout-item"
+              onClick={() => {
+
+                localStorage.removeItem("token");
+                localStorage.removeItem("user");
+
+                window.location.href = "/login";
+
+              }}
             >
-              Batal
+
+              <div className="user-setting-left">
+
+                <div className="user-setting-icon red">
+
+                  <FaSignOutAlt />
+
+                </div>
+
+                <span>Logout</span>
+
+              </div>
+
+              <FaChevronRight className="user-setting-arrow" />
+
             </button>
-          </>
-        ) : (
-          <>
-            <button className="edit-btn" onClick={handleEdit}>
-              Edit Profil
-            </button>
-            <button className="logout-btn" onClick={handleLogout}>
-              Logout
-            </button>
-          </>
-        )}
-      </div>
-    </section>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      {/* =======================================================
+                        FOOTER
+      ======================================================= */}
+
+      <footer className="main-footer">
+
+        <div className="socials-container">
+
+          <a href="#">
+
+            <img
+              src="/assets/icons-facebook.png"
+              alt="Facebook"
+              className="social-icon"
+            />
+
+          </a>
+
+          <a href="#">
+
+            <img
+              src="/assets/icons-instagram.png"
+              alt="Instagram"
+              className="social-icon"
+            />
+
+          </a>
+
+          <a href="#">
+
+            <img
+              src="/assets/icons-twitter.png"
+              alt="Twitter"
+              className="social-icon"
+            />
+
+          </a>
+
+          <a href="#">
+
+            <img
+              src="/assets/icons-youtube.png"
+              alt="YouTube"
+              className="social-icon"
+            />
+
+          </a>
+
+        </div>
+
+        <div className="footer-links-container">
+
+          <a href="/tentangkami">Tentang Kami</a>
+
+          <a href="#">FAQ</a>
+
+          <a href="#">Hubungi Kami</a>
+
+        </div>
+
+        <p className="copyright-text">
+
+          &copy; 2025 GenderEqual
+
+        </p>
+
+      </footer>
+      
+    </div>
+
   );
+
 };
+
 
 export default User;

@@ -1,0 +1,144 @@
+/* =========================================
+   QUIZ START PAGE
+========================================= */
+
+/* BACKGROUND */
+.quiz-bg {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  background: linear-gradient(135deg, #e9dcff, #f8d7ff);
+  font-family: "Poppins", sans-serif;
+
+  box-sizing: border-box;
+}
+
+/* CARD */
+.quiz-card {
+  width: 100%;
+  max-width: 400px;
+
+  background: #ffffff;
+  border-radius: 30px;
+
+  padding: 35px 30px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+
+  box-sizing: border-box;
+}
+
+/* START CARD */
+.start-card {
+  text-align: center;
+}
+
+/* TITLE */
+.quiz-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2b2b2b;
+
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+/* DESCRIPTION */
+.quiz-desc {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #555;
+
+  margin-bottom: 28px;
+}
+
+/* INFO BOX WRAPPER */
+.quiz-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  margin-bottom: 10px;
+}
+
+/* INFO ITEM */
+.info-item {
+  background: #f3f3f3;
+
+  padding: 14px 16px;
+
+  border-radius: 14px;
+
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+
+  transition: 0.3s ease;
+}
+
+/* ACTIVE INFO ITEM */
+.info-item.active {
+  border: 2px solid #6a5af9;
+  background: #ecebff;
+  color: #4a38e0;
+}
+
+/* BUTTON */
+.quiz-main-btn {
+  width: 100%;
+
+  margin-top: 25px;
+  padding: 15px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: linear-gradient(90deg, #6a5af9, #d11b6c);
+
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.quiz-main-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+/* BUTTON ACTIVE */
+.quiz-main-btn:active {
+  transform: scale(0.98);
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 480px) {
+  .quiz-card {
+    padding: 30px 22px;
+    border-radius: 24px;
+  }
+
+  .quiz-title {
+    font-size: 24px;
+  }
+
+  .quiz-desc {
+    font-size: 14px;
+  }
+
+  .info-item {
+    font-size: 13px;
+  }
+
+  .quiz-main-btn {
+    font-size: 15px;
+  }
+}

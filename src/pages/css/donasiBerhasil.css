@@ -1,0 +1,430 @@
+/* ==========================================================
+   DONASI BERHASIL
+========================================================== */
+
+.success-page{
+    min-height:100vh;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:80px 20px;
+    background:#f6f8fc;
+}
+
+/* ==========================================================
+   LOADING
+========================================================== */
+
+.success-loading{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:22px;
+    font-weight:600;
+    color:#d11b6c;
+    background:#f6f8fc;
+}
+
+/* ==========================================================
+   CARD
+========================================================== */
+
+.success-card{
+
+    width:100%;
+    max-width:760px;
+
+    background:#ffffff;
+
+    border-radius:22px;
+
+    padding:50px;
+
+    border:1px solid #e8e8e8;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,.08);
+
+    animation:fadeUp .4s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================================
+   ICON
+========================================================== */
+
+.success-icon{
+
+    width:100px;
+    height:100px;
+
+    margin:0 auto 25px;
+
+    border-radius:50%;
+
+    background:#dff5e7;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#22a447;
+
+    font-size:55px;
+
+}
+
+/* ==========================================================
+   TITLE
+========================================================== */
+
+.success-card h1{
+
+    text-align:center;
+
+    color:#d11b6c;
+
+    font-size:34px;
+
+    margin-bottom:15px;
+
+    font-weight:700;
+
+}
+
+.success-card p{
+
+    text-align:center;
+
+    color:#666;
+
+    line-height:1.8;
+
+    margin-bottom:40px;
+
+    font-size:16px;
+
+}
+
+/* ==========================================================
+   INFORMATION
+========================================================== */
+
+.success-information{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    margin-bottom:40px;
+
+}
+
+.success-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    background:#fafbfc;
+
+    border:1px solid #ececec;
+
+    border-radius:16px;
+
+    padding:18px 22px;
+
+    transition:.25s;
+
+}
+
+.success-item:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.success-item svg{
+
+    width:55px;
+    height:55px;
+
+    padding:15px;
+
+    background:#eaf4ff;
+
+    color:#2196f3;
+
+    border-radius:50%;
+
+    flex-shrink:0;
+
+    font-size:22px;
+
+}
+
+.success-item>span{
+
+    width:55px;
+    height:55px;
+
+    border-radius:50%;
+
+    background:#e8f7eb;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:22px;
+
+    flex-shrink:0;
+
+}
+
+.success-item div{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.success-item div span{
+
+    color:#888;
+
+    font-size:14px;
+
+    margin-bottom:6px;
+
+}
+
+.success-item div strong{
+
+    color:#333;
+
+    font-size:17px;
+
+    font-weight:700;
+
+}
+
+/* ==========================================================
+   BUTTONS
+========================================================== */
+
+.success-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+}
+
+/* ==========================================================
+   HISTORY BUTTON
+========================================================== */
+
+.btn-history{
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:10px;
+
+    padding:15px 28px;
+
+    background:#d11b6c;
+
+    color:#fff;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.btn-history:hover{
+
+    background:#b6145d;
+
+    transform:translateY(-2px);
+
+}
+
+/* ==========================================================
+   HOME BUTTON
+========================================================== */
+
+.btn-home{
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:10px;
+
+    padding:15px 28px;
+
+    background:#2196f3;
+
+    color:#fff;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.btn-home:hover{
+
+    background:#1976d2;
+
+    transform:translateY(-2px);
+
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media(max-width:768px){
+
+    .success-card{
+
+        padding:35px 25px;
+
+    }
+
+    .success-card h1{
+
+        font-size:28px;
+
+    }
+
+    .success-icon{
+
+        width:80px;
+        height:80px;
+
+        font-size:42px;
+
+    }
+
+    .success-item{
+
+        padding:16px;
+
+    }
+
+    .success-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .btn-history,
+    .btn-home{
+
+        width:100%;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .success-page{
+
+        padding:40px 15px;
+
+    }
+
+    .success-card{
+
+        padding:25px 18px;
+
+        border-radius:18px;
+
+    }
+
+    .success-card h1{
+
+        font-size:24px;
+
+    }
+
+    .success-card p{
+
+        font-size:15px;
+
+    }
+
+    .success-item{
+
+        align-items:flex-start;
+
+    }
+
+    .success-item svg,
+    .success-item>span{
+
+        width:46px;
+        height:46px;
+
+        font-size:18px;
+
+        padding:12px;
+
+    }
+
+}

@@ -5,6 +5,19 @@ import "./css/style.css";
 import { FaPenFancy, FaQuoteLeft } from "react-icons/fa";
 import axios from "axios"; // === TAMBAHAN UNTUK API ===
 
+/*=====  HELPER AVATAR  =====*/
+const getAvatar = (gender) => {
+  if (gender === "male") {
+    return "/assets/boy.jpeg";
+  }
+
+  if (gender === "female") {
+    return "/assets/girl.jpeg";
+  }
+
+  return "/assets/default-avatar.png";
+};
+
 /* ===== KOMPONEN KARTU TESTIMONI ===== */
 const TestimoniCard = ({ quote, name, avatar }) => (
   <div className="testimoni-card">
@@ -38,25 +51,25 @@ const Testimoni = () => {
       name: "Ayu S.",
       quote:
         "Berkat program mentorship, saya lebih percaya diri dalam meniti karir di bidang yang didominasi laki-laki.",
-      avatar: "/assets/avatar-wanita.jpeg",
+      avatar: "/assets/girl.jpeg",
     },
     {
       name: "Budi H.",
       quote:
         "Edukasi yang diberikan membuka mata saya tentang pentingnya peran setara di rumah dan pekerjaan.",
-      avatar: "/assets/avatar-pria.jpeg",
+      avatar: "/assets/boy.jpeg",
     },
     {
       name: "Citra D.",
       quote:
         "Situs ini adalah sumber inspirasi dan dukungan yang luar biasa untuk perjuangan kesetaraan gender.",
-      avatar: "/assets/avatar-wanita.jpeg",
+      avatar: "/assets/girl.jpeg",
     },
     {
       name: "Dewi R.",
       quote:
         "Melalui komunitas ini, saya menemukan semangat dan jaringan dukungan yang membantu saya berkembang.",
-      avatar: "/assets/avatar-wanita.jpeg",
+      avatar: "/assets/girl.jpeg",
     },
   ];
 
@@ -90,7 +103,7 @@ const Testimoni = () => {
             <a href="/tentangkami" className="nav-link">Tentang Kami</a>
             <a href="/edukasi" className="nav-link">Edukasi</a>
             <div className="dropdown">
-              <a href="/program" className="dropdown-toggle nav-link active">
+              <a href="/program" className="dropdown-toggle nav-link">
                 Program
                 <img src="/assets/icons-expand-arrow.png" className="nav-icon" alt="Expand Icon" />
               </a>
@@ -108,35 +121,133 @@ const Testimoni = () => {
       {/* ========== TESTIMONI SECTION ========== */}
       <main className="testimoni-page">
 
-        {/* === Hero Section === */}
-        <section className="testimoni-hero">
-          <h1 className="hero-title">Cerita & Inspirasi Nyata</h1>
-          <p className="hero-subtitle">
-            Dengarkan kisah mereka yang telah merasakan dampak positif dari
-            gerakan kesetaraan gender. Setiap cerita membawa pesan kekuatan dan
-            harapan.
+
+      {/* ================= HERO ================= */}
+
+      <section className="testimoni-hero">
+
+        <div className="testimoni-hero-left">
+
+          <span className="testimoni-hero-label">
+            Cerita • Inspirasi • Gender Equal
+          </span>
+
+          <h1>
+            Cerita &
+            <br />
+            <span>Inspirasi Nyata</span>
+          </h1>
+
+          <p>
+            Dengarkan kisah mereka yang telah merasakan
+            dampak positif dari gerakan kesetaraan gender.
+            Setiap pengalaman menjadi inspirasi untuk
+            menciptakan masyarakat yang lebih inklusif,
+            adil, dan setara bagi semua.
           </p>
-        </section>
 
-        {/* === Testimoni Grid === */}
-        <section className="testimoni-grid">
-          {dataFinal.map((testimoni, index) => (
-            <TestimoniCard
-              key={index}
-              quote={testimoni.quote || testimoni.message}
-              name={testimoni.name}
-              avatar={testimoni.avatar}
-            />
-          ))}
-        </section>
+          <div className="testimoni-hero-update">
 
-        {/* === Call to Action === */}
-        <section className="share-story">
-          <h2>Bagikan Ceritamu ✍️</h2>
-          <p>Berikan inspirasi kepada orang lain melalui pengalamanmu!</p>
-          <button className="share-btn" onClick={() => navigate("/tuliscerita")}>
-            <FaPenFancy className="btn-icon" /> Tulis Ceritamu
-          </button>
+            <div className="testimoni-update-icon">
+              <FaQuoteLeft />
+            </div>
+
+            <div>
+              <small>Cerita Inspiratif</small>
+              <h4>100+ Testimoni Dibagikan</h4>
+            </div>
+
+          </div>
+
+          <div className="testimoni-hero-buttons">
+
+            <button
+              className="testimoni-btn-primary"
+              onClick={() => navigate("/tuliscerita")}
+            >
+              <FaPenFancy />
+              Tulis Ceritamu
+            </button>
+
+            <a
+              href="#testimonial"
+              className="testimoni-btn-secondary"
+            >
+              Lihat Testimoni
+            </a>
+
+          </div>
+
+        </div>
+
+        <div className="testimoni-hero-right">
+
+          <img
+            src="/assets/hero-testimoni.png"
+            alt="Hero Testimoni"
+          />
+
+        </div>
+
+      </section>
+
+
+        {/* ================= TESTIMONI ================= */}
+
+        <section
+          className="testimoni-section"
+          id="testimonial"
+        >
+
+          <div className="testimoni-section-title">
+
+            <h2>
+              Belajar dari Pengalaman, Bergerak untuk Perubahan
+            </h2>
+
+            <p>
+              Setiap cerita mencerminkan bagaimana edukasi mengenai
+              kesetaraan gender dapat meningkatkan kesadaran,
+              menumbuhkan rasa saling menghargai, dan mendorong
+              terciptanya masyarakat yang lebih inklusif.
+            </p>
+
+          </div>
+
+          <div className="testimoni-container">
+
+            {dataFinal.map( (item, index) => (
+
+              <div
+                className="testimoni-card"
+                key={item.id || index}
+              >
+
+                <FaQuoteLeft className="testimoni-quote-icon"/>
+
+                <p>
+                  "{item.quote || item.message}"
+                </p>
+
+                <div className="testimoni-user">
+
+                  <img
+                    src={getAvatar(item.gender)}
+                    alt={item.name}
+                  />
+
+                  <span>
+                    {item.name}
+                  </span>
+
+                </div>
+
+              </div>
+
+            ))}
+
+          </div>
+
         </section>
 
       </main>

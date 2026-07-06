@@ -50,8 +50,6 @@ export default function AdminEdukasi() {
 
         <div className="edukasi-header">
 
-          <h3>Daftar Artikel</h3>
-
           <div className="edukasi-form">
 
             <input

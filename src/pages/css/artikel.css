@@ -1,0 +1,129 @@
+/* =========================
+   READMORE / ARTIKEL STYLE (ALA CNN)
+========================= */
+
+/* CONTAINER UTAMA */
+.readmore-container {
+  max-width: 900px;
+  margin: 120px auto 60px;
+  padding: 0 20px;
+  font-family: "Georgia", "Times New Roman", serif;
+  line-height: 1.8;
+  color: #222;
+}
+
+/* =========================
+   TITLE
+========================= */
+.readmore-title {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+/* =========================
+   META INFO
+========================= */
+.readmore-meta {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+/* TAG */
+.tag {
+  background-color: #e60023;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-right: 5px;
+  display: inline-block;
+}
+
+/* =========================
+   IMAGE
+========================= */
+.readmore-image {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin: 20px 0;
+  object-fit: cover;
+}
+
+/* =========================
+   CONTENT TEXT
+========================= */
+.readmore-content p {
+  font-size: 18px;
+  margin-bottom: 18px;
+  text-align: justify;
+}
+
+/* SUBTITLE */
+.readmore-content h3 {
+  font-size: 22px;
+  margin: 30px 0 10px;
+  font-weight: bold;
+  color: #111;
+}
+
+/* =========================
+   BLOCKQUOTE
+========================= */
+.readmore-content blockquote {
+  border-left: 4px solid #e60023;
+  padding-left: 15px;
+  margin: 20px 0;
+  font-style: italic;
+  color: #555;
+  background: #fafafa;
+}
+
+/* =========================
+   LIST
+========================= */
+.readmore-content ul {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+.readmore-content li {
+  margin-bottom: 10px;
+  font-size: 17px;
+}
+
+/* =========================
+   BOX (RINGKASAN / HIGHLIGHT)
+========================= */
+.readmore-content div {
+  font-family: Arial, sans-serif;
+}
+
+/* =========================
+   HOVER IMAGE (EFEK CNN MODERN)
+========================= */
+.readmore-image:hover {
+  transform: scale(1.01);
+  transition: 0.3s ease;
+}
+
+/* =========================
+   RESPONSIVE (MOBILE)
+========================= */
+@media (max-width: 768px) {
+  .readmore-container {
+    margin-top: 100px;
+  }
+
+  .readmore-title {
+    font-size: 26px;
+  }
+
+  .readmore-content p {
+    font-size: 16px;
+  }
+}

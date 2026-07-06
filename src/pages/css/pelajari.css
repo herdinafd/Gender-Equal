@@ -1,158 +1,1241 @@
-/* Variabel Dasar (Opsional, tapi membantu konsistensi) */
-:root {
-    --color-primary: #5a189a; /* Warna Ungu Utama */
-    --color-secondary: #00bfa5; /* Warna Aksen Teal/Hijau */
-    --color-pink: #ff69b4; /* Warna Pink Khusus untuk Tombol/Aksen */
-    --color-text: #333;
-    --color-background: #fdf9fb;
-    --color-white: #ffffff;
-    --color-shadow: rgba(0, 0, 0, 0.1);
+/* =====================================================
+   PELAJARI PAGE - FULL FINAL
+   PART 1
+   Theme :
+   Pink  : #d11b6c
+   Blue  : #2196f3
+===================================================== */
+
+/* =====================================================
+   GLOBAL RESET
+===================================================== */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-/* ================================================================= */
-/* HERO SECTION */
-/* ================================================================= */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #ffffff;
+  color: #333;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* =====================================================
+   ROOT VARIABLES
+===================================================== */
+
+:root {
+  --primary-pink: #d11b6c;
+  --primary-blue: #2196f3;
+
+  --pink-dark: #b8175d;
+  --blue-dark: #1976d2;
+
+  --text-dark: #2d3748;
+  --text-gray: #64748b;
+
+  --bg-light: #f8fafc;
+  --white: #ffffff;
+
+  --shadow-sm:
+    0 4px 10px rgba(0,0,0,0.05);
+
+  --shadow-md:
+    0 10px 25px rgba(0,0,0,0.08);
+
+  --shadow-lg:
+    0 15px 40px rgba(0,0,0,0.12);
+
+  --transition:
+    all 0.3s ease;
+}
+
+/* =====================================================
+   HERO SECTION
+===================================================== */
+
 .hero {
-  background: linear-gradient(
-      rgba(233, 30, 99, 0.65),
-      rgba(33, 150, 243, 0.65)
-    );
-  color: #fff;
+  position: relative;
+
+  min-height: 620px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
   text-align: center;
-  padding: 90px 20px 70px;
-  border-radius: 0 0 40px 40px;
-  animation: fadeInDown 1s ease-in-out;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #d11b6c 0%,
+      #2196f3 100%
+    );
+}
+
+/* Decorative Blur Circle */
+
+.hero::before {
+  content: "";
+
+  position: absolute;
+
+  width: 450px;
+  height: 450px;
+
+  background:
+    rgba(255,255,255,0.12);
+
+  border-radius: 50%;
+
+  top: -120px;
+  left: -120px;
+
+  filter: blur(30px);
+}
+
+.hero::after {
+  content: "";
+
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  background:
+    rgba(255,255,255,0.08);
+
+  border-radius: 50%;
+
+  bottom: -180px;
+  right: -150px;
+
+  filter: blur(50px);
+}
+
+/* =====================================================
+   HERO CONTENT
+===================================================== */
+
+.hero-content {
+  position: relative;
+  z-index: 5;
+
+  width: 100%;
+  max-width: 1000px;
+
+  padding: 100px 30px;
+}
+
+/* =====================================================
+   HERO BADGE
+===================================================== */
+
+.hero-badge {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 22px;
+
+  border-radius: 50px;
+
+  background:
+    rgba(255,255,255,0.18);
+
+  backdrop-filter: blur(10px);
+
+  border:
+    1px solid rgba(255,255,255,0.25);
+
+  color: #fff;
+
+  font-size: 0.95rem;
+  font-weight: 600;
+
+  margin-bottom: 28px;
+
+  letter-spacing: 0.5px;
+}
+
+/* =====================================================
+   HERO TITLE
+===================================================== */
+
+.hero-content h1 {
+  color: #fff;
+
+  font-size: 4rem;
+  font-weight: 800;
+
+  line-height: 1.2;
+
+  margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+  display: block;
+
+  color: #fff;
+
+  text-shadow:
+    0 0 20px rgba(255,255,255,0.4);
+}
+
+/* =====================================================
+   HERO DESCRIPTION
+===================================================== */
+
+.hero-content p {
+  color: rgba(255,255,255,0.95);
+
+  font-size: 1.15rem;
+
+  line-height: 1.9;
+
+  max-width: 800px;
+
+  margin: 0 auto;
+}
+
+/* =====================================================
+   HERO BUTTON GROUP
+===================================================== */
+
+.hero-buttons {
+  margin-top: 40px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+/* =====================================================
+   PRIMARY BUTTON
+===================================================== */
+
+.hero-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 220px;
+
+  padding: 14px 28px;
+
+  background: #fff;
+  color: var(--primary-pink);
+
+  border-radius: 50px;
+
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition: var(--transition);
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.15);
+}
+
+.hero-btn-primary:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* =====================================================
+   SECONDARY BUTTON
+===================================================== */
+
+.hero-btn-secondary {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-width: 220px;
+
+  padding: 14px 28px;
+
+  border-radius: 50px;
+
+  border: 2px solid rgba(255,255,255,0.4);
+
+  color: #fff;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  transition: var(--transition);
+}
+
+.hero-btn-secondary:hover {
+  background: rgba(255,255,255,0.12);
+
+  transform: translateY(-4px);
+}
+
+/* =====================================================
+   INFO SECTION
+===================================================== */
+
+.info-section {
+  position: relative;
+
+  margin-top: -70px;
+  z-index: 10;
+
+  max-width: 1200px;
+
+  padding: 0 25px;
+
+  margin-left: auto;
+  margin-right: auto;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+/* =====================================================
+   INFO CARD
+===================================================== */
+
+.info-card {
+  background: #fff;
+
+  border-radius: 24px;
+
+  padding: 35px 25px;
+
+  text-align: center;
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,0.08);
+
+  transition: var(--transition);
+}
+
+.info-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 20px 45px rgba(0,0,0,0.12);
+}
+
+/* Number */
+
+.info-card h3 {
+  font-size: 2.5rem;
+  font-weight: 800;
+
+  margin-bottom: 10px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #d11b6c,
+      #2196f3
+    );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  background-clip: text;
+}
+
+/* Text */
+
+.info-card p {
+  color: var(--text-gray);
+
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* =====================================================
+   SIMPLE ANIMATION
+===================================================== */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .hero-content {
-    max-width: 800px;
-    margin: 0 auto;
+  animation: fadeUp 0.9s ease;
 }
 
-.hero-content h1 {
-    font-size: 3em;
-    margin-bottom: 15px;
-    font-weight: 800;
+.info-card {
+  animation: fadeUp 1s ease;
 }
 
-.hero-content p {
-    font-size: 1.2em;
-    line-height: 1.6;
-    opacity: 0.9;
+/* =====================================================
+   SECTION HEADER
+===================================================== */
+
+.section-header {
+  max-width: 900px;
+
+  margin: 100px auto 70px;
+
+  padding: 0 20px;
+
+  text-align: center;
 }
 
-/* ================================================================= */
-/* EDUKASI BOX SECTION (MAIN CONTENT) */
-/* ================================================================= */
+.section-header h2 {
+  font-size: 2.8rem;
+  font-weight: 800;
+
+  color: var(--text-dark);
+
+  margin-bottom: 18px;
+
+  line-height: 1.3;
+}
+
+.section-header p {
+  color: var(--text-gray);
+
+  font-size: 1.05rem;
+
+  line-height: 1.9;
+
+  max-width: 750px;
+
+  margin: 0 auto;
+}
+
+/* Garis dekoratif */
+
+.section-header::after {
+  content: "";
+
+  display: block;
+
+  width: 120px;
+  height: 5px;
+
+  margin: 28px auto 0;
+
+  border-radius: 100px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #d11b6c,
+      #2196f3
+    );
+}
+
+/* =====================================================
+   EDUKASI PAGE CONTAINER
+===================================================== */
+
 .edukasi-page-container {
-    padding: 40px 20px;
-    max-width: 1200px;
-    margin: 0 auto;
-    font-family: 'Arial', sans-serif;
-    color: var(--color-text);
+  width: 100%;
+
+  padding: 20px 40px 100px;
+
+  background: #ffffff;
 }
 
-.edukasi-main-title {
-    text-align: center;
-    color: #d11b6c;
-    margin-bottom: 50px;
-    font-size: 2.5em;
-    font-weight: 700;
-}
+/* =====================================================
+   EDUKASI GRID
+===================================================== */
 
-/* Container Grid */
 .edukasi-box-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 30px;
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(340px, 1fr));
+
+  gap: 35px;
 }
 
-/* Edukasi Card Box */
+/* =====================================================
+   EDUKASI CARD
+===================================================== */
+
 .edukasi-box {
-    background-color: var(--color-white);
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px var(--color-shadow);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    border-top: 5px solid var(--color-secondary);
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between; 
-    min-height: 350px; 
+  background: #ffffff;
+
+  border-radius: 24px;
+
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  position: relative;
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.08);
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
 }
+
+/* Top Border */
+
+.edukasi-box::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 5px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #d11b6c,
+      #2196f3
+    );
+
+  z-index: 3;
+}
+
+/* Hover */
 
 .edukasi-box:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transform: translateY(-12px);
+
+  box-shadow:
+    0 25px 50px rgba(0,0,0,0.14);
 }
+
+/* =====================================================
+   IMAGE WRAPPER
+===================================================== */
+
+.image-wrapper {
+  position: relative;
+
+  overflow: hidden;
+}
+
+/* Overlay */
+
+.image-wrapper::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(0,0,0,0.15),
+      transparent
+    );
+
+  opacity: 0;
+
+  transition: 0.4s ease;
+}
+
+.edukasi-box:hover .image-wrapper::after {
+  opacity: 1;
+}
+
+/* =====================================================
+   IMAGE
+===================================================== */
 
 .edukasi-box-image {
-    width: 70px;
-    height: 70px;
-    object-fit: contain;
-    margin-bottom: 15px;
+  width: 100%;
+  height: 240px;
+
+  object-fit: cover;
+
+  transition:
+    transform 0.6s ease;
 }
+
+.edukasi-box:hover .edukasi-box-image {
+  transform: scale(1.08);
+}
+
+/* =====================================================
+   CARD CONTENT
+===================================================== */
+
+.card-content {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 28px;
+}
+
+/* =====================================================
+   TITLE
+===================================================== */
 
 .edukasi-box-title {
-    color: #d11b6c;
-    font-size: 1.4em;
-    font-weight: 700;
-    /* Margin tambahan untuk spasi di bawah title (sesuai Perintah 1) */
-    margin-bottom: 10px; 
+  font-size: 1.3rem;
+  font-weight: 700;
+
+  color: var(--text-dark);
+
+  line-height: 1.5;
+
+  margin-bottom: 14px;
+
+  min-height: 85px;
 }
+
+/* =====================================================
+   SUMMARY
+===================================================== */
 
 .edukasi-box-summary {
-    font-size: 0.95em;
-    color: #d11b6c;
-    line-height: 1.5;
-    margin-bottom: 20px;
+  flex: 1;
+
+  color: var(--text-gray);
+
+  font-size: 0.96rem;
+
+  line-height: 1.8;
+
+  margin-bottom: 25px;
+
+  text-align: justify;
 }
 
-/* ================================================================= */
-/* TOMBOL NAVIGASI 'BACA DETAIL' (Anchor Tag) */
-/* ================================================================= */
+/* =====================================================
+   BUTTON
+===================================================== */
 
-.edukasi-box-cta.modal-trigger-btn {
-    display: block; /* Agar anchor tag mengisi lebar penuh */
-    padding: 10px 20px;
-    
-    /* Perintah 3: Warna Pink dan Tulisan Putih */
-    background-color: #d11b6c; 
-    color: var(--color-white) !important; /* Gunakan !important jika style.css mengganggu */
-    
-    border: none;
-    border-radius: 30px;
-    cursor: pointer;
-    font-weight: 500;
-    text-transform: capitalize;
-    letter-spacing: 0.5px;
-    transition: background-color 0.3s ease, transform 0.2s;
-    width: 50%; 
-    margin-top: auto; /* Memastikan tombol ada di paling bawah */
-    text-align: center;
-    text-decoration: none; /* Menghilangkan garis bawah pada link */
-    box-sizing: border-box;
+.edukasi-box-cta {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: fit-content;
+
+  padding: 13px 24px;
+
+  border-radius: 50px;
+
+  text-decoration: none;
+
+  font-size: 0.95rem;
+  font-weight: 600;
+
+  color: #fff;
+
+  background:
+    linear-gradient(
+      135deg,
+      #d11b6c,
+      #2196f3
+    );
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+
+  box-shadow:
+    0 10px 20px rgba(33,150,243,0.25);
 }
 
-.edukasi-box-cta.modal-trigger-btn:hover {
-    background-color: #ff4d94; /* Pink sedikit lebih gelap saat hover */
-    transform: translateY(-2px);
+/* Hover Button */
+
+.edukasi-box-cta:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 15px 30px rgba(209,27,108,0.35);
 }
 
-/* ================================================================= */
-/* RESPONSIF */
-/* ================================================================= */
+/* =====================================================
+   MODAL BUTTON SUPPORT
+===================================================== */
+
+.modal-trigger-btn {
+  cursor: pointer;
+}
+
+/* =====================================================
+   ARTICLE LABEL EFFECT
+===================================================== */
+
+.edukasi-box:hover .edukasi-box-title {
+  background:
+    linear-gradient(
+      135deg,
+      #d11b6c,
+      #2196f3
+    );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  background-clip: text;
+}
+
+/* =====================================================
+   SOFT GLOW EFFECT
+===================================================== */
+
+.edukasi-box::after {
+  content: "";
+
+  position: absolute;
+
+  width: 180px;
+  height: 180px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      rgba(33,150,243,0.08),
+      transparent
+    );
+
+  top: -50px;
+  right: -50px;
+
+  pointer-events: none;
+}
+
+/* =====================================================
+   CARD ENTRANCE ANIMATION
+===================================================== */
+
+@keyframes cardFade {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.edukasi-box {
+  animation: cardFade 0.8s ease;
+}
+
+/* =====================================================
+   LOADING STYLE (OPTIONAL)
+===================================================== */
+
+.skeleton {
+  background:
+    linear-gradient(
+      90deg,
+      #f3f3f3,
+      #e9e9e9,
+      #f3f3f3
+    );
+
+  background-size: 400% 100%;
+
+  animation: skeletonLoading 1.4s infinite;
+}
+
+@keyframes skeletonLoading {
+  0% {
+    background-position: 100% 0;
+  }
+
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+/* =====================================================
+   CTA SECTION
+===================================================== */
+
+.cta-section {
+  position: relative;
+
+  padding: 100px 20px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #d11b6c,
+      #2196f3
+    );
+
+  text-align: center;
+}
+
+/* Decorative Elements */
+
+.cta-section::before {
+  content: "";
+
+  position: absolute;
+
+  width: 350px;
+  height: 350px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(255,255,255,0.08);
+
+  top: -120px;
+  left: -120px;
+}
+
+.cta-section::after {
+  content: "";
+
+  position: absolute;
+
+  width: 400px;
+  height: 400px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(255,255,255,0.06);
+
+  bottom: -180px;
+  right: -180px;
+}
+
+.cta-content {
+  position: relative;
+  z-index: 5;
+
+  max-width: 900px;
+
+  margin: 0 auto;
+}
+
+.cta-content h2 {
+  color: #ffffff;
+
+  font-size: 2.8rem;
+  font-weight: 800;
+
+  margin-bottom: 20px;
+
+  line-height: 1.4;
+}
+
+.cta-content p {
+  color: rgba(255,255,255,0.92);
+
+  font-size: 1.05rem;
+
+  line-height: 1.9;
+
+  max-width: 750px;
+
+  margin: 0 auto 35px;
+}
+
+.cta-btn {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 15px 32px;
+
+  border-radius: 50px;
+
+  text-decoration: none;
+
+  background: #ffffff;
+  color: #d11b6c;
+
+  font-weight: 700;
+
+  transition: all 0.3s ease;
+
+  box-shadow:
+    0 12px 30px rgba(0,0,0,0.18);
+}
+
+.cta-btn:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 18px 40px rgba(0,0,0,0.22);
+}
+
+/* =====================================================
+   FOOTER COMPATIBILITY
+===================================================== */
+
+.main-footer {
+  margin-top: 0;
+}
+
+/* =====================================================
+   SMOOTH SECTION SPACING
+===================================================== */
+
+.hero,
+.info-section,
+.section-header,
+.edukasi-page-container,
+.cta-section {
+  position: relative;
+}
+
+/* =====================================================
+   CUSTOM SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f5f5;
+}
+
+::-webkit-scrollbar-thumb {
+  background:
+    linear-gradient(
+      #d11b6c,
+      #2196f3
+    );
+
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  opacity: 0.8;
+}
+
+/* =====================================================
+   FOCUS ACCESSIBILITY
+===================================================== */
+
+a:focus,
+button:focus {
+  outline: 2px solid #2196f3;
+  outline-offset: 4px;
+}
+
+/* =====================================================
+   RESPONSIVE LARGE TABLET
+===================================================== */
+
+@media (max-width: 1200px) {
+
+  .hero-content h1 {
+    font-size: 3.4rem;
+  }
+
+  .section-header h2 {
+    font-size: 2.4rem;
+  }
+
+  .cta-content h2 {
+    font-size: 2.4rem;
+  }
+
+  .edukasi-box-container {
+    gap: 28px;
+  }
+}
+
+/* =====================================================
+   RESPONSIVE TABLET
+===================================================== */
+
+@media (max-width: 992px) {
+
+  .hero {
+    min-height: auto;
+    padding: 120px 20px;
+  }
+
+  .hero-content {
+    padding: 40px 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 3rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .info-section {
+    grid-template-columns: 1fr;
+    max-width: 650px;
+    margin-top: -50px;
+  }
+
+  .section-header {
+    margin-top: 80px;
+  }
+
+  .section-header h2 {
+    font-size: 2.2rem;
+  }
+
+  .edukasi-page-container {
+    padding: 20px 25px 80px;
+  }
+
+  .cta-content h2 {
+    font-size: 2.2rem;
+  }
+}
+
+/* =====================================================
+   RESPONSIVE MOBILE
+===================================================== */
+
 @media (max-width: 768px) {
-    .hero {
-        padding: 50px 15px;
-    }
-    .hero-content h1 {
-        font-size: 2.2em;
-    }
-    .edukasi-main-title {
-        font-size: 2em;
-    }
-    .edukasi-box-container {
-        grid-template-columns: 1fr;
-    }
+
+  .hero {
+    padding: 100px 20px;
+  }
+
+  .hero-badge {
+    font-size: 0.85rem;
+    padding: 8px 18px;
+  }
+
+  .hero-content h1 {
+    font-size: 2.3rem;
+  }
+
+  .hero-content h1 span {
+    display: inline;
+  }
+
+  .hero-content p {
+    font-size: 0.95rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero-btn-primary,
+  .hero-btn-secondary {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .section-header {
+    margin-top: 70px;
+    margin-bottom: 50px;
+  }
+
+  .section-header h2 {
+    font-size: 1.9rem;
+  }
+
+  .section-header p {
+    font-size: 0.95rem;
+  }
+
+  .edukasi-box-container {
+    grid-template-columns: 1fr;
+  }
+
+  .edukasi-box-image {
+    height: 220px;
+  }
+
+  .card-content {
+    padding: 24px;
+  }
+
+  .edukasi-box-title {
+    min-height: auto;
+    font-size: 1.15rem;
+  }
+
+  .edukasi-box-summary {
+    font-size: 0.92rem;
+  }
+
+  .cta-section {
+    padding: 80px 20px;
+  }
+
+  .cta-content h2 {
+    font-size: 1.9rem;
+  }
+
+  .cta-content p {
+    font-size: 0.95rem;
+  }
 }
+
+/* =====================================================
+   RESPONSIVE SMALL MOBILE
+===================================================== */
+
+@media (max-width: 576px) {
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-content p {
+    font-size: 0.9rem;
+  }
+
+  .hero-btn-primary,
+  .hero-btn-secondary {
+    min-width: 100%;
+  }
+
+  .info-card {
+    padding: 28px 20px;
+  }
+
+  .info-card h3 {
+    font-size: 2rem;
+  }
+
+  .section-header h2 {
+    font-size: 1.7rem;
+  }
+
+  .edukasi-page-container {
+    padding: 20px 15px 70px;
+  }
+
+  .edukasi-box {
+    border-radius: 18px;
+  }
+
+  .edukasi-box-image {
+    height: 200px;
+  }
+
+  .card-content {
+    padding: 20px;
+  }
+
+  .edukasi-box-title {
+    font-size: 1.05rem;
+  }
+
+  .edukasi-box-summary {
+    font-size: 0.9rem;
+  }
+
+  .edukasi-box-cta {
+    width: 100%;
+  }
+
+  .cta-content h2 {
+    font-size: 1.6rem;
+  }
+
+  .cta-btn {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+/* =====================================================
+   EXTRA SMALL DEVICE
+===================================================== */
+
+@media (max-width: 400px) {
+
+  .hero-content h1 {
+    font-size: 1.7rem;
+  }
+
+  .section-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .cta-content h2 {
+    font-size: 1.45rem;
+  }
+
+  .info-card h3 {
+    font-size: 1.8rem;
+  }
+}
+
+/* =====================================================
+   FINAL POLISH
+===================================================== */
+
+.hero-content,
+.info-card,
+.section-header,
+.edukasi-box,
+.cta-content {
+  will-change: transform;
+}
+
+.edukasi-box,
+.info-card,
+.hero-btn-primary,
+.hero-btn-secondary,
+.cta-btn {
+  backface-visibility: hidden;
+}
+
+/* =====================================================
+   END OF FILE
+===================================================== */

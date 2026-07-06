@@ -11,12 +11,12 @@ function Login() {
     // Tambahkan class ke body ketika halaman login aktif
     document.body.classList.add("login-page");
     // Hapus class ketika user keluar dari halaman login
-    return () => {
+    return () => {  
       document.body.classList.remove("login-page");
     };
   }, []);
 
-  // === HANDLE LOGIN (DITAMBAHKAN KONEKSI BACKEND) ===
+  // === HANDLE LOGIN (FINAL 🔥 TERHUBUNG BACKEND + ROLE) ===
   const handleLogin = async (event) => {
     event.preventDefault();
 
@@ -29,7 +29,6 @@ function Login() {
     }
 
     try {
-
       // === LOGIN KE BACKEND ===
       const res = await axios.post(
         "http://localhost:5000/api/auth/login",
@@ -39,31 +38,18 @@ function Login() {
         }
       );
 
-      // === SIMPAN TOKEN DARI BACKEND ===
+      // 🔥 SIMPAN TOKEN & USER DARI BACKEND
       localStorage.setItem("token", res.data.token);
+      localStorage.setItem("user", JSON.stringify(res.data.user));
 
-      // === AMBIL DATA USER DARI LOCALSTORAGE ===
-      const savedUser = JSON.parse(localStorage.getItem("userData"));
+      alert("Login berhasil!");
 
-      const name = email.split("@")[0];
-
-      const role = savedUser ? savedUser.role : "user";
-
-      const userData = {
-        name: name.charAt(0).toUpperCase() + name.slice(1),
-        email: email,
-        role: role,
-        joined: "Oktober 2025",
-        storiesCount: 5,
-        likesCount: 132,
-        photo: "/assets/profile-default.png",
-      };
-
-      localStorage.setItem("userData", JSON.stringify(userData));
-
-      alert(`Selamat datang, ${userData.name}! 👋`);
-
-      window.location.href = "/dashboard";
+      // 🔥 REDIRECT SESUAI ROLE
+      if (res.data.user.role === "admin") {
+        window.location.href = "/admin/dashboard";
+      } else {
+        window.location.href = "/dashboard";
+      }
 
     } catch (error) {
       console.log(error);

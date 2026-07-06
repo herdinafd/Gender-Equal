@@ -1,168 +1,256 @@
-/* === GABUNG KOMUNITAS PAGE === */
+/* ==========================================
+   GABUNG KOMUNITAS
+========================================== */
 
-/* === WRAPPER UTAMA === */
 .gabung-komunitas-container {
-  max-width: 900px;
-  margin: 80px auto;
-  padding: 50px 40px;
-  background: #fff8fb;
-  border-radius: 16px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
-  font-family: "Poppins", "Open Sans", sans-serif;
-  color: #333;
-  animation: fadeInUp 0.8s ease-in-out;
+  max-width: 1200px;
+  margin: 120px auto 80px;
+  padding: 0 20px;
 }
+
+/* ==========================================
+   HEADER
+========================================== */
 
 .gabung-komunitas-container h1 {
   text-align: center;
-  color: var(--pink, #e91e63);
-  font-size: 2rem;
+  font-size: 2.8rem;
   font-weight: 700;
   margin-bottom: 15px;
+  color: #222;
 }
 
-.gabung-komunitas-container p {
+.gabung-komunitas-container h1::after {
+  content: "";
+  display: block;
+  width: 90px;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    #2196f3,
+    #d11b6c
+  );
+  margin: 15px auto 0;
+  border-radius: 20px;
+}
+
+.gabung-komunitas-container > p {
   text-align: center;
+  max-width: 800px;
+  margin: 0 auto 50px;
+  line-height: 1.8;
+  color: #666;
   font-size: 1.05rem;
-  line-height: 1.7;
-  margin-bottom: 50px;
-  color: #555;
 }
 
-/* === MANFAAT SECTION === */
-.manfaat-section {
-  margin-bottom: 50px;
+/* ==========================================
+   LAYOUT
+========================================== */
+
+.gabung-komunitas-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
 }
 
-.manfaat-section h2 {
-  color: #d11b6c;
-  font-size: 1.4rem;
-  font-weight: 600;
-  margin-bottom: 20px;
-  text-align: center;
+.manfaat-section,
+.form-section {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+/* ==========================================
+   MANFAAT
+========================================== */
+
+.manfaat-section h2,
+.form-section h2 {
+  font-size: 1.7rem;
+  margin-bottom: 25px;
+  color: #222;
+  position: relative;
+}
+
+.manfaat-section h2::before,
+.form-section h2::before {
+  content: "";
+  width: 6px;
+  height: 30px;
+  background: linear-gradient(
+    to bottom,
+    #2196f3,
+    #d11b6c
+  );
+  position: absolute;
+  left: -15px;
+  top: 0;
+  border-radius: 10px;
 }
 
 .manfaat-section ul {
   list-style: none;
-  padding-left: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
+  padding: 0;
 }
 
-.manfaat-section ul li {
-  background: #ffffff;
-  border-left: 6px solid var(--pink, #e91e63);
-  padding: 14px 18px;
-  border-radius: 10px;
+.manfaat-section li {
+  background: #f8faff;
+  padding: 18px 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  color: #444;
   font-size: 1rem;
-  font-weight: 500;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition: all 0.3s ease;
 }
 
-.manfaat-section ul li:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 4px 10px rgba(233, 30, 99, 0.15);
+.manfaat-section li:hover {
+  transform: translateX(5px);
+  background: #eef6ff;
 }
 
-/* === FORM SECTION === */
-.form-section {
-  text-align: center;
-}
-
-.form-section h2 {
-  color: #d11b6c;
-  font-size: 1.4rem;
-  font-weight: 600;
-  margin-bottom: 25px;
-}
+/* ==========================================
+   FORM
+========================================== */
 
 .form-section form {
   display: flex;
   flex-direction: column;
   gap: 18px;
-  align-items: stretch;
-}
-
-.form-section input,
-.form-section textarea,
-.form-section select {
-  padding: 13px 14px;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  font-size: 1rem;
-  width: 100%;
-  font-family: inherit;
-  transition: border-color 0.3s, box-shadow 0.3s;
-}
-
-.form-section input:focus,
-.form-section textarea:focus,
-.form-section select:focus {
-  outline: none;
-  border-color: var(--pink, #e91e63);
-  box-shadow: 0 0 6px rgba(233, 30, 99, 0.2);
 }
 
 .form-section label {
-  text-align: left;
-  font-weight: 500;
+  font-weight: 600;
   color: #444;
-  margin-top: 5px;
+  margin-bottom: -8px;
+}
+
+/* ==========================================
+   INPUT
+========================================== */
+
+.form-section input,
+.form-section select,
+.form-section textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1.5px solid #dddddd;
+  border-radius: 12px;
+  font-size: 15px;
+  font-family: inherit;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+.form-section input::placeholder,
+.form-section textarea::placeholder {
+  color: #999;
+}
+
+.form-section input:focus,
+.form-section select:focus,
+.form-section textarea:focus {
+  border-color: #2196f3;
+  box-shadow: 0 0 0 4px rgba(33, 150, 243, 0.15);
+  outline: none;
 }
 
 .form-section textarea {
   resize: vertical;
-  min-height: 100px;
+  min-height: 130px;
 }
 
-.form-section button {
-  padding: 13px;
-  background-color: var(--pink, #e91e63);
-  color: #fff;
-  font-weight: 600;
-  border: none;
-  border-radius: 8px;
+/* ==========================================
+   SELECT ARROW MODERN
+========================================== */
+
+.form-section select {
   cursor: pointer;
-  font-size: 1rem;
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+.form-section button {
+  margin-top: 10px;
+  border: none;
+  border-radius: 50px;
+  padding: 15px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+
+  background: linear-gradient(
+    135deg,
+    #2196f3,
+    #d11b6c
+  );
+
   transition: all 0.3s ease;
-  letter-spacing: 0.5px;
 }
 
 .form-section button:hover {
-  background-color: #c2185b;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 10px rgba(194, 24, 91, 0.3);
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 25px rgba(209, 27, 108, 0.25);
 }
 
-/* === RESPONSIVE === */
+.form-section button:active {
+  transform: scale(0.98);
+}
+
+/* ==========================================
+   CARD HOVER
+========================================== */
+
+.manfaat-section:hover,
+.form-section:hover {
+  transform: translateY(-3px);
+  transition: 0.3s ease;
+}
+
+/* ==========================================
+   RESPONSIVE TABLET
+========================================== */
+
 @media (max-width: 768px) {
   .gabung-komunitas-container {
-    margin: 60px 20px;
-    padding: 30px 20px;
+    margin-top: 100px;
+    padding: 0 15px;
   }
 
   .gabung-komunitas-container h1 {
-    font-size: 1.7rem;
+    font-size: 2.2rem;
   }
 
-  .manfaat-section ul li {
-    font-size: 0.95rem;
-  }
-
-  .form-section button {
-    font-size: 0.95rem;
+  .manfaat-section,
+  .form-section {
+    padding: 25px;
   }
 }
 
-/* === ANIMATION === */
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
+/* ==========================================
+   RESPONSIVE MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+  .gabung-komunitas-container h1 {
+    font-size: 1.9rem;
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
+
+  .gabung-komunitas-container > p {
+    font-size: 0.95rem;
+  }
+
+  .manfaat-section,
+  .form-section {
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .form-section button {
+    width: 100%;
   }
 }

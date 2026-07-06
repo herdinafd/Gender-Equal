@@ -1,5 +1,8 @@
-/* === TENTANG KAMI PAGE STYLE === */
-.tentang-kami-page {
+/* =========================================
+   TENTANG KAMI PAGE
+========================================= */
+
+.tk-tentang-kami-page {
   font-family: "Poppins", "Segoe UI", Tahoma, sans-serif;
   background-color: #fdf9fb;
   color: #333;
@@ -7,244 +10,2288 @@
   overflow-x: hidden;
 }
 
-/* ========== SECTION: PROLOG ========== */
-.section-prolog {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 80px 10%;
-  background: #fff;
-  text-align: center;
-  animation: fadeInUp 1s ease-in-out;
+/* =====================================================
+   HERO SECTION
+=====================================================*/
+
+.tk-hero{
+    width:100%;
+    max-width:1400px;
+    margin:50px auto 70px;
+    padding:0 60px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
 }
 
-.page-main-title {
-  font-size: 1.8rem;
-  font-weight: 700;
+/*======================================================
+LEFT
+======================================================*/
+
+.tk-hero-left{
+    flex:1;
+}
+
+.tk-hero-label{
+
+    display:inline-block;
+
+    background:#ffe9f1;
+
+    color:#e91e63;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+    margin-bottom:25px;
+
+}
+
+.tk-hero-left h1{
+
+    font-size:60px;
+
+    line-height:1.15;
+
+    font-weight:800;
+
+    color:#1b2746;
+
+    margin-bottom:28px;
+
+}
+
+.tk-hero-left h1 span{
+
+    color:#e91e63;
+
+}
+
+.tk-hero-left p{
+
+    font-size:18px;
+
+    line-height:34px;
+
+    color:#666;
+
+    max-width:620px;
+
+    margin-bottom:40px;
+
+}
+
+/*======================================================
+INFO CARD
+======================================================*/
+
+.tk-hero-update{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-bottom:40px;
+
+}
+
+.tk-update-icon{
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:18px;
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #e91e63
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    font-size:26px;
+
+    box-shadow:0 12px 25px rgba(233,30,99,.25);
+
+}
+
+.tk-hero-update small{
+
+    display:block;
+
+    color:#888;
+
+    font-size:15px;
+
+    margin-bottom:6px;
+
+}
+
+.tk-hero-update h4{
+
+    color:#1b2746;
+
+    font-size:23px;
+
+    font-weight:700;
+
+}
+
+/*======================================================
+BUTTON
+======================================================*/
+
+.tk-hero-buttons{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+}
+
+.tk-btn-primary{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    padding:15px 34px;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #e91e63
+    );
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+    box-shadow:0 12px 25px rgba(233,30,99,.25);
+
+}
+
+.tk-btn-primary:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 18px 35px rgba(233,30,99,.35);
+
+}
+
+.tk-btn-secondary{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    padding:15px 34px;
+
+    border-radius:50px;
+
+    border:2px solid #2196f3;
+
+    color:#2196f3;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.tk-btn-secondary:hover{
+
+    background:#2196f3;
+
+    color:#fff;
+
+    transform:translateY(-5px);
+
+}
+
+/*======================================================
+RIGHT
+======================================================*/
+
+.tk-hero-right{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+}
+
+.tk-hero-right img{
+
+    width:100%;
+
+    max-width:650px;
+
+    animation:floatImage 5s ease-in-out infinite;
+
+}
+
+/*======================================================
+ANIMATION
+======================================================*/
+
+@keyframes floatImage{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/*======================================================
+TABLET
+======================================================*/
+
+@media(max-width:992px){
+
+.tk-hero{
+
+padding:0 40px;
+
+gap:40px;
+
+}
+
+.tk-hero-left h1{
+
+font-size:48px;
+
+}
+
+.tk-hero-left p{
+
+font-size:17px;
+
+line-height:30px;
+
+}
+
+}
+
+/*======================================================
+MOBILE
+======================================================*/
+
+@media(max-width:768px){
+
+.tk-hero{
+
+flex-direction:column-reverse;
+
+text-align:center;
+
+padding:40px 25px;
+
+gap:45px;
+
+}
+
+.tk-hero-left p{
+
+margin:auto auto 35px;
+
+}
+
+.tk-hero-left h1{
+
+font-size:38px;
+
+}
+
+.tk-hero-update{
+
+justify-content:center;
+
+margin-bottom:35px;
+
+}
+
+.tk-hero-buttons{
+
+justify-content:center;
+
+}
+
+.tk-hero-right{
+
+justify-content:center;
+
+}
+
+.tk-hero-right img{
+
+max-width:420px;
+
+}
+
+}
+
+/*======================================================
+SMALL MOBILE
+======================================================*/
+
+@media(max-width:480px){
+
+.tk-hero{
+
+padding:30px 18px;
+
+}
+
+.tk-hero-left h1{
+
+font-size:32px;
+
+}
+
+.tk-hero-left p{
+
+font-size:15px;
+
+line-height:28px;
+
+}
+
+.tk-hero-buttons{
+
+flex-direction:column;
+
+width:100%;
+
+}
+
+.tk-btn-primary,
+.tk-btn-secondary{
+
+width:100%;
+
+}
+
+.tk-update-icon{
+
+width:58px;
+height:58px;
+font-size:22px;
+
+}
+
+.tk-hero-update h4{
+
+font-size:20px;
+
+}
+
+}
+
+/*======================================================
+TENTANG KAMI PROLOG
+Premium Clean Style
+======================================================*/
+
+.tentangkami-prolog{
+    width:100%;
+    padding:110px 7%;
+    background:#fbfcff;
+    position:relative;
+    overflow:hidden;
+
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    align-items:center;
+    gap:70px;
+}
+
+/*======================================================
+BACKGROUND
+======================================================*/
+
+.tentangkami-prolog::before{
+    content:"";
+    position:absolute;
+    top:-180px;
+    left:-120px;
+    width:340px;
+    height:340px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    filter:blur(55px);
+}
+
+.tentangkami-prolog::after{
+    content:"";
+    position:absolute;
+    bottom:-170px;
+    right:-120px;
+    width:360px;
+    height:360px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    filter:blur(60px);
+}
+
+/*======================================================
+LEFT
+======================================================*/
+
+.tentangkami-prolog-left{
+    position:relative;
+    z-index:2;
+}
+
+.tentangkami-prolog-label{
+
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+
+    padding:9px 18px;
+
+    border-radius:999px;
+
+    background:rgba(209,27,108,.08);
+
+    color:#d11b6c;
+
+    font-size:.9rem;
+    font-weight:600;
+    letter-spacing:.5px;
+
+    margin-bottom:24px;
+}
+
+.tentangkami-prolog-label::before{
+    content:"";
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:#2196f3;
+}
+
+.tentangkami-prolog-left h2{
+
+    font-size:3rem;
+    line-height:1.2;
+    color:#1e2a4a;
+    font-weight:700;
+
+    margin-bottom:28px;
+}
+
+.tentangkami-prolog-left h2 span{
+
+    color:#d11b6c;
+
+    background:linear-gradient(90deg,#d11b6c,#2196f3);
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+}
+
+.tentangkami-prolog-left p{
+
+    color:#5f6b7a;
+
+    font-size:1.05rem;
+
+    line-height:2;
+
+    margin-bottom:22px;
+
+}
+
+.tentangkami-prolog-left strong{
+    color:#1e2a4a;
+}
+
+/*======================================================
+HIGHLIGHT CARD
+======================================================*/
+
+.tentangkami-prolog-highlight{
+
+    margin-top:35px;
+
+    display:flex;
+    align-items:center;
+    gap:18px;
+
+    padding:24px;
+
+    background:#fff;
+
+    border-radius:22px;
+
+    border:1px solid #edf2f8;
+
+    box-shadow:
+    0 18px 45px rgba(0,0,0,.06);
+
+    transition:.35s;
+}
+
+.tentangkami-prolog-highlight:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 30px 55px rgba(0,0,0,.10);
+
+}
+
+.tentangkami-prolog-icon{
+
+    width:72px;
+    height:72px;
+
+    flex-shrink:0;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:30px;
+
+    border-radius:20px;
+
+    background:linear-gradient(
+    135deg,
+    #d11b6c,
+    #2196f3);
+
+    color:#fff;
+
+    box-shadow:
+    0 18px 30px rgba(209,27,108,.22);
+
+}
+
+.tentangkami-prolog-highlight small{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#2196f3;
+
+    font-weight:700;
+
+    letter-spacing:.6px;
+
+}
+
+.tentangkami-prolog-highlight h4{
+
+    color:#1e2a4a;
+
+    font-size:1.08rem;
+
+    line-height:1.8;
+
+    font-weight:600;
+
+}
+
+/*======================================================
+RIGHT
+======================================================*/
+
+.tentangkami-prolog-right{
+
+    position:relative;
+    z-index:2;
+
+    display:flex;
+    justify-content:center;
+}
+
+.tentangkami-prolog-image{
+
+    position:relative;
+
+    width:100%;
+    max-width:560px;
+
+    padding:30px;
+
+    background:#fff;
+
+    border-radius:32px;
+
+    border:1px solid #edf2f8;
+
+    box-shadow:
+    0 28px 60px rgba(0,0,0,.08);
+
+    overflow:hidden;
+
+}
+
+.tentangkami-prolog-image::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+    linear-gradient(
+    135deg,
+    rgba(209,27,108,.04),
+    rgba(33,150,243,.04));
+
+}
+
+.tentangkami-prolog-image img{
+
+    width:100%;
+
+    display:block;
+
+    position:relative;
+    z-index:2;
+
+    transition:.5s;
+
+}
+
+.tentangkami-prolog-image:hover img{
+
+    transform:scale(1.04);
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:1100px){
+
+.tentangkami-prolog{
+
+    grid-template-columns:1fr;
+    gap:60px;
+
+    text-align:center;
+
+}
+
+.tentangkami-prolog-label{
+    margin:auto auto 24px;
+}
+
+.tentangkami-prolog-highlight{
+
+    text-align:left;
+
+    max-width:650px;
+
+    margin:40px auto 0;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.tentangkami-prolog{
+
+    padding:85px 24px;
+
+}
+
+.tentangkami-prolog-left h2{
+
+    font-size:2.35rem;
+
+}
+
+.tentangkami-prolog-left p{
+
+    font-size:.98rem;
+
+    line-height:1.9;
+
+}
+
+.tentangkami-prolog-image{
+
+    padding:20px;
+
+}
+
+.tentangkami-prolog-highlight{
+
+    padding:20px;
+
+}
+
+.tentangkami-prolog-icon{
+
+    width:62px;
+    height:62px;
+
+    font-size:26px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.tentangkami-prolog{
+
+    padding:70px 18px;
+
+}
+
+.tentangkami-prolog-left h2{
+
+    font-size:2rem;
+
+}
+
+.tentangkami-prolog-label{
+
+    font-size:.82rem;
+
+    padding:8px 16px;
+
+}
+
+.tentangkami-prolog-left p{
+
+    font-size:.93rem;
+
+}
+
+.tentangkami-prolog-highlight{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    gap:18px;
+
+}
+
+.tentangkami-prolog-highlight h4{
+
+    font-size:1rem;
+
+}
+
+.tentangkami-prolog-image{
+
+    border-radius:24px;
+
+}
+
+}
+
+/* =========================================
+   MENGAPA WEBSITE INI DIBUAT
+========================================= */
+
+.tk-section-reason {
+  padding: 90px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  background: #fdf9fb;
+}
+
+.tk-reason-image {
+  flex: 1;
+}
+
+.tk-reason-image img {
+  width: 100%;
+  max-width: 500px;
+}
+
+.tk-reason-content {
+  flex: 1;
+}
+
+.tk-reason-content h2 {
   color: #e91e63;
-  margin-bottom: 40px;
-  position: relative;
-}
-
-.page-main-title::after {
-  content: "";
-  display: block;
-  width: 80px;
-  height: 4px;
-  background: #2196f3;
-  margin: 12px auto 0;
-  border-radius: 2px;
-}
-
-.prolog-content {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 40px;
-  margin-top: 30px;
-  max-width: 1100px;
-}
-
-.prolog-illustration {
-  flex: 1 1 45%;
-  text-align: center;
-}
-
-.prolog-illustration img {
-  border-radius: 12px;
-  max-width: 100%;
-  transition: transform 0.3s ease;
-}
-
-.prolog-illustration img:hover {
-  transform: scale(1.03);
-}
-
-.prolog-text {
-  flex: 1 1 50%;
-  font-size: 1.05rem;
-  color: #444;
-  text-align: left;
-}
-
-/* ========== SECTION: VISI & MISI ========== */
-.section-vision-mission {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: stretch;
-  gap: 100px;
-  padding: 80px 10%;
-  background: linear-gradient(135deg, #fce4ec, #e3f2fd);
-  text-align: center;
-}
-
-.vm-card {
-  background-color: #ffffff;
-  border-radius: 30px;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
-  padding: 40px 30px;
-  flex: 1 1 400px;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.vm-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
-}
-
-.vm-icon {
-  font-size: 2.5rem;
-  color: #2196f3;
+  font-size: 2rem;
   margin-bottom: 20px;
 }
 
-.vm-card h2 {
-  color: #e91e63;
-  margin-bottom: 15px;
-  font-size: 1.5rem;
-}
-
-.vm-card p,
-.vm-card ol {
-  font-size: 1rem;
+.tk-reason-content p {
   color: #555;
+  margin-bottom: 15px;
   text-align: justify;
-  margin: 0 auto;
-  max-width: 90%;
 }
 
-.vm-card ol {
-  padding-left: 20px;
+/*======================================================
+TENTANG KAMI - NILAI
+Premium Style
+======================================================*/
+
+.tentangkami-nilai{
+    width:100%;
+    padding:110px 7%;
+    background:#fbfcff;
+    position:relative;
+    overflow:hidden;
 }
 
-/* ========== SECTION: NILAI-NILAI INTI ========== */
-.section-values {
-  padding: 80px 10%;
-  text-align: center;
-  background-color: #fdf9fb;
+/*======================================================
+BACKGROUND
+======================================================*/
+
+.tentangkami-nilai::before{
+    content:"";
+    position:absolute;
+    top:-170px;
+    left:-120px;
+    width:330px;
+    height:330px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    filter:blur(55px);
 }
 
-.section-values .section-title {
-  font-size: 2rem;
-  color: #e91e63;
-  margin-bottom: 40px;
-  position: relative;
+.tentangkami-nilai::after{
+    content:"";
+    position:absolute;
+    bottom:-170px;
+    right:-120px;
+    width:360px;
+    height:360px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    filter:blur(60px);
 }
 
-.section-values .section-title::after {
-  content: "";
-  display: block;
-  width: 70px;
-  height: 4px;
-  background: #2196f3;
-  margin: 10px auto 0;
-  border-radius: 3px;
+/*======================================================
+TITLE
+======================================================*/
+
+.tentangkami-nilai-title{
+
+    position:relative;
+    z-index:2;
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+    text-align:center;
+
 }
 
-.values-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 35px;
-  margin-top: 30px;
+.tentangkami-nilai-label{
+
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+
+    padding:9px 18px;
+
+    border-radius:999px;
+
+    background:rgba(209,27,108,.08);
+
+    color:#d11b6c;
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    margin-bottom:22px;
+
 }
 
-.value-item {
-  background: #f9f9f9;
-  border-radius: 16px;
-  padding: 30px 25px;
-  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.08);
-  transition: all 0.3s ease;
+.tentangkami-nilai-label::before{
+
+    content:"";
+
+    width:8px;
+    height:8px;
+
+    border-radius:50%;
+
+    background:#2196f3;
+
 }
 
-.value-item:hover {
-  transform: translateY(-6px);
-  background: #fef4f7;
+.tentangkami-nilai-title h2{
+
+    font-size:3rem;
+
+    font-weight:800;
+
+    color:#1e2a4a;
+
+    line-height:1.2;
+
+    margin-bottom:25px;
+
 }
 
-.value-icon {
-  font-size: 2.2rem;
-  color: #2196f3;
-  margin-bottom: 15px;
+.tentangkami-nilai-title h2 span{
+
+    background:linear-gradient(90deg,#d11b6c,#2196f3);
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
 }
 
-.value-item h3 {
-  color: #e91e63;
-  margin-bottom: 10px;
-  font-size: 1.2rem;
+.tentangkami-nilai-title p{
+
+    color:#5f6b7a;
+
+    font-size:1.05rem;
+
+    line-height:2;
+
 }
 
-/* ========== SECTION: CALL TO ACTION ========== */
-.section-cta {
-  background: linear-gradient(
-    rgba(233, 30, 99, 0.1),
-    rgba(33, 150, 243, 0.1)
-  ),
-  #fff;
-  text-align: center;
+/*======================================================
+GRID
+======================================================*/
+
+.tentangkami-nilai-grid{
+
+    position:relative;
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+
+    gap:30px;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.tentangkami-nilai-card{
+
+    background:#fff;
+
+    border-radius:26px;
+
+    padding:40px 32px;
+
+    text-align:center;
+
+    border:1px solid #edf2f8;
+
+    box-shadow:
+    0 18px 45px rgba(0,0,0,.05);
+
+    transition:.35s;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.tentangkami-nilai-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:4px;
+
+    background:linear-gradient(90deg,#d11b6c,#2196f3);
+
+    transform:scaleX(0);
+
+    transform-origin:left;
+
+    transition:.35s;
+
+}
+
+.tentangkami-nilai-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 28px 60px rgba(0,0,0,.10);
+
+}
+
+.tentangkami-nilai-card:hover::before{
+
+    transform:scaleX(1);
+
+}
+
+/*======================================================
+ICON
+======================================================*/
+
+.tentangkami-nilai-icon{
+
+    width:82px;
+    height:82px;
+
+    margin:0 auto 28px;
+
+    border-radius:24px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:34px;
+
+    color:#fff;
+
+    transition:.35s;
+
+}
+
+.tentangkami-nilai-icon.pink{
+
+    background:linear-gradient(135deg,#d11b6c,#ff5ca5);
+
+    box-shadow:
+    0 18px 30px rgba(209,27,108,.25);
+
+}
+
+.tentangkami-nilai-icon.blue{
+
+    background:linear-gradient(135deg,#2196f3,#56c8ff);
+
+    box-shadow:
+    0 18px 30px rgba(33,150,243,.25);
+
+}
+
+.tentangkami-nilai-card:hover .tentangkami-nilai-icon{
+
+    transform:rotate(-8deg) scale(1.08);
+
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.tentangkami-nilai-card h4{
+
+    font-size:1.35rem;
+
+    color:#1e2a4a;
+
+    font-weight:700;
+
+    margin-bottom:16px;
+
+}
+
+.tentangkami-nilai-card p{
+
+    color:#5f6b7a;
+
+    line-height:1.9;
+
+    font-size:.97rem;
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:992px){
+
+.tentangkami-nilai{
+
+    padding:90px 40px;
+
+}
+
+.tentangkami-nilai-title{
+
+    margin-bottom:55px;
+
+}
+
+.tentangkami-nilai-title h2{
+
+    font-size:2.5rem;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.tentangkami-nilai{
+
+    padding:80px 24px;
+
+}
+
+.tentangkami-nilai-title h2{
+
+    font-size:2.2rem;
+
+}
+
+.tentangkami-nilai-title p{
+
+    font-size:.98rem;
+
+}
+
+.tentangkami-nilai-grid{
+
+    gap:24px;
+
+}
+
+.tentangkami-nilai-card{
+
+    padding:34px 26px;
+
+}
+
+.tentangkami-nilai-icon{
+
+    width:72px;
+    height:72px;
+
+    font-size:30px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.tentangkami-nilai{
+
+    padding:65px 18px;
+
+}
+
+.tentangkami-nilai-title{
+
+    margin-bottom:45px;
+
+}
+
+.tentangkami-nilai-title h2{
+
+    font-size:1.9rem;
+
+}
+
+.tentangkami-nilai-label{
+
+    font-size:.82rem;
+
+    padding:8px 16px;
+
+}
+
+.tentangkami-nilai-title p{
+
+    font-size:.92rem;
+
+    line-height:1.8;
+
+}
+
+.tentangkami-nilai-card{
+
+    border-radius:22px;
+
+    padding:28px 22px;
+
+}
+
+.tentangkami-nilai-card h4{
+
+    font-size:1.2rem;
+
+}
+
+.tentangkami-nilai-card p{
+
+    font-size:.92rem;
+
+}
+
+.tentangkami-nilai-icon{
+
+    width:66px;
+    height:66px;
+
+    font-size:28px;
+
+    border-radius:20px;
+
+}
+
+}
+
+/*======================================================
+VISI MISI
+======================================================*/
+
+.tentangkami-visimisi{
+    width:100%;
+    padding:120px 8%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+}
+
+/*======================================================
+BACKGROUND
+======================================================*/
+
+.tentangkami-visimisi::before{
+    content:"";
+    position:absolute;
+    top:-170px;
+    left:-170px;
+    width:380px;
+    height:380px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    filter:blur(70px);
+}
+
+.tentangkami-visimisi::after{
+    content:"";
+    position:absolute;
+    bottom:-180px;
+    right:-180px;
+    width:420px;
+    height:420px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    filter:blur(70px);
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.tentangkami-visimisi-title{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    max-width:760px;
+    margin:auto;
+    margin-bottom:80px;
+}
+
+.tentangkami-visimisi-label{
+
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+
+    padding:9px 22px;
+
+    border-radius:40px;
+
+    background:rgba(209,27,108,.10);
+
+    color:#d11b6c;
+
+    font-size:.9rem;
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    margin-bottom:24px;
+}
+
+.tentangkami-visimisi-title h2{
+
+    font-size:2.8rem;
+    font-weight:800;
+    line-height:1.25;
+
+    color:#22315a;
+
+    margin-bottom:24px;
+
+}
+
+.tentangkami-visimisi-title h2 span{
+
+    color:#d11b6c;
+
+}
+
+.tentangkami-visimisi-title p{
+
+    font-size:1.05rem;
+    line-height:2;
+
+    color:#67748e;
+
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.tentangkami-visimisi-grid{
+
+    position:relative;
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(420px,1fr));
+
+    gap:35px;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.tentangkami-visimisi-card{
+
+    background:#fff;
+
+    border-radius:30px;
+
+    padding:45px;
+
+    border:1px solid #edf1f7;
+
+    box-shadow:
+    0 18px 45px rgba(0,0,0,.05);
+
+    transition:.35s;
+
+}
+
+.tentangkami-visimisi-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 28px 60px rgba(0,0,0,.10);
+
+}
+
+/*======================================================
+ICON
+======================================================*/
+
+.tentangkami-visimisi-icon{
+
+    width:78px;
+    height:78px;
+
+    border-radius:22px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#fff;
+
+    font-size:31px;
+
+    margin-bottom:28px;
+
+}
+
+.tentangkami-visimisi-icon.pink{
+
+    background:linear-gradient(
+    135deg,
+    #d11b6c,
+    #ff6ba6);
+
+}
+
+.tentangkami-visimisi-icon.blue{
+
+    background:linear-gradient(
+    135deg,
+    #2196f3,
+    #63c3ff);
+
+}
+
+/*======================================================
+SUBTITLE
+======================================================*/
+
+.tentangkami-visimisi-subtitle{
+
+    display:inline-block;
+
+    padding:6px 16px;
+
+    border-radius:30px;
+
+    background:#f6f7fb;
+
+    color:#7a8597;
+
+    font-size:.82rem;
+
+    font-weight:600;
+
+    margin-bottom:18px;
+
+}
+
+/*======================================================
+HEADING
+======================================================*/
+
+.tentangkami-visimisi-card h3{
+
+    font-size:1.65rem;
+
+    color:#22315a;
+
+    line-height:1.45;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.tentangkami-visimisi-card p{
+
+    color:#67748e;
+
+    line-height:2;
+
+    font-size:1rem;
+
+}
+
+/*======================================================
+MISSION LIST
+======================================================*/
+
+.tentangkami-visimisi-list{
+
+    margin-top:10px;
+
+    padding-left:0;
+
+    list-style:none;
+
+}
+
+.tentangkami-visimisi-list li{
+
+    position:relative;
+
+    padding-left:34px;
+
+    margin-bottom:22px;
+
+    color:#67748e;
+
+    line-height:1.9;
+
+    font-size:1rem;
+
+}
+
+.tentangkami-visimisi-list li:last-child{
+
+    margin-bottom:0;
+
+}
+
+.tentangkami-visimisi-list li::before{
+
+    content:"✓";
+
+    position:absolute;
+
+    left:0;
+
+    top:2px;
+
+    width:22px;
+    height:22px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:rgba(209,27,108,.12);
+
+    color:#d11b6c;
+
+    font-size:.75rem;
+
+    font-weight:700;
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:992px){
+
+.tentangkami-visimisi{
+
+    padding:90px 40px;
+
+}
+
+.tentangkami-visimisi-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.tentangkami-visimisi{
+
+    padding:80px 25px;
+
+}
+
+.tentangkami-visimisi-title{
+
+    margin-bottom:60px;
+
+}
+
+.tentangkami-visimisi-title h2{
+
+    font-size:2.35rem;
+
+}
+
+.tentangkami-visimisi-title p{
+
+    font-size:.98rem;
+
+}
+
+.tentangkami-visimisi-card{
+
+    padding:35px;
+
+}
+
+.tentangkami-visimisi-icon{
+
+    width:70px;
+    height:70px;
+
+    font-size:28px;
+
+}
+
+.tentangkami-visimisi-card h3{
+
+    font-size:1.45rem;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.tentangkami-visimisi{
+
+    padding:65px 18px;
+
+}
+
+.tentangkami-visimisi-title h2{
+
+    font-size:1.9rem;
+
+}
+
+.tentangkami-visimisi-title p{
+
+    font-size:.92rem;
+
+    line-height:1.9;
+
+}
+
+.tentangkami-visimisi-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.tentangkami-visimisi-card{
+
+    padding:28px;
+
+    border-radius:24px;
+
+}
+
+.tentangkami-visimisi-icon{
+
+    width:62px;
+    height:62px;
+
+    font-size:24px;
+
+    border-radius:18px;
+
+}
+
+.tentangkami-visimisi-card h3{
+
+    font-size:1.28rem;
+
+}
+
+.tentangkami-visimisi-card p,
+
+.tentangkami-visimisi-list li{
+
+    font-size:.93rem;
+
+    line-height:1.8;
+
+}
+
+}
+
+/*======================================================
+DAMPAK
+Gender Equal Design System
+======================================================*/
+
+.tentangkami-dampak{
+    width:100%;
+    padding:110px 8%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+    font-family:"Poppins",sans-serif;
+}
+
+/*======================================================
+BACKGROUND
+======================================================*/
+
+.tentangkami-dampak::before{
+    content:"";
+    position:absolute;
+    top:-140px;
+    left:-140px;
+    width:340px;
+    height:340px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    filter:blur(70px);
+}
+
+.tentangkami-dampak::after{
+    content:"";
+    position:absolute;
+    right:-120px;
+    bottom:-120px;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    filter:blur(70px);
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.tentangkami-dampak-title{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    max-width:760px;
+    margin:0 auto 75px;
+}
+
+.tentangkami-dampak-label{
+
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+
+    padding:10px 22px;
+
+    border-radius:50px;
+
+    background:#fff;
+
+    border:1px solid rgba(209,27,108,.15);
+
+    color:#d11b6c;
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    margin-bottom:24px;
+
+    box-shadow:0 8px 22px rgba(209,27,108,.08);
+
+}
+
+.tentangkami-dampak-title h2{
+
+    font-size:2.9rem;
+
+    line-height:1.25;
+
+    font-weight:700;
+
+    color:#1f2b52;
+
+    margin-bottom:24px;
+
+}
+
+.tentangkami-dampak-title h2 span{
+
+    color:#2196f3;
+
+    font-weight:800;
+
+}
+
+.tentangkami-dampak-title p{
+
+    font-size:1.05rem;
+
+    color:#6c768d;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.tentangkami-dampak-grid{
+
+    position:relative;
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.tentangkami-dampak-card{
+
+    background:#fff;
+
+    border-radius:24px;
+
+    padding:38px 30px;
+
+    border:1px solid #edf2f7;
+
+    text-align:center;
+
+    transition:.35s;
+
+    box-shadow:
+
+        0 10px 35px rgba(15,23,42,.06);
+
+}
+
+.tentangkami-dampak-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:rgba(33,150,243,.18);
+
+    box-shadow:
+
+        0 25px 60px rgba(15,23,42,.12);
+
+}
+
+/*======================================================
+ICON
+======================================================*/
+
+.tentangkami-dampak-icon{
+
+    width:78px;
+    height:78px;
+
+    margin:auto auto 24px;
+
+    border-radius:22px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:30px;
+
+    transition:.35s;
+
+}
+
+.tentangkami-dampak-icon.pink{
+
+    color:#fff;
+
+    background:linear-gradient(
+        135deg,
+        #ff4f9c,
+        #d11b6c
+    );
+
+    box-shadow:
+        0 14px 28px rgba(209,27,108,.28);
+
+}
+
+.tentangkami-dampak-icon.blue{
+
+    color:#fff;
+
+    background:linear-gradient(
+        135deg,
+        #52b7ff,
+        #2196f3
+    );
+
+    box-shadow:
+        0 14px 28px rgba(33,150,243,.28);
+
+}
+
+.tentangkami-dampak-card:hover .tentangkami-dampak-icon{
+
+    transform:scale(1.08) rotate(-5deg);
+
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.tentangkami-dampak-card h4{
+
+    font-size:1.28rem;
+
+    color:#1f2b52;
+
+    font-weight:700;
+
+    margin-bottom:16px;
+
+    line-height:1.45;
+
+}
+
+.tentangkami-dampak-card p{
+
+    color:#6d7485;
+
+    font-size:.98rem;
+
+    line-height:1.85;
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:992px){
+
+.tentangkami-dampak{
+
+    padding:90px 6%;
+
+}
+
+.tentangkami-dampak-title{
+
+    margin-bottom:60px;
+
+}
+
+.tentangkami-dampak-title h2{
+
+    font-size:2.4rem;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.tentangkami-dampak{
+
+    padding:80px 24px;
+
+}
+
+.tentangkami-dampak-title h2{
+
+    font-size:2rem;
+
+}
+
+.tentangkami-dampak-title p{
+
+    font-size:.96rem;
+
+}
+
+.tentangkami-dampak-grid{
+
+    gap:22px;
+
+}
+
+.tentangkami-dampak-card{
+
+    padding:30px 24px;
+
+}
+
+.tentangkami-dampak-icon{
+
+    width:68px;
+    height:68px;
+
+    font-size:26px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.tentangkami-dampak{
+
+    padding:70px 18px;
+
+}
+
+.tentangkami-dampak-label{
+
+    font-size:.82rem;
+
+    padding:9px 18px;
+
+}
+
+.tentangkami-dampak-title h2{
+
+    font-size:1.7rem;
+
+}
+
+.tentangkami-dampak-title p{
+
+    font-size:.9rem;
+
+    line-height:1.8;
+
+}
+
+.tentangkami-dampak-card{
+
+    border-radius:20px;
+
+    padding:28px 22px;
+
+}
+
+.tentangkami-dampak-card h4{
+
+    font-size:1.15rem;
+
+}
+
+.tentangkami-dampak-card p{
+
+    font-size:.92rem;
+
+}
+
+}
+
+/* =========================================
+   STATISTIK
+========================================= */
+
+.tk-section-statistics {
   padding: 90px 10%;
-  margin-top: 60px;
+  background: linear-gradient(135deg,#fce4ec,#e3f2fd);
 }
 
-.section-cta h2 {
+.tk-statistics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 25px;
+}
+
+.tk-stat-card {
+  background: #fff;
+  text-align: center;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+.tk-stat-card h3 {
+  color: #e91e63;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.tk-stat-card span {
+  color: #555;
+}
+
+/* =========================================
+   TIM PENGEMBANG
+========================================= */
+
+.tk-section-team {
+  padding: 90px 10%;
+  background: #fff;
+}
+
+.tk-team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 30px;
+}
+
+.tk-team-card {
+  background: #fdf9fb;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+  transition: .3s;
+}
+
+.tk-team-card:hover {
+  transform: translateY(-6px);
+}
+
+.tk-team-card img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.tk-team-card h3 {
+  color: #e91e63;
+  margin-bottom: 8px;
+}
+
+.tk-team-card p {
+  color: #666;
+}
+
+/* =========================================
+   CTA
+========================================= */
+
+.tk-section-cta {
+  padding: 100px 10%;
+  text-align: center;
+  background: linear-gradient(
+    rgba(233,30,99,.08),
+    rgba(33,150,243,.08)
+  );
+}
+
+.tk-section-cta h2 {
   font-size: 2rem;
   margin-bottom: 15px;
-  font-weight: 600;
 }
 
-.section-cta p {
-  font-size: 1.1rem;
+.tk-section-cta p {
   max-width: 700px;
-  margin: 0 auto 30px;
-  line-height: 1.6;
+  margin: auto auto 30px;
+  color: #555;
 }
 
-.cta-button {
-  background-color: #fff;
-  color: #e91e63;
-  font-weight: 600;
-  border: none;
+.tk-btn-action {
+  display: inline-block;
+  background: #e91e63;
+  color: white;
+  text-decoration: none;
   padding: 14px 35px;
   border-radius: 30px;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  font-size: 1rem;
+  font-weight: 600;
+  transition: .3s;
 }
 
-.cta-button:hover {
-  background-color: #2196f3;
-  color: #fff;
-  transform: scale(1.05);
+.tk-btn-action:hover {
+  background: #2196f3;
 }
 
-/* ========== ANIMASI ========== */
+/* =========================================
+   ANIMATION
+========================================= */
+
 @keyframes fadeInUp {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(25px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
   }
 }
 
-/* ========== RESPONSIVE ========== */
+/* =========================================
+   RESPONSIVE
+========================================= */
+
 @media (max-width: 768px) {
-  .prolog-content {
+
+  .tk-hero-content,
+  .tk-prolog-content,
+  .tk-section-reason,
+  .tk-section-vision-mission {
     flex-direction: column;
   }
 
-  .section-vision-mission {
-    flex-direction: column;
+  .tk-hero-text {
+    text-align: center;
   }
 
-  .section-cta h2 {
+  .tk-hero-text h1 {
+    font-size: 2.3rem;
+  }
+
+  .tk-hero-btn {
+    margin: auto;
+  }
+
+  .tk-prolog-text,
+  .tk-reason-content p {
+    text-align: center;
+  }
+
+  .tk-section-title {
+    font-size: 1.7rem;
+  }
+
+  .tk-page-main-title {
+    font-size: 1.7rem;
+  }
+
+  .tk-section-cta h2 {
     font-size: 1.6rem;
-  }
-
-  .cta-button {
-    width: 80%;
   }
 }

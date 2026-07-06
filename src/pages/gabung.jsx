@@ -60,12 +60,16 @@ function Gabung() {
           <h2>Daftarkan Dirimu</h2>
 
           <form action="/terimakasih" method="get">
+            
+            {/* Nama */}
             <input
               type="text"
               placeholder="Nama Lengkap"
               name="nama"
               required
             />
+
+            {/* Email */}
             <input
               type="email"
               placeholder="Email Aktif"
@@ -73,33 +77,87 @@ function Gabung() {
               required
             />
 
-            {/* Polling Cepat */}
-            <label htmlFor="alasan-poll">Pilih alasan bergabung:</label>
-            <select id="alasan-poll" onChange={isiTextarea}>
-              <option value="">-- Pilih salah satu --</option>
+            {/* Alasan Bergabung */}
+            <label htmlFor="alasan-poll">
+              Pilih alasan bergabung:
+            </label>
+
+            <select
+              id="alasan-poll"
+              name="kategoriAlasan"
+              onChange={isiTextarea}
+              required
+            >
+              <option value="">
+                -- Pilih salah satu --
+              </option>
+
               <option value="Saya ingin belajar lebih banyak tentang kesetaraan gender.">
-                Belajar tentang kesetaraan gender
+                Ingin belajar tentang kesetaraan gender
               </option>
-              <option value="Saya ingin terlibat dalam komunitas yang positif.">
-                Terlibat di komunitas positif
+
+              <option value="Saya ingin menjadi relawan dan berkontribusi dalam kegiatan komunitas.">
+                Menjadi relawan
               </option>
-              <option value="Saya ingin membagikan pengalaman pribadi saya.">
-                Membagikan pengalaman pribadi
+
+              <option value="Saya ingin mengikuti program-program komunitas Gender Equal.">
+                Mengikuti program komunitas
               </option>
-              <option value="Saya ingin berkontribusi dalam kegiatan sosial.">
-                Berpartisipasi dalam kegiatan sosial
+
+              <option value="Saya ingin memperluas jaringan dan relasi yang positif.">
+                Menambah jaringan
+              </option>
+
+              <option value="Lainnya">
+                Lainnya
               </option>
             </select>
 
+            {/* Program yang Ingin Diikuti */}
+            <label htmlFor="program">
+              Program yang Ingin Diikuti:
+            </label>
+
+            <select
+              id="program"
+              name="program"
+              required
+            >
+              <option value="">
+                -- Pilih Program --
+              </option>
+
+              <option value="Pelatihan Kepemimpinan Wanita">
+                Pelatihan Kepemimpinan Wanita
+              </option>
+
+              <option value="Edukasi Kesetaraan di Sekolah">
+                Edukasi Kesetaraan di Sekolah
+              </option>
+
+              <option value="Advokasi Anti-Diskriminasi">
+                Advokasi Anti-Diskriminasi
+              </option>
+
+              <option value="Mentorship Karir Inklusif">
+                Mentorship Karir Inklusif
+              </option>
+            </select>
+
+            {/* Motivasi */}
             <textarea
               id="alasan"
               name="alasan"
               placeholder="Mengapa kamu ingin bergabung?"
-              rows="4"
+              rows="5"
               required
             ></textarea>
 
-            <button type="submit">Gabung Sekarang</button>
+            {/* Submit */}
+            <button type="submit">
+              Gabung Sekarang
+            </button>
+
           </form>
         </section>
       </main>

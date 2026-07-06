@@ -1,0 +1,2661 @@
+
+/*======================================================
+PROGRAM ADVOKASI
+HERO SECTION
+======================================================*/
+
+.program-advokasi-hero{
+    width:100%;
+    max-width:1400px;
+    margin:50px auto 70px;
+    padding:0 60px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+
+    font-family:"Poppins",sans-serif;
+}
+
+/*======================================================
+LEFT
+======================================================*/
+
+.program-advokasi-hero-left{
+    flex:1;
+}
+
+.program-advokasi-hero-label{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+    background:#ffe9f1;
+
+    color:#d11b6c;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+
+}
+
+.program-advokasi-hero-left h1{
+
+    font-size:60px;
+
+    line-height:1.15;
+
+    font-weight:800;
+
+    color:#1b2746;
+
+    margin-bottom:28px;
+
+}
+
+.program-advokasi-hero-left h1 span{
+
+    color:#d11b6c;
+
+}
+
+.program-advokasi-hero-left p{
+
+    max-width:620px;
+
+    color:#666;
+
+    font-size:18px;
+
+    line-height:34px;
+
+    margin-bottom:40px;
+
+}
+
+/*======================================================
+HIGHLIGHT CARD
+======================================================*/
+
+.program-advokasi-hero-update{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-bottom:40px;
+
+}
+
+.program-advokasi-update-icon{
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    font-size:28px;
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #d11b6c
+    );
+
+    box-shadow:
+        0 15px 30px rgba(209,27,108,.25);
+
+}
+
+.program-advokasi-hero-update small{
+
+    display:block;
+
+    font-size:15px;
+
+    color:#888;
+
+    margin-bottom:6px;
+
+}
+
+.program-advokasi-hero-update h4{
+
+    font-size:23px;
+
+    font-weight:700;
+
+    color:#1b2746;
+
+}
+
+/*======================================================
+BUTTONS
+======================================================*/
+
+.program-advokasi-hero-buttons{
+
+    display:flex;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+}
+
+.program-advokasi-btn-primary{
+
+    padding:15px 36px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #d11b6c
+    );
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:
+        0 12px 28px rgba(209,27,108,.25);
+
+}
+
+.program-advokasi-btn-primary:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+        0 18px 38px rgba(209,27,108,.35);
+
+}
+
+.program-advokasi-btn-secondary{
+
+    padding:15px 36px;
+
+    border:2px solid #2196f3;
+
+    border-radius:50px;
+
+    background:#fff;
+
+    color:#2196f3;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.program-advokasi-btn-secondary:hover{
+
+    background:#2196f3;
+
+    color:#fff;
+
+    transform:translateY(-5px);
+
+}
+
+/*======================================================
+RIGHT
+======================================================*/
+
+.program-advokasi-hero-right{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    position:relative;
+
+}
+
+.program-advokasi-hero-right img{
+
+    width:100%;
+
+    max-width:620px;
+
+    filter:drop-shadow(0 25px 45px rgba(0,0,0,.12));
+
+    animation:floatAdvokasi 5s ease-in-out infinite;
+
+}
+
+/*======================================================
+FLOAT
+======================================================*/
+
+@keyframes floatAdvokasi{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*======================================================
+TABLET
+======================================================*/
+
+@media(max-width:992px){
+
+.program-advokasi-hero{
+
+    padding:0 40px;
+
+    gap:45px;
+
+}
+
+.program-advokasi-hero-left h1{
+
+    font-size:48px;
+
+}
+
+.program-advokasi-hero-left p{
+
+    font-size:17px;
+
+    line-height:30px;
+
+}
+
+.program-advokasi-hero-right img{
+
+    max-width:500px;
+
+}
+
+}
+
+/*======================================================
+MOBILE
+======================================================*/
+
+@media(max-width:768px){
+
+.program-advokasi-hero{
+
+    flex-direction:column-reverse;
+
+    text-align:center;
+
+    padding:40px 25px;
+
+    gap:45px;
+
+}
+
+.program-advokasi-hero-left h1{
+
+    font-size:38px;
+
+}
+
+.program-advokasi-hero-left p{
+
+    margin:auto auto 35px;
+
+}
+
+.program-advokasi-hero-update{
+
+    justify-content:center;
+
+}
+
+.program-advokasi-hero-buttons{
+
+    justify-content:center;
+
+}
+
+.program-advokasi-hero-right{
+
+    justify-content:center;
+
+}
+
+.program-advokasi-hero-right img{
+
+    max-width:420px;
+
+}
+
+}
+
+/*======================================================
+SMALL MOBILE
+======================================================*/
+
+@media(max-width:480px){
+
+.program-advokasi-hero{
+
+    padding:30px 20px;
+
+}
+
+.program-advokasi-hero-left h1{
+
+    font-size:32px;
+
+}
+
+.program-advokasi-hero-left p{
+
+    font-size:15px;
+
+    line-height:28px;
+
+}
+
+.program-advokasi-hero-buttons{
+
+    flex-direction:column;
+
+    width:100%;
+
+}
+
+.program-advokasi-btn-primary,
+.program-advokasi-btn-secondary{
+
+    width:100%;
+
+}
+
+.program-advokasi-update-icon{
+
+    width:58px;
+
+    height:58px;
+
+    font-size:24px;
+
+}
+
+.program-advokasi-hero-update h4{
+
+    font-size:20px;
+
+}
+
+}
+
+/*======================================================
+LAYANAN SECTION
+======================================================*/
+
+.advokasi-layanan{
+    width:100%;
+    padding:110px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+    font-family:"Poppins",sans-serif;
+}
+
+/*======================================================
+BACKGROUND DECORATION
+======================================================*/
+
+.advokasi-layanan::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-140px;
+    left:-140px;
+
+    width:330px;
+    height:330px;
+
+    border-radius:50%;
+
+    background:rgba(209,27,108,.05);
+
+    filter:blur(45px);
+
+}
+
+.advokasi-layanan::after{
+
+    content:"";
+
+    position:absolute;
+
+    right:-120px;
+    bottom:-120px;
+
+    width:280px;
+    height:280px;
+
+    border-radius:50%;
+
+    background:rgba(33,150,243,.05);
+
+    filter:blur(45px);
+
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.advokasi-layanan-title{
+
+    position:relative;
+    z-index:2;
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+    text-align:center;
+
+}
+
+.advokasi-layanan-label{
+
+    display:inline-flex;
+    align-items:center;
+
+    padding:10px 22px;
+
+    border-radius:40px;
+
+    background:#ffe8f2;
+
+    color:#d11b6c;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    margin-bottom:25px;
+
+}
+
+.advokasi-layanan-title h2{
+
+    font-size:48px;
+
+    font-weight:800;
+
+    line-height:1.2;
+
+    color:#22315a;
+
+    margin-bottom:22px;
+
+}
+
+.advokasi-layanan-title h2 span{
+
+    color:#d11b6c;
+
+}
+
+.advokasi-layanan-title p{
+
+    color:#687385;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.advokasi-layanan-grid{
+
+    position:relative;
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+
+    gap:30px;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.advokasi-layanan-card{
+
+    background:#fff;
+
+    border:1px solid #edf2f7;
+
+    border-radius:28px;
+
+    padding:40px 30px;
+
+    text-align:center;
+
+    transition:.35s ease;
+
+    box-shadow:
+        0 15px 40px rgba(34,49,90,.06);
+
+}
+
+.advokasi-layanan-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+        0 24px 55px rgba(34,49,90,.12);
+
+}
+
+/*======================================================
+ICON
+======================================================*/
+
+.advokasi-layanan-icon{
+
+    width:82px;
+    height:82px;
+
+    border-radius:24px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin:0 auto 25px;
+
+    color:#fff;
+
+    font-size:34px;
+
+    transition:.35s;
+
+}
+
+.advokasi-layanan-card:hover .advokasi-layanan-icon{
+
+    transform:scale(1.08);
+
+}
+
+.advokasi-layanan-icon.pink{
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #d11b6c
+    );
+
+    box-shadow:
+        0 18px 35px rgba(209,27,108,.22);
+
+}
+
+.advokasi-layanan-icon.blue{
+
+    background:linear-gradient(
+        135deg,
+        #46b3ff,
+        #2196f3
+    );
+
+    box-shadow:
+        0 18px 35px rgba(33,150,243,.22);
+
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.advokasi-layanan-card h4{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:#22315a;
+
+    margin-bottom:18px;
+
+}
+
+.advokasi-layanan-card p{
+
+    color:#687385;
+
+    font-size:16px;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+TABLET
+======================================================*/
+
+@media(max-width:992px){
+
+.advokasi-layanan{
+
+    padding:90px 40px;
+
+}
+
+.advokasi-layanan-title{
+
+    margin-bottom:60px;
+
+}
+
+.advokasi-layanan-title h2{
+
+    font-size:40px;
+
+}
+
+.advokasi-layanan-grid{
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+}
+
+}
+
+/*======================================================
+MOBILE
+======================================================*/
+
+@media(max-width:768px){
+
+.advokasi-layanan{
+
+    padding:75px 24px;
+
+}
+
+.advokasi-layanan-title{
+
+    margin-bottom:55px;
+
+}
+
+.advokasi-layanan-title h2{
+
+    font-size:34px;
+
+}
+
+.advokasi-layanan-title p{
+
+    font-size:15px;
+
+}
+
+.advokasi-layanan-grid{
+
+    gap:24px;
+
+}
+
+.advokasi-layanan-card{
+
+    padding:35px 25px;
+
+}
+
+.advokasi-layanan-icon{
+
+    width:72px;
+    height:72px;
+
+    font-size:30px;
+
+}
+
+.advokasi-layanan-card h4{
+
+    font-size:22px;
+
+}
+
+}
+
+/*======================================================
+SMALL MOBILE
+======================================================*/
+
+@media(max-width:480px){
+
+.advokasi-layanan{
+
+    padding:60px 18px;
+
+}
+
+.advokasi-layanan-title{
+
+    margin-bottom:45px;
+
+}
+
+.advokasi-layanan-label{
+
+    padding:9px 18px;
+
+    font-size:13px;
+
+}
+
+.advokasi-layanan-title h2{
+
+    font-size:28px;
+
+}
+
+.advokasi-layanan-title p{
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+.advokasi-layanan-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.advokasi-layanan-card{
+
+    padding:30px 22px;
+
+}
+
+.advokasi-layanan-icon{
+
+    width:65px;
+    height:65px;
+
+    border-radius:20px;
+
+    font-size:26px;
+
+}
+
+.advokasi-layanan-card h4{
+
+    font-size:20px;
+
+}
+
+.advokasi-layanan-card p{
+
+    font-size:15px;
+
+}
+
+}
+
+/*======================================================
+SASARAN PROGRAM
+======================================================*/
+
+.advokasi-sasaran{
+    width:100%;
+    padding:110px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+    font-family:"Poppins",sans-serif;
+}
+
+/*======================================================
+BACKGROUND DECORATION
+======================================================*/
+
+.advokasi-sasaran::before{
+    content:"";
+    position:absolute;
+    top:-130px;
+    left:-130px;
+    width:330px;
+    height:330px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    filter:blur(45px);
+}
+
+.advokasi-sasaran::after{
+    content:"";
+    position:absolute;
+    right:-120px;
+    bottom:-120px;
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    filter:blur(45px);
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.advokasi-sasaran-title{
+    position:relative;
+    z-index:2;
+    max-width:760px;
+    margin:0 auto 70px;
+    text-align:center;
+}
+
+.advokasi-sasaran-label{
+    display:inline-flex;
+    align-items:center;
+    padding:10px 22px;
+    border-radius:40px;
+    background:#ffe8f2;
+    color:#d11b6c;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:.5px;
+    margin-bottom:25px;
+}
+
+.advokasi-sasaran-title h2{
+    font-size:48px;
+    font-weight:800;
+    color:#22315a;
+    line-height:1.2;
+    margin-bottom:22px;
+}
+
+.advokasi-sasaran-title h2 span{
+    color:#d11b6c;
+}
+
+.advokasi-sasaran-title p{
+    color:#687385;
+    font-size:17px;
+    line-height:1.9;
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.advokasi-sasaran-grid{
+    position:relative;
+    z-index:2;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.advokasi-sasaran-card{
+
+    background:#fff;
+
+    border:1px solid #edf2f7;
+
+    border-radius:28px;
+
+    padding:40px 30px;
+
+    text-align:center;
+
+    transition:.35s ease;
+
+    box-shadow:
+        0 15px 40px rgba(34,49,90,.06);
+
+}
+
+.advokasi-sasaran-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+        0 24px 55px rgba(34,49,90,.12);
+
+}
+
+/*======================================================
+ICON
+======================================================*/
+
+.advokasi-sasaran-icon{
+
+    width:82px;
+    height:82px;
+
+    border-radius:24px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin:0 auto 25px;
+
+    color:#fff;
+
+    font-size:34px;
+
+    transition:.35s;
+
+}
+
+.advokasi-sasaran-card:hover
+.advokasi-sasaran-icon{
+
+    transform:scale(1.08);
+
+}
+
+.advokasi-sasaran-icon.pink{
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #d11b6c
+    );
+
+    box-shadow:
+        0 18px 35px rgba(209,27,108,.22);
+
+}
+
+.advokasi-sasaran-icon.blue{
+
+    background:linear-gradient(
+        135deg,
+        #46b3ff,
+        #2196f3
+    );
+
+    box-shadow:
+        0 18px 35px rgba(33,150,243,.22);
+
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.advokasi-sasaran-card h4{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:#22315a;
+
+    margin-bottom:10px;
+
+}
+
+.advokasi-sasaran-card span{
+
+    display:inline-block;
+
+    padding:7px 18px;
+
+    margin-top:8px;
+
+    border-radius:30px;
+
+    background:#f5f8fc;
+
+    color:#2196f3;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    letter-spacing:.3px;
+
+}
+
+/*======================================================
+HOVER BADGE
+======================================================*/
+
+.advokasi-sasaran-card:hover span{
+
+    background:#2196f3;
+
+    color:#fff;
+
+}
+
+/*======================================================
+TABLET
+======================================================*/
+
+@media(max-width:992px){
+
+.advokasi-sasaran{
+
+    padding:90px 40px;
+
+}
+
+.advokasi-sasaran-title{
+
+    margin-bottom:60px;
+
+}
+
+.advokasi-sasaran-title h2{
+
+    font-size:40px;
+
+}
+
+.advokasi-sasaran-grid{
+
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+}
+
+}
+
+/*======================================================
+MOBILE
+======================================================*/
+
+@media(max-width:768px){
+
+.advokasi-sasaran{
+
+    padding:75px 24px;
+
+}
+
+.advokasi-sasaran-title{
+
+    margin-bottom:55px;
+
+}
+
+.advokasi-sasaran-title h2{
+
+    font-size:34px;
+
+}
+
+.advokasi-sasaran-title p{
+
+    font-size:15px;
+
+}
+
+.advokasi-sasaran-grid{
+
+    gap:24px;
+
+}
+
+.advokasi-sasaran-card{
+
+    padding:35px 25px;
+
+}
+
+.advokasi-sasaran-icon{
+
+    width:72px;
+    height:72px;
+
+    font-size:30px;
+
+}
+
+.advokasi-sasaran-card h4{
+
+    font-size:22px;
+
+}
+
+}
+
+/*======================================================
+SMALL MOBILE
+======================================================*/
+
+@media(max-width:480px){
+
+.advokasi-sasaran{
+
+    padding:60px 18px;
+
+}
+
+.advokasi-sasaran-title{
+
+    margin-bottom:45px;
+
+}
+
+.advokasi-sasaran-label{
+
+    font-size:13px;
+
+    padding:9px 18px;
+
+}
+
+.advokasi-sasaran-title h2{
+
+    font-size:28px;
+
+}
+
+.advokasi-sasaran-title p{
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+.advokasi-sasaran-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.advokasi-sasaran-card{
+
+    padding:30px 22px;
+
+}
+
+.advokasi-sasaran-icon{
+
+    width:65px;
+    height:65px;
+
+    border-radius:20px;
+
+    font-size:26px;
+
+}
+
+.advokasi-sasaran-card h4{
+
+    font-size:20px;
+
+}
+
+.advokasi-sasaran-card span{
+
+    font-size:12px;
+
+    padding:6px 16px;
+
+}
+
+}
+
+/*======================================================
+TIMELINE SECTION
+======================================================*/
+
+.advokasi-timeline{
+    width:100%;
+    padding:110px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+    font-family:"Poppins",sans-serif;
+}
+
+/*======================================================
+BACKGROUND DECORATION
+======================================================*/
+
+.advokasi-timeline::before{
+    content:"";
+    position:absolute;
+    top:-140px;
+    left:-140px;
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    filter:blur(50px);
+}
+
+.advokasi-timeline::after{
+    content:"";
+    position:absolute;
+    right:-120px;
+    bottom:-120px;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    filter:blur(50px);
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.advokasi-timeline-title{
+
+    position:relative;
+    z-index:2;
+
+    text-align:center;
+
+    max-width:760px;
+
+    margin:0 auto 75px;
+
+}
+
+.advokasi-timeline-label{
+
+    display:inline-flex;
+    align-items:center;
+
+    padding:10px 22px;
+
+    border-radius:40px;
+
+    background:#ffe8f2;
+
+    color:#d11b6c;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    margin-bottom:24px;
+
+}
+
+.advokasi-timeline-title h2{
+
+    font-size:48px;
+
+    font-weight:800;
+
+    color:#22315a;
+
+    line-height:1.2;
+
+    margin-bottom:22px;
+
+}
+
+.advokasi-timeline-title h2 span{
+
+    color:#d11b6c;
+
+}
+
+.advokasi-timeline-title p{
+
+    color:#687385;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+TIMELINE WRAPPER
+======================================================*/
+
+.advokasi-timeline-wrapper{
+
+    position:relative;
+    z-index:2;
+
+    display:flex;
+
+    align-items:flex-start;
+
+    justify-content:center;
+
+    gap:26px;
+
+    flex-wrap:wrap;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.advokasi-timeline-card{
+
+    flex:1;
+
+    min-width:250px;
+
+    max-width:280px;
+
+    background:#fff;
+
+    border:1px solid #edf2f7;
+
+    border-radius:24px;
+
+    padding:38px 28px;
+
+    text-align:center;
+
+    position:relative;
+
+    transition:.35s ease;
+
+    box-shadow:
+        0 14px 40px rgba(34,49,90,.07);
+
+}
+
+.advokasi-timeline-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 22px 55px rgba(34,49,90,.12);
+
+}
+
+/*======================================================
+NUMBER
+======================================================*/
+
+.advokasi-timeline-number{
+
+    position:absolute;
+
+    top:18px;
+
+    right:20px;
+
+    font-size:14px;
+
+    font-weight:700;
+
+    color:#d11b6c;
+
+    opacity:.18;
+
+    letter-spacing:2px;
+
+}
+
+/*======================================================
+ICON
+======================================================*/
+
+.advokasi-timeline-icon{
+
+    width:78px;
+
+    height:78px;
+
+    border-radius:22px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:0 auto 25px;
+
+    color:#fff;
+
+    font-size:30px;
+
+    transition:.35s;
+
+}
+
+.advokasi-timeline-card:hover
+.advokasi-timeline-icon{
+
+    transform:rotate(-8deg) scale(1.08);
+
+}
+
+.advokasi-timeline-icon.pink{
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #d11b6c
+    );
+
+    box-shadow:
+        0 18px 35px rgba(209,27,108,.25);
+
+}
+
+.advokasi-timeline-icon.blue{
+
+    background:linear-gradient(
+        135deg,
+        #49b2ff,
+        #2196f3
+    );
+
+    box-shadow:
+        0 18px 35px rgba(33,150,243,.22);
+
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.advokasi-timeline-card h4{
+
+    font-size:24px;
+
+    color:#22315a;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+}
+
+.advokasi-timeline-card p{
+
+    color:#687385;
+
+    font-size:15px;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+LINE
+======================================================*/
+
+.advokasi-timeline-line{
+
+    width:65px;
+
+    height:4px;
+
+    background:linear-gradient(
+        to right,
+        #d11b6c,
+        #2196f3
+    );
+
+    border-radius:20px;
+
+    margin-top:95px;
+
+    opacity:.4;
+
+}
+
+/*======================================================
+TABLET
+======================================================*/
+
+@media(max-width:992px){
+
+.advokasi-timeline{
+
+    padding:90px 40px;
+
+}
+
+.advokasi-timeline-title{
+
+    margin-bottom:60px;
+
+}
+
+.advokasi-timeline-title h2{
+
+    font-size:40px;
+
+}
+
+.advokasi-timeline-wrapper{
+
+    gap:30px;
+
+}
+
+.advokasi-timeline-line{
+
+    display:none;
+
+}
+
+.advokasi-timeline-card{
+
+    max-width:330px;
+
+}
+
+}
+
+/*======================================================
+MOBILE
+======================================================*/
+
+@media(max-width:768px){
+
+.advokasi-timeline{
+
+    padding:75px 24px;
+
+}
+
+.advokasi-timeline-title h2{
+
+    font-size:34px;
+
+}
+
+.advokasi-timeline-title p{
+
+    font-size:15px;
+
+}
+
+.advokasi-timeline-wrapper{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.advokasi-timeline-card{
+
+    width:100%;
+
+    max-width:500px;
+
+}
+
+}
+
+/*======================================================
+SMALL MOBILE
+======================================================*/
+
+@media(max-width:480px){
+
+.advokasi-timeline{
+
+    padding:60px 18px;
+
+}
+
+.advokasi-timeline-title{
+
+    margin-bottom:45px;
+
+}
+
+.advokasi-timeline-label{
+
+    font-size:13px;
+
+    padding:9px 18px;
+
+}
+
+.advokasi-timeline-title h2{
+
+    font-size:28px;
+
+}
+
+.advokasi-timeline-title p{
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+.advokasi-timeline-card{
+
+    padding:32px 24px;
+
+    border-radius:20px;
+
+}
+
+.advokasi-timeline-icon{
+
+    width:68px;
+
+    height:68px;
+
+    font-size:28px;
+
+}
+
+.advokasi-timeline-card h4{
+
+    font-size:20px;
+
+}
+
+.advokasi-timeline-card p{
+
+    font-size:14px;
+
+}
+
+}
+
+/*======================================================
+BENTUK DUKUNGAN
+======================================================*/
+
+.advokasi-dukungan{
+    width:100%;
+    padding:110px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+    font-family:"Poppins",sans-serif;
+}
+
+/*======================================================
+BACKGROUND
+======================================================*/
+
+.advokasi-dukungan::before{
+    content:"";
+    position:absolute;
+    top:-120px;
+    left:-120px;
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    filter:blur(45px);
+}
+
+.advokasi-dukungan::after{
+    content:"";
+    position:absolute;
+    right:-120px;
+    bottom:-120px;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    filter:blur(45px);
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.advokasi-dukungan-title{
+
+    position:relative;
+    z-index:2;
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+    text-align:center;
+
+}
+
+.advokasi-dukungan-label{
+
+    display:inline-flex;
+    align-items:center;
+
+    padding:10px 22px;
+
+    border-radius:50px;
+
+    background:#ffe8f2;
+
+    color:#d11b6c;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    margin-bottom:25px;
+
+}
+
+.advokasi-dukungan-title h2{
+
+    font-size:48px;
+
+    font-weight:800;
+
+    color:#22315a;
+
+    line-height:1.2;
+
+    margin-bottom:22px;
+
+}
+
+.advokasi-dukungan-title h2 span{
+
+    color:#d11b6c;
+
+}
+
+.advokasi-dukungan-title p{
+
+    color:#687385;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.advokasi-dukungan-grid{
+
+    position:relative;
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+
+    gap:30px;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.advokasi-dukungan-card{
+
+    background:#fff;
+
+    border:1px solid #edf2f7;
+
+    border-radius:24px;
+
+    padding:45px 30px;
+
+    text-align:center;
+
+    transition:.35s ease;
+
+    box-shadow:
+        0 14px 40px rgba(34,49,90,.07);
+
+}
+
+.advokasi-dukungan-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+        0 24px 55px rgba(34,49,90,.13);
+
+}
+
+/*======================================================
+ICON
+======================================================*/
+
+.advokasi-dukungan-icon{
+
+    width:82px;
+
+    height:82px;
+
+    border-radius:22px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:0 auto 28px;
+
+    font-size:34px;
+
+    color:#fff;
+
+    transition:.35s;
+
+}
+
+.advokasi-dukungan-card:hover
+.advokasi-dukungan-icon{
+
+    transform:rotate(-8deg) scale(1.08);
+
+}
+
+.advokasi-dukungan-icon.pink{
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #d11b6c
+    );
+
+    box-shadow:
+        0 18px 35px rgba(209,27,108,.25);
+
+}
+
+.advokasi-dukungan-icon.blue{
+
+    background:linear-gradient(
+        135deg,
+        #42a5f5,
+        #2196f3
+    );
+
+    box-shadow:
+        0 18px 35px rgba(33,150,243,.25);
+
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.advokasi-dukungan-card h4{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:#22315a;
+
+    margin-bottom:12px;
+
+}
+
+.advokasi-dukungan-card span{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    background:#f6f8fc;
+
+    color:#7b869d;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    border:1px solid #edf2f7;
+
+}
+
+/*======================================================
+HOVER
+======================================================*/
+
+.advokasi-dukungan-card:hover h4{
+
+    color:#d11b6c;
+
+}
+
+.advokasi-dukungan-card:hover span{
+
+    background:#eef7ff;
+
+    color:#2196f3;
+
+}
+
+/*======================================================
+TABLET
+======================================================*/
+
+@media(max-width:992px){
+
+.advokasi-dukungan{
+
+    padding:90px 40px;
+
+}
+
+.advokasi-dukungan-title{
+
+    margin-bottom:60px;
+
+}
+
+.advokasi-dukungan-title h2{
+
+    font-size:40px;
+
+}
+
+.advokasi-dukungan-grid{
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+}
+
+}
+
+/*======================================================
+MOBILE
+======================================================*/
+
+@media(max-width:768px){
+
+.advokasi-dukungan{
+
+    padding:75px 24px;
+
+}
+
+.advokasi-dukungan-title h2{
+
+    font-size:34px;
+
+}
+
+.advokasi-dukungan-title p{
+
+    font-size:15px;
+
+}
+
+.advokasi-dukungan-grid{
+
+    gap:24px;
+
+}
+
+.advokasi-dukungan-card{
+
+    padding:35px 25px;
+
+}
+
+.advokasi-dukungan-icon{
+
+    width:72px;
+
+    height:72px;
+
+    font-size:30px;
+
+}
+
+}
+
+/*======================================================
+SMALL MOBILE
+======================================================*/
+
+@media(max-width:480px){
+
+.advokasi-dukungan{
+
+    padding:60px 18px;
+
+}
+
+.advokasi-dukungan-title{
+
+    margin-bottom:45px;
+
+}
+
+.advokasi-dukungan-label{
+
+    font-size:13px;
+
+    padding:9px 18px;
+
+}
+
+.advokasi-dukungan-title h2{
+
+    font-size:28px;
+
+}
+
+.advokasi-dukungan-title p{
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+.advokasi-dukungan-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.advokasi-dukungan-card{
+
+    border-radius:20px;
+
+    padding:32px 22px;
+
+}
+
+.advokasi-dukungan-card h4{
+
+    font-size:21px;
+
+}
+
+.advokasi-dukungan-icon{
+
+    width:65px;
+
+    height:65px;
+
+    font-size:28px;
+
+}
+
+}
+
+/*======================================================
+DOCUMENTATION SECTION
+======================================================*/
+
+.advokasi-dokumentasi{
+    width:100%;
+    padding:110px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+    font-family:"Poppins",sans-serif;
+}
+
+/*======================================================
+BACKGROUND DECORATION
+======================================================*/
+
+.advokasi-dokumentasi::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-120px;
+    left:-120px;
+
+    width:320px;
+    height:320px;
+
+    border-radius:50%;
+
+    background:rgba(209,27,108,.05);
+
+    filter:blur(45px);
+
+}
+
+.advokasi-dokumentasi::after{
+
+    content:"";
+
+    position:absolute;
+
+    right:-120px;
+    bottom:-120px;
+
+    width:280px;
+    height:280px;
+
+    border-radius:50%;
+
+    background:rgba(33,150,243,.05);
+
+    filter:blur(45px);
+
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.advokasi-dokumentasi-title{
+
+    position:relative;
+    z-index:2;
+
+    text-align:center;
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+}
+
+.advokasi-dokumentasi-label{
+
+    display:inline-flex;
+    align-items:center;
+
+    padding:10px 22px;
+
+    border-radius:40px;
+
+    background:#ffe8f2;
+
+    color:#d11b6c;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    margin-bottom:25px;
+
+}
+
+.advokasi-dokumentasi-title h2{
+
+    font-size:48px;
+
+    font-weight:800;
+
+    color:#22315a;
+
+    line-height:1.2;
+
+    margin-bottom:22px;
+
+}
+
+.advokasi-dokumentasi-title h2 span{
+
+    color:#d11b6c;
+
+}
+
+.advokasi-dokumentasi-title p{
+
+    color:#687385;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.advokasi-dokumentasi-grid{
+
+    position:relative;
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+
+    gap:32px;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.advokasi-dokumentasi-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:24px;
+
+    background:#fff;
+
+    border:1px solid #edf2f7;
+
+    box-shadow:
+        0 14px 40px rgba(34,49,90,.07);
+
+    transition:.35s ease;
+
+    cursor:pointer;
+
+}
+
+.advokasi-dokumentasi-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 24px 55px rgba(34,49,90,.13);
+
+}
+
+/*======================================================
+IMAGE
+======================================================*/
+
+.advokasi-dokumentasi-card img{
+
+    width:100%;
+
+    height:290px;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.6s ease;
+
+}
+
+.advokasi-dokumentasi-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+/*======================================================
+OVERLAY
+======================================================*/
+
+.advokasi-dokumentasi-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        to top,
+        rgba(34,49,90,.18),
+        transparent
+    );
+
+    opacity:0;
+
+    transition:.35s;
+
+}
+
+.advokasi-dokumentasi-card:hover::after{
+
+    opacity:1;
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:992px){
+
+.advokasi-dokumentasi{
+
+    padding:90px 40px;
+
+}
+
+.advokasi-dokumentasi-title{
+
+    margin-bottom:60px;
+
+}
+
+.advokasi-dokumentasi-title h2{
+
+    font-size:40px;
+
+}
+
+.advokasi-dokumentasi-grid{
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+}
+
+}
+
+@media(max-width:768px){
+
+.advokasi-dokumentasi{
+
+    padding:75px 24px;
+
+}
+
+.advokasi-dokumentasi-title h2{
+
+    font-size:34px;
+
+}
+
+.advokasi-dokumentasi-title p{
+
+    font-size:15px;
+
+}
+
+.advokasi-dokumentasi-grid{
+
+    gap:24px;
+
+}
+
+.advokasi-dokumentasi-card{
+
+    border-radius:20px;
+
+}
+
+.advokasi-dokumentasi-card img{
+
+    height:240px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.advokasi-dokumentasi{
+
+    padding:60px 18px;
+
+}
+
+.advokasi-dokumentasi-title{
+
+    margin-bottom:45px;
+
+}
+
+.advokasi-dokumentasi-label{
+
+    font-size:13px;
+
+    padding:9px 18px;
+
+}
+
+.advokasi-dokumentasi-title h2{
+
+    font-size:28px;
+
+}
+
+.advokasi-dokumentasi-title p{
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+.advokasi-dokumentasi-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.advokasi-dokumentasi-card img{
+
+    height:220px;
+
+}
+
+}
+
+/* ===================================
+   TESTIMONI
+=================================== */
+
+.program-advokasi .testimonial-card {
+  background: white;
+  border-radius: 30px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.program-advokasi .quote h1 {
+  color: #d11b6c;
+  font-size: 5rem;
+  line-height: 1;
+}
+
+.program-advokasi .quote p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+}
+
+.program-advokasi .quote h4 {
+  margin-top: 20px;
+  color: #d11b6c;
+}
+
+.program-advokasi .testimonial-image img {
+  width: 100%;
+  border-radius: 25px;
+}
+
+/* ===================================
+   FORM & ILUSTRASI
+=================================== */
+
+.program-advokasi .bottom-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.program-advokasi .form-card,
+.program-advokasi .certificate-card {
+  background: white;
+  padding: 35px;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.program-advokasi .form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.program-advokasi .form-card input,
+.program-advokasi .form-card select,
+.program-advokasi .form-card textarea {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-family: inherit;
+}
+
+.program-advokasi .form-card textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.program-advokasi .form-card input:focus,
+.program-advokasi .form-card select:focus,
+.program-advokasi .form-card textarea:focus {
+  border-color: #2196f3;
+}
+
+.program-advokasi .form-card button {
+  background: linear-gradient(135deg, #d11b6c, #2196f3);
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.program-advokasi .form-card button:hover {
+  transform: translateY(-3px);
+}
+
+.program-advokasi .certificate-card img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media (max-width: 992px) {
+  .program-advokasi .hero-overlay,
+  .program-advokasi .testimonial-card,
+  .program-advokasi .bottom-section {
+    grid-template-columns: 1fr;
+  }
+
+  .program-advokasi .hero-text {
+    text-align: center;
+  }
+
+  .program-advokasi .hero-buttons {
+    justify-content: center;
+  }
+
+  .program-advokasi .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .program-advokasi .hero-text h1 {
+    font-size: 2.4rem;
+  }
+
+  .program-advokasi h2 {
+    font-size: 1.7rem;
+  }
+
+  .program-advokasi .timeline {
+    flex-direction: column;
+  }
+
+  .program-advokasi .timeline-line {
+    width: 4px;
+    height: 50px;
+  }
+}

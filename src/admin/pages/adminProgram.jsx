@@ -1,4 +1,5 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
+import axios from "axios";
 
 import AdminLayout from "../components/adminLayout";
 
@@ -7,35 +8,10 @@ import "../styles/adminProgram.css";
 
 export default function AdminProgram() {
 
-  const [programs, setPrograms] = useState([
-    {
-      id: 1,
-      title: "Pelatihan Kepemimpinan Wanita",
-      description:
-        "Mengembangkan potensi kepemimpinan dan keterampilan manajerial bagi perempuan di berbagai sektor.",
-    },
-    {
-      id: 2,
-      title: "Edukasi Kesetaraan di Sekolah",
-      description:
-        "Program untuk menanamkan nilai-nilai kesetaraan gender sejak dini di lingkungan pendidikan.",
-    },
-    {
-      id: 3,
-      title: "Advokasi Anti-Diskriminasi",
-      description:
-        "Mendukung korban diskriminasi dan mengadvokasi kebijakan yang pro-kesetaraan gender.",
-    },
-    {
-      id: 4,
-      title: "Mentorship Karir Inklusif",
-      description:
-        "Menghubungkan mentor profesional dengan individu dari berbagai latar belakang gender.",
-    },
-  ]);
+  const [programs, setPrograms] = useState([]);
 
   const [search, setSearch] = useState("");
-  const [showForm, setShowForm] = useState(false);
+  const [showForm, setShowForm] = useState(false)
   const [editId, setEditId] = useState(null);
 
   const [formData, setFormData] = useState({
@@ -43,10 +19,37 @@ export default function AdminProgram() {
     description: "",
   });
 
-  const filteredPrograms = programs.filter((p) =>
-    p.title.toLowerCase().includes(search.toLowerCase())
+  // =========================
+  // AMBIL DATA PROGRAM
+  // =========================
+  useEffect(() => {
+    fetchPrograms();
+  }, []);
+
+  const fetchPrograms = async () => {
+    try {
+      const res = await axios.get(
+        "http://localhost:5000/api/program"
+      );
+
+      setPrograms(res.data);
+    } catch (error) {
+      console.error("Gagal mengambil data:", error);
+    }
+  };
+
+  // =========================
+  // SEARCH
+  // =========================
+  const filteredPrograms = programs.filter((program) =>
+    program.title
+      .toLowerCase()
+      .includes(search.toLowerCase())
   );
 
+  // =========================
+  // HANDLE INPUT
+  // =========================
   const handleChange = (e) => {
     setFormData({
       ...formData,
@@ -54,40 +57,86 @@ export default function AdminProgram() {
     });
   };
 
-  const handleSubmit = (e) => {
+  // =========================
+  // TAMBAH & EDIT PROGRAM
+  // =========================
+  const handleSubmit = async (e) => {
     e.preventDefault();
 
-    if (editId) {
-      setPrograms(
-        programs.map((p) =>
-          p.id === editId ? { ...p, ...formData } : p
-        )
-      );
-      setEditId(null);
-    } else {
-      const newProgram = {
-        id: Date.now(),
-        ...formData,
-      };
-      setPrograms([...programs, newProgram]);
-    }
+    try {
 
-    setFormData({ title: "", description: "" });
-    setShowForm(false);
+      if (editId) {
+
+        await axios.put(
+          `http://localhost:5000/api/program/${editId}`,
+          formData
+        );
+
+        alert("Program berhasil diperbarui");
+
+      } else {
+
+        await axios.post(
+          "http://localhost:5000/api/program",
+          formData
+        );
+
+        alert("Program berhasil ditambahkan");
+      }
+
+      fetchPrograms();
+
+      setFormData({
+        title: "",
+        description: "",
+      });
+
+      setEditId(null);
+      setShowForm(false);
+
+    } catch (error) {
+      console.error(error);
+      alert("Terjadi kesalahan");
+    }
   };
 
+  // =========================
+  // EDIT
+  // =========================
   const handleEdit = (program) => {
     setFormData({
       title: program.title,
       description: program.description,
     });
+
     setEditId(program.id);
     setShowForm(true);
   };
 
-  const handleDelete = (id) => {
-    if (window.confirm("Yakin ingin menghapus program ini?")) {
-      setPrograms(programs.filter((p) => p.id !== id));
+  // =========================
+  // DELETE
+  // =========================
+  const handleDelete = async (id) => {
+
+    const confirmDelete = window.confirm(
+      "Yakin ingin menghapus program ini?"
+    );
+
+    if (!confirmDelete) return;
+
+    try {
+
+      await axios.delete(
+        `http://localhost:5000/api/program/${id}`
+      );
+
+      alert("Program berhasil dihapus");
+
+      fetchPrograms();
+
+    } catch (error) {
+      console.error(error);
+      alert("Gagal menghapus program");
     }
   };
 
@@ -117,7 +166,11 @@ export default function AdminProgram() {
               onClick={() => {
                 setShowForm(true);
                 setEditId(null);
-                setFormData({ title: "", description: "" });
+
+                setFormData({
+                  title: "",
+                  description: "",
+                });
               }}
             >
               + Tambah Program
@@ -131,40 +184,65 @@ export default function AdminProgram() {
         <table className="admin-table">
 
           <thead>
+
             <tr>
               <th>No</th>
               <th>Judul Program</th>
               <th>Deskripsi</th>
               <th>Aksi</th>
             </tr>
+
           </thead>
 
           <tbody>
 
-            {filteredPrograms.map((program, index) => (
-              <tr key={program.id}>
-                <td>{index + 1}</td>
-                <td>{program.title}</td>
-                <td>{program.description}</td>
-                <td>
+            {filteredPrograms.length > 0 ? (
 
-                  <button
-                    className="btn-edit"
-                    onClick={() => handleEdit(program)}
-                  >
-                    Edit
-                  </button>
+              filteredPrograms.map((program, index) => (
 
-                  <button
-                    className="btn-delete"
-                    onClick={() => handleDelete(program.id)}
-                  >
-                    Hapus
-                  </button>
+                <tr key={program.id}>
 
+                  <td>{index + 1}</td>
+
+                  <td>{program.title}</td>
+
+                  <td>{program.description}</td>
+
+                  <td>
+
+                    <button
+                      className="btn-edit"
+                      onClick={() => handleEdit(program)}
+                    >
+                      Edit
+                    </button>
+
+                    <button
+                      className="btn-delete"
+                      onClick={() =>
+                        handleDelete(program.id)
+                      }
+                    >
+                      Hapus
+                    </button>
+
+                  </td>
+
+                </tr>
+
+              ))
+
+            ) : (
+
+              <tr>
+
+                <td colSpan="4">
+                  Tidak ada data program
                 </td>
+
               </tr>
-            ))}
+
+            )}
 
           </tbody>
 
@@ -172,14 +250,18 @@ export default function AdminProgram() {
 
       </div>
 
-      {/* MODAL FORM */}
+      {/* MODAL */}
       {showForm && (
 
         <div className="modal-overlay">
 
           <div className="modal-form">
 
-            <h3>{editId ? "Edit Program" : "Tambah Program"}</h3>
+            <h3>
+              {editId
+                ? "Edit Program"
+                : "Tambah Program"}
+            </h3>
 
             <form onSubmit={handleSubmit}>
 
@@ -202,14 +284,25 @@ export default function AdminProgram() {
 
               <div className="modal-buttons">
 
-                <button type="submit" className="btn-save">
+                <button
+                  type="submit"
+                  className="btn-save"
+                >
                   Simpan
                 </button>
 
                 <button
                   type="button"
                   className="btn-cancel"
-                  onClick={() => setShowForm(false)}
+                  onClick={() => {
+                    setShowForm(false);
+                    setEditId(null);
+
+                    setFormData({
+                      title: "",
+                      description: "",
+                    });
+                  }}
                 >
                   Batal
                 </button>

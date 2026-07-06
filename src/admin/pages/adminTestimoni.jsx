@@ -13,41 +13,18 @@ export default function AdminTestimoni() {
 
   const [formData, setFormData] = useState({
     name: "",
-    quote: "",
-    avatar: ""
+    gender: "female",
+    message: ""
   });
+
+  const getAvatar = (gender) => {
+  return gender === "male"
+    ? "/assets/boy.jpeg"
+    : "/assets/girl.jpeg";
+  };
 
   const [editId, setEditId] = useState(null);
   const [showForm, setShowForm] = useState(false);
-
-  /* ===== DATA DEFAULT JIKA API KOSONG ===== */
-
-  const testimonialsData = [
-    {
-      name: "Ayu S.",
-      quote:
-        "Berkat program mentorship, saya lebih percaya diri dalam meniti karir di bidang yang didominasi laki-laki.",
-      avatar: "/assets/avatar-wanita.jpeg",
-    },
-    {
-      name: "Budi H.",
-      quote:
-        "Edukasi yang diberikan membuka mata saya tentang pentingnya peran setara di rumah dan pekerjaan.",
-      avatar: "/assets/avatar-pria.jpeg",
-    },
-    {
-      name: "Citra D.",
-      quote:
-        "Situs ini adalah sumber inspirasi dan dukungan yang luar biasa untuk perjuangan kesetaraan gender.",
-      avatar: "/assets/avatar-wanita.jpeg",
-    },
-    {
-      name: "Dewi R.",
-      quote:
-        "Melalui komunitas ini, saya menemukan semangat dan jaringan dukungan yang membantu saya berkembang.",
-      avatar: "/assets/avatar-wanita.jpeg",
-    },
-  ];
 
   /* ===== AMBIL DATA DARI API ===== */
 
@@ -55,14 +32,10 @@ export default function AdminTestimoni() {
     axios
       .get("http://localhost:5000/api/testimonials")
       .then((res) => {
-        if (res.data.length > 0) {
-          setTestimonials(res.data);
-        } else {
-          setTestimonials(testimonialsData);
-        }
+        setTestimonials(res.data);
       })
-      .catch(() => {
-        setTestimonials(testimonialsData);
+      .catch((err) => {
+        console.error(err);
       });
   }, []);
 
@@ -107,20 +80,18 @@ export default function AdminTestimoni() {
   };
 
   /* ===== EDIT ===== */
+    const handleEdit = (data) => {
+      setFormData({
+        name: data.name,
+        gender: data.gender,
+        message: data.message
+      });
 
-  const handleEdit = (data) => {
-    setFormData({
-      name: data.name,
-      quote: data.quote || data.message,
-      avatar: data.avatar
-    });
-
-    setEditId(data.id);
-    setShowForm(true);
-  };
+      setEditId(data.id);
+      setShowForm(true);
+    };
 
   /* ===== DELETE ===== */
-
   const handleDelete = (id) => {
     if (window.confirm("Hapus testimoni ini?")) {
       setTestimonials(testimonials.filter((t) => t.id !== id));
@@ -168,6 +139,7 @@ export default function AdminTestimoni() {
               <th>No</th>
               <th>Avatar</th>
               <th>Nama</th>
+              <th>Gnder</th>
               <th>Testimoni</th>
               <th>Aksi</th>
             </tr>
@@ -176,13 +148,13 @@ export default function AdminTestimoni() {
           <tbody>
 
             {filtered.map((t, index) => (
+              
               <tr key={index}>
-
                 <td>{index + 1}</td>
-
+                
                 <td>
                   <img
-                    src={t.avatar || "/assets/default-avatar.png"}
+                    src={getAvatar(t.gender)}
                     className="avatar-preview"
                     alt={t.name}
                   />
@@ -190,8 +162,14 @@ export default function AdminTestimoni() {
 
                 <td>{t.name}</td>
 
-                <td>{t.quote || t.message}</td>
+                <td>
+                  {t.gender === "male"
+                    ? "Laki-laki"
+                    : "Perempuan"}
+                </td>
 
+                <td>{t.message}</td>
+                
                 <td>
 
                   <button
@@ -212,11 +190,8 @@ export default function AdminTestimoni() {
 
               </tr>
             ))}
-
           </tbody>
-
         </table>
-
       </div>
 
       {/* ===== MODAL FORM ===== */}
@@ -240,21 +215,29 @@ export default function AdminTestimoni() {
                 required
               />
 
-              <textarea
-                name="quote"
-                placeholder="Isi testimoni"
-                value={formData.quote}
-                onChange={handleChange}
-                required
-              />
+                <select
+                  name="gender"
+                  value={formData.gender}
+                  onChange={handleChange}
+                >
 
-              <input
-                type="text"
-                name="avatar"
-                placeholder="URL Avatar"
-                value={formData.avatar}
-                onChange={handleChange}
-              />
+                  <option value="female">
+                    Perempuan
+                  </option>
+
+                  <option value="male">
+                    Laki-laki
+                  </option>
+
+                </select>
+
+                <textarea
+                  name="message"
+                  placeholder="Isi testimoni"
+                  value={formData.message}
+                  onChange={handleChange}
+                  required
+                />
 
               <div className="modal-buttons">
 

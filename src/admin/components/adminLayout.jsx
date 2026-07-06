@@ -21,7 +21,7 @@ export default function AdminLayout({ children, title }) {
         <div className="sidebar-header">
 
           <h2 className="sidebar-title">
-            Admin Panel
+            Gender Equality Sistem
           </h2>
 
           <div className="sidebar-icons">

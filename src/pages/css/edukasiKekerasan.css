@@ -1,0 +1,93 @@
+ .kekerasan-page {
+  font-family: "Poppins", sans-serif;
+}
+
+/* HERO */
+.hero {
+  height: 320px;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url("https://images.unsplash.com/photo-1529156069898-49953e39b3ac")
+              center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 16px;
+}
+
+/* CONTENT */
+.content {
+  padding: 50px 80px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.content section {
+  margin-bottom: 35px;
+}
+
+.content h2 {
+  color: #ff4d6d;
+  margin-bottom: 10px;
+}
+
+.content p {
+  color: #555;
+  line-height: 1.7;
+}
+
+.content ul {
+  padding-left: 20px;
+}
+
+.content li {
+  margin-bottom: 8px;
+  color: #444;
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fff0f3;
+}
+
+.cta h2 {
+  margin-bottom: 10px;
+  color: #d00000;
+}
+
+.cta p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.btn-cta {
+  background: #d00000;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-cta:hover {
+  background: #a00000;
+}
+
+/* LOADING */
+.loading {
+  text-align: center;
+  padding: 50px;
+}

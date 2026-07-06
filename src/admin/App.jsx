@@ -17,7 +17,7 @@ export default function AdminApp() {
     <Router>
 
       <Routes>
-
+        
         {/* redirect root */}
         <Route path="/" element={<Navigate to="/admin/dashboard" />} />
 

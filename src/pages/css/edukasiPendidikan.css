@@ -1,0 +1,93 @@
+.edukasi-page {
+  font-family: "Poppins", sans-serif;
+}
+
+/* HERO */
+.hero {
+  height: 320px;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url("https://images.unsplash.com/photo-1523240795612-9a054b0db644")
+              center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 16px;
+}
+
+/* CONTENT */
+.content {
+  padding: 50px 80px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.content section {
+  margin-bottom: 35px;
+}
+
+.content h2 {
+  color: #ff4d6d;
+  margin-bottom: 10px;
+}
+
+.content p {
+  color: #555;
+  line-height: 1.7;
+}
+
+.content ul {
+  padding-left: 20px;
+}
+
+.content li {
+  margin-bottom: 8px;
+  color: #444;
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f9f9f9;
+}
+
+.cta h2 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.cta p {
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.btn-cta {
+  background: #ff4d6d;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-cta:hover {
+  background: #e63956;
+}
+
+/* LOADING */
+.loading {
+  text-align: center;
+  padding: 50px;
+}

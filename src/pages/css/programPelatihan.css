@@ -1,0 +1,2855 @@
+/*======================================================
+HERO SECTION
+======================================================*/
+
+.pelatihan-hero{
+    width:100%;
+    max-width:1400px;
+    margin:50px auto 70px;
+    padding:0 60px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+
+/*======================================================
+LEFT
+======================================================*/
+
+.pelatihan-hero-left{
+    flex:1;
+}
+
+.pelatihan-hero-label{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+    background:#ffe9f1;
+
+    color:#d11b6c;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+
+}
+
+.pelatihan-hero-left h1{
+
+    font-size:60px;
+
+    line-height:1.15;
+
+    font-weight:800;
+
+    color:#1b2746;
+
+    margin-bottom:28px;
+
+}
+
+.pelatihan-hero-left h1 span{
+
+    color:#d11b6c;
+
+}
+
+.pelatihan-hero-left p{
+
+    max-width:620px;
+
+    color:#666;
+
+    font-size:18px;
+
+    line-height:34px;
+
+    margin-bottom:40px;
+
+}
+
+/*======================================================
+INFO CARD
+======================================================*/
+
+.pelatihan-hero-update{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-bottom:40px;
+
+}
+
+.pelatihan-update-icon{
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:18px;
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #d11b6c
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    font-size:28px;
+
+    box-shadow:
+    0 15px 30px rgba(209,27,108,.25);
+
+}
+
+.pelatihan-hero-update small{
+
+    display:block;
+
+    font-size:15px;
+
+    color:#888;
+
+    margin-bottom:6px;
+
+}
+
+.pelatihan-hero-update h4{
+
+    color:#1b2746;
+
+    font-size:23px;
+
+    font-weight:700;
+
+}
+
+/*======================================================
+BUTTONS
+======================================================*/
+
+.pelatihan-hero-buttons{
+
+    display:flex;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+}
+
+.pelatihan-btn-primary{
+
+    padding:15px 36px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #d11b6c
+    );
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:
+    0 12px 28px rgba(209,27,108,.25);
+
+}
+
+.pelatihan-btn-primary:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 18px 38px rgba(209,27,108,.35);
+
+}
+
+.pelatihan-btn-secondary{
+
+    padding:15px 36px;
+
+    border-radius:50px;
+
+    border:2px solid #2196f3;
+
+    background:#fff;
+
+    color:#2196f3;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.pelatihan-btn-secondary:hover{
+
+    background:#2196f3;
+
+    color:#fff;
+
+    transform:translateY(-5px);
+
+}
+
+/*======================================================
+RIGHT
+======================================================*/
+
+.pelatihan-hero-right{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    position:relative;
+
+}
+
+.pelatihan-hero-right img{
+
+    width:100%;
+
+    max-width:620px;
+
+    animation:floatPelatihan 5s ease-in-out infinite;
+
+    filter:drop-shadow(0 25px 45px rgba(0,0,0,.12));
+
+}
+
+/*======================================================
+FLOAT ANIMATION
+======================================================*/
+
+@keyframes floatPelatihan{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*======================================================
+TABLET
+======================================================*/
+
+@media(max-width:992px){
+
+.pelatihan-hero{
+
+    padding:0 40px;
+
+    gap:45px;
+
+}
+
+.pelatihan-hero-left h1{
+
+    font-size:48px;
+
+}
+
+.pelatihan-hero-left p{
+
+    font-size:17px;
+
+    line-height:30px;
+
+}
+
+.pelatihan-hero-right img{
+
+    max-width:500px;
+
+}
+
+}
+
+/*======================================================
+MOBILE
+======================================================*/
+
+@media(max-width:768px){
+
+.pelatihan-hero{
+
+    flex-direction:column-reverse;
+
+    text-align:center;
+
+    padding:40px 25px;
+
+    gap:45px;
+
+}
+
+.pelatihan-hero-left h1{
+
+    font-size:38px;
+
+}
+
+.pelatihan-hero-left p{
+
+    margin:auto auto 35px;
+
+}
+
+.pelatihan-hero-update{
+
+    justify-content:center;
+
+}
+
+.pelatihan-hero-buttons{
+
+    justify-content:center;
+
+}
+
+.pelatihan-hero-right{
+
+    justify-content:center;
+
+}
+
+.pelatihan-hero-right img{
+
+    max-width:420px;
+
+}
+
+}
+
+/*======================================================
+SMALL MOBILE
+======================================================*/
+
+@media(max-width:480px){
+
+.pelatihan-hero{
+
+    padding:30px 20px;
+
+}
+
+.pelatihan-hero-left h1{
+
+    font-size:32px;
+
+}
+
+.pelatihan-hero-left p{
+
+    font-size:15px;
+
+    line-height:28px;
+
+}
+
+.pelatihan-hero-buttons{
+
+    flex-direction:column;
+
+    width:100%;
+
+}
+
+.pelatihan-btn-primary,
+.pelatihan-btn-secondary{
+
+    width:100%;
+
+}
+
+.pelatihan-update-icon{
+
+    width:58px;
+
+    height:58px;
+
+    font-size:24px;
+
+}
+
+.pelatihan-hero-update h4{
+
+    font-size:20px;
+
+}
+
+}
+
+/*======================================================
+TUJUAN SECTION
+======================================================*/
+
+.pelatihan-tujuan{
+    width:100%;
+    padding:110px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+}
+
+/*======================================================
+BACKGROUND DECORATION
+======================================================*/
+
+.pelatihan-tujuan::before{
+    content:"";
+    position:absolute;
+    top:-140px;
+    left:-140px;
+    width:340px;
+    height:340px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    filter:blur(40px);
+}
+
+.pelatihan-tujuan::after{
+    content:"";
+    position:absolute;
+    right:-140px;
+    bottom:-140px;
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    filter:blur(40px);
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.pelatihan-tujuan-title{
+
+    position:relative;
+    z-index:2;
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+    text-align:center;
+
+}
+
+.pelatihan-tujuan-label{
+
+    display:inline-block;
+
+    padding:10px 24px;
+
+    background:#ffe9f1;
+
+    color:#d11b6c;
+
+    border-radius:40px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:24px;
+
+}
+
+.pelatihan-tujuan-title h2{
+
+    font-size:48px;
+
+    font-weight:800;
+
+    color:#22315a;
+
+    line-height:1.2;
+
+    margin-bottom:25px;
+
+}
+
+.pelatihan-tujuan-title h2 span{
+
+    color:#d11b6c;
+
+}
+
+.pelatihan-tujuan-title p{
+
+    color:#6d7485;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.pelatihan-tujuan-grid{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.pelatihan-tujuan-card{
+
+    background:#fff;
+
+    border-radius:24px;
+
+    padding:40px 32px;
+
+    text-align:center;
+
+    border:1px solid #edf1f8;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.05);
+
+    transition:.4s;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.pelatihan-tujuan-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:linear-gradient(
+        90deg,
+        #d11b6c,
+        #2196f3
+    );
+
+    transform:scaleX(0);
+
+    transition:.4s;
+
+}
+
+.pelatihan-tujuan-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 25px 50px rgba(0,0,0,.10);
+
+}
+
+.pelatihan-tujuan-card:hover::before{
+
+    transform:scaleX(1);
+
+}
+
+/*======================================================
+ICON
+======================================================*/
+
+.pelatihan-tujuan-icon{
+
+    width:78px;
+
+    height:78px;
+
+    margin:auto auto 24px;
+
+    border-radius:22px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:34px;
+
+    color:#fff;
+
+    box-shadow:
+    0 12px 25px rgba(0,0,0,.12);
+
+}
+
+.pelatihan-tujuan-icon.pink{
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #d11b6c
+    );
+
+}
+
+.pelatihan-tujuan-icon.blue{
+
+    background:linear-gradient(
+        135deg,
+        #42a5f5,
+        #2196f3
+    );
+
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.pelatihan-tujuan-card h4{
+
+    font-size:23px;
+
+    font-weight:700;
+
+    color:#22315a;
+
+    margin-bottom:18px;
+
+}
+
+.pelatihan-tujuan-card p{
+
+    font-size:15px;
+
+    color:#6d7485;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+HOVER ICON
+======================================================*/
+
+.pelatihan-tujuan-card:hover .pelatihan-tujuan-icon{
+
+    transform:rotate(-8deg) scale(1.08);
+
+    transition:.35s;
+
+}
+
+/*======================================================
+TABLET
+======================================================*/
+
+@media(max-width:992px){
+
+.pelatihan-tujuan{
+
+    padding:90px 40px;
+
+}
+
+.pelatihan-tujuan-title h2{
+
+    font-size:40px;
+
+}
+
+}
+
+/*======================================================
+MOBILE
+======================================================*/
+
+@media(max-width:768px){
+
+.pelatihan-tujuan{
+
+    padding:80px 25px;
+
+}
+
+.pelatihan-tujuan-title{
+
+    margin-bottom:50px;
+
+}
+
+.pelatihan-tujuan-title h2{
+
+    font-size:34px;
+
+}
+
+.pelatihan-tujuan-title p{
+
+    font-size:15px;
+
+}
+
+.pelatihan-tujuan-grid{
+
+    gap:22px;
+
+}
+
+.pelatihan-tujuan-card{
+
+    padding:32px 24px;
+
+}
+
+.pelatihan-tujuan-icon{
+
+    width:70px;
+
+    height:70px;
+
+    font-size:30px;
+
+}
+
+}
+
+/*======================================================
+SMALL MOBILE
+======================================================*/
+
+@media(max-width:480px){
+
+.pelatihan-tujuan{
+
+    padding:70px 18px;
+
+}
+
+.pelatihan-tujuan-label{
+
+    font-size:13px;
+
+}
+
+.pelatihan-tujuan-title h2{
+
+    font-size:28px;
+
+}
+
+.pelatihan-tujuan-title p{
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+.pelatihan-tujuan-card{
+
+    padding:28px 22px;
+
+    border-radius:20px;
+
+}
+
+.pelatihan-tujuan-card h4{
+
+    font-size:20px;
+
+}
+
+.pelatihan-tujuan-card p{
+
+    font-size:14px;
+
+}
+
+.pelatihan-tujuan-icon{
+
+    width:64px;
+
+    height:64px;
+
+    font-size:28px;
+
+}
+
+}
+
+/*======================================================
+MANFAAT SECTION
+======================================================*/
+
+.pelatihan-manfaat{
+    width:100%;
+    padding:110px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+}
+
+/*======================================================
+BACKGROUND DECORATION
+======================================================*/
+
+.pelatihan-manfaat::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-140px;
+
+    left:-140px;
+
+    width:330px;
+
+    height:330px;
+
+    border-radius:50%;
+
+    background:rgba(209,27,108,.05);
+
+    filter:blur(40px);
+
+}
+
+.pelatihan-manfaat::after{
+
+    content:"";
+
+    position:absolute;
+
+    right:-140px;
+
+    bottom:-140px;
+
+    width:300px;
+
+    height:300px;
+
+    border-radius:50%;
+
+    background:rgba(33,150,243,.05);
+
+    filter:blur(40px);
+
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.pelatihan-manfaat-title{
+
+    position:relative;
+
+    z-index:2;
+
+    text-align:center;
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+}
+
+.pelatihan-manfaat-label{
+
+    display:inline-block;
+
+    padding:10px 24px;
+
+    border-radius:40px;
+
+    background:#eaf5ff;
+
+    color:#2196f3;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:22px;
+
+}
+
+.pelatihan-manfaat-title h2{
+
+    font-size:48px;
+
+    font-weight:800;
+
+    color:#22315a;
+
+    line-height:1.2;
+
+    margin-bottom:22px;
+
+}
+
+.pelatihan-manfaat-title h2 span{
+
+    color:#d11b6c;
+
+}
+
+.pelatihan-manfaat-title p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    color:#6d7485;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.pelatihan-manfaat-grid{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:28px;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.pelatihan-manfaat-card{
+
+    background:#fff;
+
+    border:1px solid #edf1f8;
+
+    border-radius:24px;
+
+    padding:38px 28px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.05);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.pelatihan-manfaat-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:linear-gradient(
+        90deg,
+        #d11b6c,
+        #2196f3
+    );
+
+    transform:scaleX(0);
+
+    transform-origin:left;
+
+    transition:.35s;
+
+}
+
+.pelatihan-manfaat-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 25px 55px rgba(0,0,0,.10);
+
+}
+
+.pelatihan-manfaat-card:hover::before{
+
+    transform:scaleX(1);
+
+}
+
+/*======================================================
+ICON
+======================================================*/
+
+.pelatihan-manfaat-icon{
+
+    width:78px;
+
+    height:78px;
+
+    border-radius:22px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:0 auto 24px;
+
+    font-size:34px;
+
+    color:#fff;
+
+    transition:.35s;
+
+}
+
+.pelatihan-manfaat-icon.pink{
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #d11b6c
+    );
+
+}
+
+.pelatihan-manfaat-icon.blue{
+
+    background:linear-gradient(
+        135deg,
+        #42a5f5,
+        #2196f3
+    );
+
+}
+
+.pelatihan-manfaat-card:hover
+.pelatihan-manfaat-icon{
+
+    transform:rotate(-8deg)
+              scale(1.08);
+
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.pelatihan-manfaat-card h4{
+
+    font-size:22px;
+
+    font-weight:700;
+
+    color:#22315a;
+
+    margin-bottom:16px;
+
+}
+
+.pelatihan-manfaat-card p{
+
+    color:#6d7485;
+
+    font-size:15px;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+TABLET
+======================================================*/
+
+@media(max-width:992px){
+
+.pelatihan-manfaat{
+
+    padding:90px 40px;
+
+}
+
+.pelatihan-manfaat-title h2{
+
+    font-size:40px;
+
+}
+
+}
+
+/*======================================================
+MOBILE
+======================================================*/
+
+@media(max-width:768px){
+
+.pelatihan-manfaat{
+
+    padding:80px 25px;
+
+}
+
+.pelatihan-manfaat-title{
+
+    margin-bottom:50px;
+
+}
+
+.pelatihan-manfaat-title h2{
+
+    font-size:34px;
+
+}
+
+.pelatihan-manfaat-title p{
+
+    font-size:15px;
+
+}
+
+.pelatihan-manfaat-card{
+
+    padding:30px 24px;
+
+}
+
+.pelatihan-manfaat-icon{
+
+    width:70px;
+
+    height:70px;
+
+    font-size:30px;
+
+}
+
+}
+
+/*======================================================
+SMALL MOBILE
+======================================================*/
+
+@media(max-width:480px){
+
+.pelatihan-manfaat{
+
+    padding:70px 18px;
+
+}
+
+.pelatihan-manfaat-title h2{
+
+    font-size:28px;
+
+}
+
+.pelatihan-manfaat-title p{
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+.pelatihan-manfaat-card{
+
+    padding:28px 20px;
+
+    border-radius:20px;
+
+}
+
+.pelatihan-manfaat-card h4{
+
+    font-size:20px;
+
+}
+
+.pelatihan-manfaat-card p{
+
+    font-size:14px;
+
+}
+
+.pelatihan-manfaat-icon{
+
+    width:64px;
+
+    height:64px;
+
+    font-size:28px;
+
+}
+
+}
+
+/*======================================================
+  PELATIHAN TIMELINE
+======================================================*/
+
+.pelatihan-timeline{
+    width:100%;
+    padding:110px 60px;
+    background:#fafbff;
+}
+
+.pelatihan-timeline-title{
+    max-width:760px;
+    margin:0 auto 70px;
+    text-align:center;
+}
+
+.pelatihan-timeline-label{
+    display:inline-block;
+    padding:10px 24px;
+    border-radius:40px;
+    background:#ffe8f1;
+    color:#e91e63;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:.5px;
+    margin-bottom:22px;
+}
+
+.pelatihan-timeline-title h2{
+    font-size:48px;
+    line-height:1.2;
+    font-weight:800;
+    color:#1b2746;
+    margin-bottom:24px;
+}
+
+.pelatihan-timeline-title h2 span{
+    color:#e91e63;
+}
+
+.pelatihan-timeline-title p{
+    max-width:670px;
+    margin:auto;
+    font-size:17px;
+    line-height:32px;
+    color:#666;
+}
+
+
+/*======================================================
+ WRAPPER
+======================================================*/
+
+.pelatihan-timeline-wrapper{
+
+    max-width:1250px;
+    margin:auto;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+
+}
+
+
+/*======================================================
+ CARD
+======================================================*/
+
+.pelatihan-timeline-step{
+
+    flex:1;
+
+    background:#fff;
+
+    border-radius:30px;
+
+    padding:45px 35px;
+
+    text-align:center;
+
+    position:relative;
+
+    transition:.35s;
+
+    border:1px solid #eef2f7;
+
+    box-shadow:
+    0 12px 35px rgba(30,40,90,.07);
+
+    overflow:hidden;
+
+}
+
+.pelatihan-timeline-step::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    top:0;
+
+    width:100%;
+    height:6px;
+
+    background:
+    linear-gradient(
+    90deg,
+    #e91e63,
+    #2196f3);
+
+}
+
+.pelatihan-timeline-step:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 25px 60px rgba(33,150,243,.14);
+
+}
+
+
+/*======================================================
+ NUMBER
+======================================================*/
+
+.pelatihan-timeline-number{
+
+    width:82px;
+    height:82px;
+
+    margin:auto auto 26px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:28px;
+    font-weight:700;
+    color:#fff;
+
+    background:
+    linear-gradient(
+    135deg,
+    #e91e63,
+    #2196f3);
+
+    box-shadow:
+    0 15px 35px rgba(233,30,99,.25);
+
+}
+
+.pelatihan-timeline-step span{
+
+    display:block;
+
+    color:#e91e63;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    margin-bottom:12px;
+
+    letter-spacing:.6px;
+
+    text-transform:uppercase;
+
+}
+
+.pelatihan-timeline-step h4{
+
+    color:#1b2746;
+
+    font-size:23px;
+
+    font-weight:700;
+
+    line-height:34px;
+
+}
+
+
+/*======================================================
+ CONNECTOR
+======================================================*/
+
+.pelatihan-timeline-line{
+
+    width:120px;
+    height:6px;
+
+    border-radius:50px;
+
+    background:
+    linear-gradient(
+    90deg,
+    #e91e63,
+    #2196f3);
+
+    position:relative;
+
+    flex-shrink:0;
+
+}
+
+.pelatihan-timeline-line::before,
+.pelatihan-timeline-line::after{
+
+    content:"";
+
+    position:absolute;
+    top:50%;
+
+    width:14px;
+    height:14px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    border:4px solid #2196f3;
+
+    transform:translateY(-50%);
+
+}
+
+.pelatihan-timeline-line::before{
+
+    left:-8px;
+
+}
+
+.pelatihan-timeline-line::after{
+
+    right:-8px;
+
+}
+
+
+/*======================================================
+ ANIMATION
+======================================================*/
+
+.pelatihan-timeline-step{
+
+    animation:timelineFade .8s ease forwards;
+
+}
+
+@keyframes timelineFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(45px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/*======================================================
+ RESPONSIVE
+======================================================*/
+
+@media(max-width:1100px){
+
+.pelatihan-timeline-wrapper{
+
+    flex-direction:column;
+    gap:35px;
+
+}
+
+.pelatihan-timeline-line{
+
+    width:6px;
+    height:90px;
+
+    background:
+    linear-gradient(
+    180deg,
+    #e91e63,
+    #2196f3);
+
+}
+
+.pelatihan-timeline-line::before{
+
+    left:50%;
+    top:-8px;
+
+    transform:translateX(-50%);
+
+}
+
+.pelatihan-timeline-line::after{
+
+    left:50%;
+    top:auto;
+    bottom:-8px;
+
+    transform:translateX(-50%);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.pelatihan-timeline{
+
+    padding:80px 25px;
+
+}
+
+.pelatihan-timeline-title h2{
+
+    font-size:34px;
+
+}
+
+.pelatihan-timeline-title p{
+
+    font-size:15px;
+    line-height:28px;
+
+}
+
+.pelatihan-timeline-step{
+
+    padding:35px 25px;
+
+}
+
+.pelatihan-timeline-number{
+
+    width:70px;
+    height:70px;
+
+    font-size:24px;
+
+}
+
+.pelatihan-timeline-step h4{
+
+    font-size:20px;
+    line-height:30px;
+
+}
+
+}
+
+/*======================================================
+DOCUMENTATION SECTION
+======================================================*/
+
+.pelatihan-dokumentasi{
+    width:100%;
+    padding:110px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+    font-family:"Poppins",sans-serif;
+}
+
+/*======================================================
+BACKGROUND DECORATION
+======================================================*/
+
+.pelatihan-dokumentasi::before{
+    content:"";
+    position:absolute;
+    top:-120px;
+    left:-120px;
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    filter:blur(45px);
+}
+
+.pelatihan-dokumentasi::after{
+    content:"";
+    position:absolute;
+    right:-120px;
+    bottom:-120px;
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    filter:blur(45px);
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.pelatihan-dokumentasi-title{
+
+    position:relative;
+    z-index:2;
+
+    text-align:center;
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+}
+
+.pelatihan-dokumentasi-label{
+
+    display:inline-flex;
+    align-items:center;
+
+    padding:10px 22px;
+
+    border-radius:40px;
+
+    background:#ffe8f2;
+
+    color:#d11b6c;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    margin-bottom:25px;
+
+}
+
+.pelatihan-dokumentasi-title h2{
+
+    font-size:48px;
+
+    font-weight:800;
+
+    color:#22315a;
+
+    line-height:1.2;
+
+    margin-bottom:22px;
+
+}
+
+.pelatihan-dokumentasi-title h2 span{
+
+    color:#d11b6c;
+
+}
+
+.pelatihan-dokumentasi-title p{
+
+    color:#687385;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.pelatihan-dokumentasi-grid{
+
+    position:relative;
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+
+    gap:32px;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.pelatihan-dokumentasi-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:24px;
+
+    background:#fff;
+
+    border:1px solid #edf2f7;
+
+    box-shadow:
+        0 14px 40px rgba(34,49,90,.07);
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+}
+
+.pelatihan-dokumentasi-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 24px 55px rgba(34,49,90,.12);
+
+}
+
+/*======================================================
+IMAGE
+======================================================*/
+
+.pelatihan-dokumentasi-card img{
+
+    width:100%;
+
+    height:290px;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.6s ease;
+
+}
+
+.pelatihan-dokumentasi-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+/*======================================================
+OVERLAY
+======================================================*/
+
+.pelatihan-dokumentasi-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        to top,
+        rgba(34,49,90,.18),
+        transparent
+    );
+
+    opacity:0;
+
+    transition:.35s;
+
+}
+
+.pelatihan-dokumentasi-card:hover::after{
+
+    opacity:1;
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:992px){
+
+.pelatihan-dokumentasi{
+
+    padding:90px 40px;
+
+}
+
+.pelatihan-dokumentasi-title{
+
+    margin-bottom:60px;
+
+}
+
+.pelatihan-dokumentasi-title h2{
+
+    font-size:40px;
+
+}
+
+.pelatihan-dokumentasi-grid{
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+}
+
+}
+
+@media(max-width:768px){
+
+.pelatihan-dokumentasi{
+
+    padding:75px 24px;
+
+}
+
+.pelatihan-dokumentasi-title h2{
+
+    font-size:34px;
+
+}
+
+.pelatihan-dokumentasi-title p{
+
+    font-size:15px;
+
+}
+
+.pelatihan-dokumentasi-grid{
+
+    gap:24px;
+
+}
+
+.pelatihan-dokumentasi-card{
+
+    border-radius:20px;
+
+}
+
+.pelatihan-dokumentasi-card img{
+
+    height:240px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.pelatihan-dokumentasi{
+
+    padding:60px 18px;
+
+}
+
+.pelatihan-dokumentasi-title{
+
+    margin-bottom:45px;
+
+}
+
+.pelatihan-dokumentasi-label{
+
+    font-size:13px;
+
+    padding:9px 18px;
+
+}
+
+.pelatihan-dokumentasi-title h2{
+
+    font-size:28px;
+
+}
+
+.pelatihan-dokumentasi-title p{
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+.pelatihan-dokumentasi-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.pelatihan-dokumentasi-card img{
+
+    height:220px;
+
+}
+
+}
+
+/*======================================================
+TESTIMONI SECTION
+======================================================*/
+
+.pelatihan-testimoni{
+    width:100%;
+    padding:110px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+    font-family:"Poppins",sans-serif;
+}
+
+/*======================================================
+BACKGROUND
+======================================================*/
+
+.pelatihan-testimoni::before{
+    content:"";
+    position:absolute;
+    top:-170px;
+    left:-150px;
+    width:360px;
+    height:360px;
+    border-radius:50%;
+    background:rgba(209,27,108,.06);
+    filter:blur(45px);
+}
+
+.pelatihan-testimoni::after{
+    content:"";
+    position:absolute;
+    bottom:-180px;
+    right:-150px;
+    width:340px;
+    height:340px;
+    border-radius:50%;
+    background:rgba(33,150,243,.06);
+    filter:blur(45px);
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.pelatihan-testimoni-title{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.pelatihan-testimoni-label{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+    background:#ffe7f0;
+
+    color:#d11b6c;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:22px;
+
+}
+
+.pelatihan-testimoni-title h2{
+
+    font-size:46px;
+
+    font-weight:800;
+
+    line-height:1.2;
+
+    color:#22315a;
+
+    margin-bottom:22px;
+
+}
+
+.pelatihan-testimoni-title h2 span{
+
+    color:#d11b6c;
+
+}
+
+.pelatihan-testimoni-title p{
+
+    max-width:760px;
+
+    margin:auto;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+    color:#6d7485;
+
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.pelatihan-testimoni-container{
+
+    position:relative;
+
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
+
+    gap:30px;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.pelatihan-testimoni-card{
+
+    background:#fff;
+
+    border:1px solid #edf1f8;
+
+    border-radius:24px;
+
+    padding:35px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    min-height:330px;
+
+    transition:.35s;
+
+    box-shadow:
+    0 15px 40px rgba(15,23,42,.06);
+
+}
+
+.pelatihan-testimoni-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 25px 55px rgba(15,23,42,.12);
+
+}
+
+/*======================================================
+QUOTE ICON
+======================================================*/
+
+.pelatihan-testimoni-quote{
+
+    width:62px;
+
+    height:62px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:linear-gradient(135deg,#d11b6c,#ff4f8b);
+
+    color:#fff;
+
+    font-size:24px;
+
+    margin-bottom:28px;
+
+    box-shadow:
+    0 10px 24px rgba(209,27,108,.28);
+
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.pelatihan-testimoni-card p{
+
+    flex:1;
+
+    font-size:16px;
+
+    line-height:2;
+
+    color:#555;
+
+    font-style:italic;
+
+    margin-bottom:30px;
+
+}
+
+/*======================================================
+USER
+======================================================*/
+
+.pelatihan-testimoni-user{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+    border-top:1px solid #edf1f8;
+
+    padding-top:22px;
+
+}
+
+.pelatihan-testimoni-user img{
+
+    width:65px;
+
+    height:65px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:4px solid #fff;
+
+    box-shadow:
+    0 10px 22px rgba(0,0,0,.10);
+
+}
+
+.pelatihan-testimoni-user h4{
+
+    font-size:18px;
+
+    color:#22315a;
+
+    font-weight:700;
+
+    margin-bottom:4px;
+
+}
+
+.pelatihan-testimoni-user span{
+
+    font-size:15px;
+
+    color:#7b879d;
+
+    font-weight:500;
+
+}
+
+/*======================================================
+HOVER EFFECT
+======================================================*/
+
+.pelatihan-testimoni-card:hover .pelatihan-testimoni-quote{
+
+    transform:rotate(-8deg) scale(1.08);
+
+    transition:.35s;
+
+}
+
+.pelatihan-testimoni-card:hover .pelatihan-testimoni-user img{
+
+    transform:scale(1.05);
+
+    transition:.35s;
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:992px){
+
+.pelatihan-testimoni{
+
+    padding:90px 40px;
+
+}
+
+.pelatihan-testimoni-title h2{
+
+    font-size:38px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.pelatihan-testimoni{
+
+    padding:80px 25px;
+
+}
+
+.pelatihan-testimoni-title{
+
+    margin-bottom:55px;
+
+}
+
+.pelatihan-testimoni-title h2{
+
+    font-size:32px;
+
+}
+
+.pelatihan-testimoni-title p{
+
+    font-size:15px;
+
+}
+
+.pelatihan-testimoni-card{
+
+    padding:28px;
+
+    min-height:auto;
+
+}
+
+.pelatihan-testimoni-user img{
+
+    width:58px;
+
+    height:58px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.pelatihan-testimoni{
+
+    padding:70px 18px;
+
+}
+
+.pelatihan-testimoni-title h2{
+
+    font-size:28px;
+
+}
+
+.pelatihan-testimoni-title p{
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+.pelatihan-testimoni-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.pelatihan-testimoni-card{
+
+    padding:24px;
+
+    border-radius:20px;
+
+}
+
+.pelatihan-testimoni-quote{
+
+    width:54px;
+
+    height:54px;
+
+    font-size:20px;
+
+}
+
+.pelatihan-testimoni-card p{
+
+    font-size:15px;
+
+}
+
+}
+
+/*======================================================
+FORM & CERTIFICATE
+======================================================*/
+
+.pelatihan-form-ser{
+
+    width:100%;
+    padding:110px 7%;
+
+    background:#fafcff;
+
+    display:grid;
+
+    grid-template-columns:1.2fr .8fr;
+
+    gap:45px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    font-family:"Poppins",sans-serif;
+
+}
+
+/*======================================================
+BACKGROUND
+======================================================*/
+
+.pelatihan-form-ser::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-170px;
+
+    left:-170px;
+
+    width:340px;
+
+    height:340px;
+
+    border-radius:50%;
+
+    background:rgba(209,27,108,.05);
+
+    filter:blur(40px);
+
+}
+
+.pelatihan-form-ser::after{
+
+    content:"";
+
+    position:absolute;
+
+    right:-170px;
+
+    bottom:-170px;
+
+    width:340px;
+
+    height:340px;
+
+    border-radius:50%;
+
+    background:rgba(33,150,243,.05);
+
+    filter:blur(40px);
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.pelatihan-form-card,
+.pelatihan-sertifikat-card{
+
+    position:relative;
+
+    z-index:2;
+
+    background:#fff;
+
+    border:1px solid #edf1f8;
+
+    border-radius:26px;
+
+    padding:42px;
+
+    box-shadow:
+
+    0 18px 45px rgba(15,23,42,.06);
+
+    transition:.35s;
+
+}
+
+.pelatihan-form-card:hover,
+.pelatihan-sertifikat-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+
+    0 28px 60px rgba(15,23,42,.10);
+
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.pelatihan-form-label{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    background:#ffe8f1;
+
+    color:#d11b6c;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+
+}
+
+.pelatihan-form-title h2{
+
+    font-size:42px;
+
+    line-height:1.2;
+
+    color:#22315a;
+
+    font-weight:800;
+
+    margin-bottom:18px;
+
+}
+
+.pelatihan-form-title h2 span{
+
+    color:#d11b6c;
+
+}
+
+.pelatihan-form-title p{
+
+    color:#6d7485;
+
+    line-height:1.9;
+
+    margin-bottom:35px;
+
+    font-size:16px;
+
+}
+
+/*======================================================
+FORM
+======================================================*/
+
+.pelatihan-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.pelatihan-form input,
+.pelatihan-form select,
+.pelatihan-form textarea{
+
+    width:100%;
+
+    border:1px solid #dfe7f2;
+
+    border-radius:14px;
+
+    padding:16px 18px;
+
+    font-size:15px;
+
+    font-family:"Poppins",sans-serif;
+
+    outline:none;
+
+    transition:.3s;
+
+    background:#fcfdff;
+
+}
+
+.pelatihan-form textarea{
+
+    resize:none;
+
+    height:150px;
+
+}
+
+.pelatihan-form input:focus,
+.pelatihan-form select:focus,
+.pelatihan-form textarea:focus{
+
+    border-color:#d11b6c;
+
+    box-shadow:
+
+    0 0 0 5px rgba(209,27,108,.10);
+
+}
+
+/*======================================================
+BUTTON
+======================================================*/
+
+.pelatihan-form button{
+
+    margin-top:8px;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:linear-gradient(135deg,#d11b6c,#ff4f8b);
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:
+
+    0 15px 30px rgba(209,27,108,.25);
+
+}
+
+.pelatihan-form button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+
+    0 22px 40px rgba(209,27,108,.35);
+
+}
+
+/*======================================================
+CERTIFICATE
+======================================================*/
+
+.pelatihan-sertifikat-title{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+}
+
+.pelatihan-sertifikat-title span{
+
+    display:inline-block;
+
+    background:#eaf4ff;
+
+    color:#2196f3;
+
+    padding:10px 20px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:18px;
+
+}
+
+.pelatihan-sertifikat-title h3{
+
+    font-size:30px;
+
+    color:#22315a;
+
+    font-weight:800;
+
+    margin-bottom:15px;
+
+}
+
+.pelatihan-sertifikat-title p{
+
+    color:#6d7485;
+
+    line-height:1.8;
+
+}
+
+.pelatihan-sertifikat-card img{
+
+    width:100%;
+
+    border-radius:18px;
+
+    transition:.4s;
+
+    box-shadow:
+
+    0 12px 28px rgba(0,0,0,.08);
+
+}
+
+.pelatihan-sertifikat-card:hover img{
+
+    transform:scale(1.03);
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:992px){
+
+.pelatihan-form-ser{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.pelatihan-form-ser{
+
+    padding:80px 25px;
+
+}
+
+.pelatihan-form-card,
+.pelatihan-sertifikat-card{
+
+    padding:30px;
+
+}
+
+.pelatihan-form-title h2{
+
+    font-size:34px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.pelatihan-form-ser{
+
+    padding:70px 18px;
+
+}
+
+.pelatihan-form-card,
+.pelatihan-sertifikat-card{
+
+    padding:24px;
+
+}
+
+.pelatihan-form-title h2{
+
+    font-size:28px;
+
+}
+
+.pelatihan-form input,
+.pelatihan-form textarea,
+.pelatihan-form select{
+
+    font-size:14px;
+
+}
+
+.pelatihan-form button{
+
+    height:52px;
+
+}
+
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media (max-width: 992px) {
+
+  .program-pelatihan .hero-overlay,
+  .program-pelatihan .testimonial-card,
+  .program-pelatihan .bottom-section {
+    grid-template-columns: 1fr;
+  }
+
+  .program-pelatihan .hero-text {
+    text-align: center;
+  }
+
+  .program-pelatihan .hero-buttons {
+    justify-content: center;
+  }
+
+  .program-pelatihan .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .program-pelatihan .hero-text h1 {
+    font-size: 2.4rem;
+  }
+
+  .program-pelatihan h2 {
+    font-size: 1.7rem;
+  }
+
+  .program-pelatihan .timeline {
+    flex-direction: column;
+  }
+
+  .program-pelatihan .timeline-line {
+    width: 4px;
+    height: 50px;
+  }
+}

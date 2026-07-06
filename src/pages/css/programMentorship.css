@@ -1,0 +1,2461 @@
+/* ===================================
+   PROGRAM MENTORSHIP
+=================================== */
+
+.program-mentorship {
+  background: #f8f9fc;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/*======================================================
+HERO SECTION
+======================================================*/
+
+.program-mentorship-hero{
+
+    width:100%;
+    max-width:1400px;
+
+    margin:50px auto 70px;
+
+    padding:0 60px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+
+    font-family:"Poppins",sans-serif;
+
+}
+
+/*======================================================
+LEFT
+======================================================*/
+
+.program-mentorship-hero-left{
+
+    flex:1;
+
+}
+
+.program-mentorship-hero-label{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+    background:#ffe9f1;
+
+    color:#d11b6c;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+
+}
+
+.program-mentorship-hero-left h1{
+
+    font-size:60px;
+
+    line-height:1.15;
+
+    font-weight:800;
+
+    color:#22315a;
+
+    margin-bottom:28px;
+
+}
+
+.program-mentorship-hero-left h1 span{
+
+    color:#d11b6c;
+
+}
+
+.program-mentorship-hero-left p{
+
+    max-width:620px;
+
+    color:#687385;
+
+    font-size:18px;
+
+    line-height:34px;
+
+    margin-bottom:40px;
+
+}
+
+/*======================================================
+INFO CARD
+======================================================*/
+
+.program-mentorship-hero-update{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-bottom:40px;
+
+}
+
+.program-mentorship-update-icon{
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:18px;
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #d11b6c
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#fff;
+
+    font-size:28px;
+
+    box-shadow:
+    0 15px 30px rgba(209,27,108,.25);
+
+}
+
+.program-mentorship-hero-update small{
+
+    display:block;
+
+    font-size:15px;
+
+    color:#8b96a8;
+
+    margin-bottom:6px;
+
+}
+
+.program-mentorship-hero-update h4{
+
+    color:#22315a;
+
+    font-size:23px;
+
+    font-weight:700;
+
+}
+
+/*======================================================
+BUTTONS
+======================================================*/
+
+.program-mentorship-hero-buttons{
+
+    display:flex;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+}
+
+.program-mentorship-btn-primary{
+
+    padding:15px 36px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #d11b6c
+    );
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:
+    0 12px 28px rgba(209,27,108,.25);
+
+}
+
+.program-mentorship-btn-primary:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 18px 38px rgba(209,27,108,.35);
+
+}
+
+.program-mentorship-btn-secondary{
+
+    padding:15px 36px;
+
+    border-radius:50px;
+
+    border:2px solid #2196f3;
+
+    background:#fff;
+
+    color:#2196f3;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.program-mentorship-btn-secondary:hover{
+
+    background:#2196f3;
+
+    color:#fff;
+
+    transform:translateY(-5px);
+
+}
+
+/*======================================================
+RIGHT
+======================================================*/
+
+.program-mentorship-hero-right{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    position:relative;
+
+}
+
+.program-mentorship-hero-right img{
+
+    width:100%;
+
+    max-width:620px;
+
+    animation:floatMentorship 5s ease-in-out infinite;
+
+    filter:drop-shadow(
+        0 25px 45px rgba(0,0,0,.12)
+    );
+
+}
+
+/*======================================================
+FLOAT ANIMATION
+======================================================*/
+
+@keyframes floatMentorship{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*======================================================
+TABLET
+======================================================*/
+
+@media(max-width:992px){
+
+.program-mentorship-hero{
+
+    padding:0 40px;
+
+    gap:45px;
+
+}
+
+.program-mentorship-hero-left h1{
+
+    font-size:48px;
+
+}
+
+.program-mentorship-hero-left p{
+
+    font-size:17px;
+
+    line-height:30px;
+
+}
+
+.program-mentorship-hero-right img{
+
+    max-width:500px;
+
+}
+
+}
+
+/*======================================================
+MOBILE
+======================================================*/
+
+@media(max-width:768px){
+
+.program-mentorship-hero{
+
+    flex-direction:column-reverse;
+
+    text-align:center;
+
+    padding:40px 25px;
+
+    gap:45px;
+
+}
+
+.program-mentorship-hero-left h1{
+
+    font-size:38px;
+
+}
+
+.program-mentorship-hero-left p{
+
+    margin:auto auto 35px;
+
+}
+
+.program-mentorship-hero-update{
+
+    justify-content:center;
+
+}
+
+.program-mentorship-hero-buttons{
+
+    justify-content:center;
+
+}
+
+.program-mentorship-hero-right{
+
+    justify-content:center;
+
+}
+
+.program-mentorship-hero-right img{
+
+    max-width:420px;
+
+}
+
+}
+
+/*======================================================
+SMALL MOBILE
+======================================================*/
+
+@media(max-width:480px){
+
+.program-mentorship-hero{
+
+    padding:30px 20px;
+
+}
+
+.program-mentorship-hero-left h1{
+
+    font-size:32px;
+
+}
+
+.program-mentorship-hero-left p{
+
+    font-size:15px;
+
+    line-height:28px;
+
+}
+
+.program-mentorship-hero-buttons{
+
+    flex-direction:column;
+
+    width:100%;
+
+}
+
+.program-mentorship-btn-primary,
+.program-mentorship-btn-secondary{
+
+    width:100%;
+
+}
+
+.program-mentorship-update-icon{
+
+    width:58px;
+
+    height:58px;
+
+    font-size:24px;
+
+}
+
+.program-mentorship-hero-update h4{
+
+    font-size:20px;
+
+}
+
+}
+
+/*======================================================
+TUJUAN PROGRAM
+======================================================*/
+
+.mentorship-tujuan{
+    width:100%;
+    padding:110px 7%;
+    background:#fff;
+    position:relative;
+    overflow:hidden;
+    font-family:"Poppins",sans-serif;
+}
+
+/*======================================================
+BACKGROUND
+======================================================*/
+
+.mentorship-tujuan::before{
+    content:"";
+    position:absolute;
+    top:-120px;
+    left:-120px;
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    filter:blur(50px);
+}
+
+.mentorship-tujuan::after{
+    content:"";
+    position:absolute;
+    right:-120px;
+    bottom:-120px;
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    filter:blur(45px);
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.mentorship-tujuan-title{
+
+    position:relative;
+    z-index:2;
+
+    max-width:760px;
+    margin:0 auto 75px;
+    text-align:center;
+
+}
+
+.mentorship-tujuan-label{
+
+    display:inline-flex;
+    align-items:center;
+
+    padding:10px 22px;
+
+    border-radius:40px;
+
+    background:#ffe8f2;
+
+    color:#d11b6c;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    margin-bottom:25px;
+
+}
+
+.mentorship-tujuan-title h2{
+
+    font-size:48px;
+
+    font-weight:800;
+
+    line-height:1.2;
+
+    color:#22315a;
+
+    margin-bottom:22px;
+
+}
+
+.mentorship-tujuan-title h2 span{
+
+    color:#d11b6c;
+
+}
+
+.mentorship-tujuan-title p{
+
+    font-size:17px;
+
+    color:#687385;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.mentorship-tujuan-grid{
+
+    position:relative;
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.mentorship-tujuan-card{
+
+    background:#fff;
+
+    border:1px solid #edf2f7;
+
+    border-radius:24px;
+
+    padding:42px 32px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    box-shadow:
+    0 14px 35px rgba(34,49,90,.06);
+
+}
+
+.mentorship-tujuan-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 25px 55px rgba(34,49,90,.12);
+
+}
+
+/*======================================================
+ICON
+======================================================*/
+
+.mentorship-tujuan-icon{
+
+    width:82px;
+
+    height:82px;
+
+    margin:0 auto 26px;
+
+    border-radius:24px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:34px;
+
+    color:#fff;
+
+    box-shadow:
+    0 16px 35px rgba(0,0,0,.10);
+
+}
+
+.mentorship-tujuan-icon.pink{
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #d11b6c
+    );
+
+}
+
+.mentorship-tujuan-icon.blue{
+
+    background:linear-gradient(
+        135deg,
+        #48b6ff,
+        #2196f3
+    );
+
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.mentorship-tujuan-card h4{
+
+    font-size:24px;
+
+    color:#22315a;
+
+    font-weight:700;
+
+    margin-bottom:16px;
+
+}
+
+.mentorship-tujuan-card p{
+
+    color:#687385;
+
+    font-size:16px;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+HOVER ICON
+======================================================*/
+
+.mentorship-tujuan-card:hover
+.mentorship-tujuan-icon{
+
+    transform:rotate(-8deg) scale(1.08);
+
+    transition:.35s;
+
+}
+
+/*======================================================
+TABLET
+======================================================*/
+
+@media(max-width:992px){
+
+.mentorship-tujuan{
+
+    padding:90px 40px;
+
+}
+
+.mentorship-tujuan-title{
+
+    margin-bottom:60px;
+
+}
+
+.mentorship-tujuan-title h2{
+
+    font-size:40px;
+
+}
+
+.mentorship-tujuan-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:24px;
+
+}
+
+}
+
+/*======================================================
+MOBILE
+======================================================*/
+
+@media(max-width:768px){
+
+.mentorship-tujuan{
+
+    padding:75px 24px;
+
+}
+
+.mentorship-tujuan-title h2{
+
+    font-size:34px;
+
+}
+
+.mentorship-tujuan-title p{
+
+    font-size:15px;
+
+}
+
+.mentorship-tujuan-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.mentorship-tujuan-card{
+
+    padding:35px 25px;
+
+}
+
+.mentorship-tujuan-icon{
+
+    width:74px;
+
+    height:74px;
+
+    font-size:30px;
+
+}
+
+}
+
+/*======================================================
+SMALL MOBILE
+======================================================*/
+
+@media(max-width:480px){
+
+.mentorship-tujuan{
+
+    padding:60px 18px;
+
+}
+
+.mentorship-tujuan-title{
+
+    margin-bottom:45px;
+
+}
+
+.mentorship-tujuan-label{
+
+    font-size:13px;
+
+    padding:9px 18px;
+
+}
+
+.mentorship-tujuan-title h2{
+
+    font-size:28px;
+
+}
+
+.mentorship-tujuan-title p{
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+.mentorship-tujuan-card{
+
+    border-radius:20px;
+
+    padding:30px 22px;
+
+}
+
+.mentorship-tujuan-card h4{
+
+    font-size:22px;
+
+}
+
+.mentorship-tujuan-card p{
+
+    font-size:15px;
+
+}
+
+.mentorship-tujuan-icon{
+
+    width:68px;
+
+    height:68px;
+
+    font-size:28px;
+
+}
+
+}
+
+/*======================================================
+MENTOR SECTION
+======================================================*/
+
+.mentorship-section{
+    width:100%;
+    padding:110px 7%;
+    background:#fff;
+    position:relative;
+    overflow:hidden;
+    font-family:"Poppins",sans-serif;
+}
+
+/*======================================================
+BACKGROUND DECORATION
+======================================================*/
+
+.mentorship-section::before{
+    content:"";
+    position:absolute;
+    top:-120px;
+    left:-120px;
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    filter:blur(45px);
+}
+
+.mentorship-section::after{
+    content:"";
+    position:absolute;
+    right:-120px;
+    bottom:-120px;
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    filter:blur(45px);
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.mentorship-section-title{
+
+    position:relative;
+    z-index:2;
+
+    text-align:center;
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+}
+
+.mentorship-section-label{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    padding:10px 22px;
+
+    border-radius:40px;
+
+    background:#ffe8f2;
+
+    color:#d11b6c;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    margin-bottom:25px;
+
+}
+
+.mentorship-section-title h2{
+
+    font-size:48px;
+
+    font-weight:800;
+
+    color:#22315a;
+
+    line-height:1.2;
+
+    margin-bottom:22px;
+
+}
+
+.mentorship-section-title h2 span{
+
+    color:#d11b6c;
+
+}
+
+.mentorship-section-title p{
+
+    color:#687385;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.mentorship-section-grid{
+
+    position:relative;
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.mentorship-section-card{
+
+    background:#fff;
+
+    border:1px solid #edf2f7;
+
+    border-radius:24px;
+
+    padding:40px 28px;
+
+    text-align:center;
+
+    transition:.35s ease;
+
+    box-shadow:
+        0 14px 40px rgba(34,49,90,.07);
+
+}
+
+.mentorship-section-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+        0 24px 55px rgba(34,49,90,.13);
+
+}
+
+/*======================================================
+ICON
+======================================================*/
+
+.mentorship-section-icon{
+
+    width:82px;
+
+    height:82px;
+
+    margin:0 auto 24px;
+
+    border-radius:24px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    font-size:34px;
+
+    transition:.35s;
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.10);
+
+}
+
+.mentorship-section-icon.pink{
+
+    background:linear-gradient(
+        135deg,
+        #ff4f8b,
+        #d11b6c
+    );
+
+}
+
+.mentorship-section-icon.blue{
+
+    background:linear-gradient(
+        135deg,
+        #48b6ff,
+        #2196f3
+    );
+
+}
+
+.mentorship-section-card:hover
+.mentorship-section-icon{
+
+    transform:rotate(-8deg) scale(1.08);
+
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.mentorship-section-card h4{
+
+    font-size:23px;
+
+    font-weight:700;
+
+    color:#22315a;
+
+    margin-bottom:12px;
+
+}
+
+.mentorship-section-card span{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    background:#f5f8fc;
+
+    color:#2196f3;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    letter-spacing:.3px;
+
+}
+
+/*======================================================
+TABLET
+======================================================*/
+
+@media(max-width:992px){
+
+.mentorship-section{
+
+    padding:90px 40px;
+
+}
+
+.mentorship-section-title{
+
+    margin-bottom:60px;
+
+}
+
+.mentorship-section-title h2{
+
+    font-size:40px;
+
+}
+
+.mentorship-section-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:24px;
+
+}
+
+}
+
+/*======================================================
+MOBILE
+======================================================*/
+
+@media(max-width:768px){
+
+.mentorship-section{
+
+    padding:75px 24px;
+
+}
+
+.mentorship-section-title h2{
+
+    font-size:34px;
+
+}
+
+.mentorship-section-title p{
+
+    font-size:15px;
+
+}
+
+.mentorship-section-grid{
+
+    grid-template-columns:1fr;
+
+    gap:22px;
+
+}
+
+.mentorship-section-card{
+
+    padding:35px 24px;
+
+}
+
+.mentorship-section-icon{
+
+    width:74px;
+
+    height:74px;
+
+    font-size:30px;
+
+}
+
+}
+
+/*======================================================
+SMALL MOBILE
+======================================================*/
+
+@media(max-width:480px){
+
+.mentorship-section{
+
+    padding:60px 18px;
+
+}
+
+.mentorship-section-title{
+
+    margin-bottom:45px;
+
+}
+
+.mentorship-section-label{
+
+    font-size:13px;
+
+    padding:9px 18px;
+
+}
+
+.mentorship-section-title h2{
+
+    font-size:28px;
+
+}
+
+.mentorship-section-title p{
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+.mentorship-section-card{
+
+    border-radius:20px;
+
+    padding:30px 20px;
+
+}
+
+.mentorship-section-card h4{
+
+    font-size:21px;
+
+}
+
+.mentorship-section-card span{
+
+    font-size:13px;
+
+}
+
+.mentorship-section-icon{
+
+    width:68px;
+
+    height:68px;
+
+    font-size:28px;
+
+}
+
+}
+
+/*======================================================
+MENTORSHIP TIMELINE
+Benefit Program
+======================================================*/
+
+.mentorship-timeline{
+    width:100%;
+    padding:110px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+    font-family:"Poppins",sans-serif;
+}
+
+/*======================================================
+BACKGROUND
+======================================================*/
+
+.mentorship-timeline::before{
+    content:"";
+    position:absolute;
+    top:-130px;
+    left:-120px;
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    filter:blur(45px);
+}
+
+.mentorship-timeline::after{
+    content:"";
+    position:absolute;
+    right:-120px;
+    bottom:-120px;
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    filter:blur(45px);
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.mentorship-timeline-title{
+
+    position:relative;
+    z-index:2;
+
+    max-width:760px;
+
+    margin:0 auto 80px;
+
+    text-align:center;
+
+}
+
+.mentorship-timeline-label{
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:10px 22px;
+
+    border-radius:40px;
+
+    background:#ffe8f2;
+
+    color:#d11b6c;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    letter-spacing:.4px;
+
+    margin-bottom:25px;
+
+}
+
+.mentorship-timeline-title h2{
+
+    font-size:48px;
+
+    font-weight:800;
+
+    color:#22315a;
+
+    line-height:1.18;
+
+    margin-bottom:22px;
+
+}
+
+.mentorship-timeline-title h2 span{
+
+    color:#d11b6c;
+
+}
+
+.mentorship-timeline-title p{
+
+    font-size:17px;
+
+    line-height:1.9;
+
+    color:#687385;
+
+}
+
+/*======================================================
+TIMELINE
+======================================================*/
+
+.mentorship-timeline-wrapper{
+
+    position:relative;
+    z-index:2;
+
+    display:flex;
+
+    align-items:flex-start;
+
+    justify-content:center;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+}
+
+/*======================================================
+LINE
+======================================================*/
+
+.mentorship-timeline-line{
+
+    width:70px;
+
+    height:3px;
+
+    margin-top:95px;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        90deg,
+        #d11b6c,
+        #2196f3
+    );
+
+    flex-shrink:0;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.mentorship-timeline-card{
+
+    width:280px;
+
+    background:#fff;
+
+    border-radius:24px;
+
+    border:1px solid #edf2f7;
+
+    padding:40px 28px;
+
+    text-align:center;
+
+    position:relative;
+
+    transition:.35s;
+
+    box-shadow:
+    0 15px 40px rgba(34,49,90,.07);
+
+}
+
+.mentorship-timeline-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 25px 55px rgba(34,49,90,.12);
+
+}
+
+/*======================================================
+NUMBER
+======================================================*/
+
+.mentorship-timeline-number{
+
+    position:absolute;
+
+    top:18px;
+
+    right:20px;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    color:#d11b6c;
+
+    opacity:.18;
+
+    letter-spacing:2px;
+
+}
+
+/*======================================================
+ICON
+======================================================*/
+
+.mentorship-timeline-icon{
+
+    width:82px;
+
+    height:82px;
+
+    margin:0 auto 28px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:34px;
+
+    transition:.35s;
+
+}
+
+.mentorship-timeline-icon.pink{
+
+    background:#ffe8f2;
+
+    color:#d11b6c;
+
+}
+
+.mentorship-timeline-icon.blue{
+
+    background:#eaf5ff;
+
+    color:#2196f3;
+
+}
+
+.mentorship-timeline-card:hover
+.mentorship-timeline-icon{
+
+    transform:scale(1.08) rotate(6deg);
+
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.mentorship-timeline-card h4{
+
+    font-size:22px;
+
+    font-weight:700;
+
+    color:#22315a;
+
+    margin-bottom:18px;
+
+    line-height:1.4;
+
+}
+
+.mentorship-timeline-card p{
+
+    font-size:15px;
+
+    color:#687385;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:1200px){
+
+.mentorship-timeline-wrapper{
+
+    gap:26px;
+
+}
+
+.mentorship-timeline-line{
+
+    display:none;
+
+}
+
+}
+
+@media(max-width:992px){
+
+.mentorship-timeline{
+
+    padding:90px 40px;
+
+}
+
+.mentorship-timeline-title{
+
+    margin-bottom:65px;
+
+}
+
+.mentorship-timeline-title h2{
+
+    font-size:40px;
+
+}
+
+.mentorship-timeline-card{
+
+    width:320px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.mentorship-timeline{
+
+    padding:75px 24px;
+
+}
+
+.mentorship-timeline-title h2{
+
+    font-size:34px;
+
+}
+
+.mentorship-timeline-title p{
+
+    font-size:15px;
+
+}
+
+.mentorship-timeline-card{
+
+    width:100%;
+
+    max-width:420px;
+
+    border-radius:20px;
+
+    padding:35px 24px;
+
+}
+
+.mentorship-timeline-icon{
+
+    width:74px;
+
+    height:74px;
+
+    font-size:30px;
+
+}
+
+.mentorship-timeline-card h4{
+
+    font-size:20px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.mentorship-timeline{
+
+    padding:60px 18px;
+
+}
+
+.mentorship-timeline-title{
+
+    margin-bottom:45px;
+
+}
+
+.mentorship-timeline-label{
+
+    font-size:13px;
+
+    padding:9px 18px;
+
+}
+
+.mentorship-timeline-title h2{
+
+    font-size:28px;
+
+}
+
+.mentorship-timeline-title p{
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+.mentorship-timeline-card{
+
+    padding:30px 22px;
+
+}
+
+.mentorship-timeline-icon{
+
+    width:68px;
+
+    height:68px;
+
+    font-size:28px;
+
+}
+
+.mentorship-timeline-card h4{
+
+    font-size:19px;
+
+}
+
+.mentorship-timeline-card p{
+
+    font-size:14px;
+
+}
+
+}
+
+/*======================================================
+TARGET PESERTA
+======================================================*/
+
+.mentorship-target{
+    width:100%;
+    padding:110px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+    font-family:"Poppins",sans-serif;
+}
+
+/*======================================================
+BACKGROUND
+======================================================*/
+
+.mentorship-target::before{
+    content:"";
+    position:absolute;
+    top:-120px;
+    left:-120px;
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    filter:blur(45px);
+}
+
+.mentorship-target::after{
+    content:"";
+    position:absolute;
+    right:-120px;
+    bottom:-120px;
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    filter:blur(45px);
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.mentorship-target-title{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    max-width:760px;
+    margin:0 auto 75px;
+}
+
+.mentorship-target-label{
+    display:inline-flex;
+    align-items:center;
+    padding:10px 24px;
+    border-radius:40px;
+    background:#ffe8f2;
+    color:#d11b6c;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:.5px;
+    margin-bottom:24px;
+}
+
+.mentorship-target-title h2{
+    font-size:48px;
+    font-weight:800;
+    line-height:1.2;
+    color:#22315a;
+    margin-bottom:20px;
+}
+
+.mentorship-target-title h2 span{
+    color:#d11b6c;
+}
+
+.mentorship-target-title p{
+    font-size:17px;
+    line-height:1.9;
+    color:#687385;
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.mentorship-target-grid{
+    position:relative;
+    z-index:2;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:30px;
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.mentorship-target-card{
+    background:#fff;
+    border-radius:26px;
+    padding:40px 30px;
+    text-align:center;
+    border:1px solid #edf2f7;
+    box-shadow:0 14px 38px rgba(34,49,90,.07);
+    transition:.35s ease;
+}
+
+.mentorship-target-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 24px 55px rgba(34,49,90,.12);
+}
+
+/*======================================================
+ICON
+======================================================*/
+
+.mentorship-target-icon{
+    width:78px;
+    height:78px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:0 auto 24px;
+    font-size:30px;
+    transition:.35s;
+}
+
+.mentorship-target-icon.pink{
+    background:#ffe8f2;
+    color:#d11b6c;
+}
+
+.mentorship-target-icon.blue{
+    background:#eaf5ff;
+    color:#2196f3;
+}
+
+.mentorship-target-card:hover .mentorship-target-icon{
+    transform:scale(1.12) rotate(-8deg);
+}
+
+/*======================================================
+TEXT
+======================================================*/
+
+.mentorship-target-card h4{
+    font-size:22px;
+    font-weight:700;
+    color:#22315a;
+    margin-bottom:10px;
+}
+
+.mentorship-target-card span{
+    display:inline-block;
+    padding:8px 18px;
+    border-radius:30px;
+    background:#f6f8fc;
+    color:#687385;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:.3px;
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:992px){
+
+.mentorship-target{
+    padding:90px 40px;
+}
+
+.mentorship-target-title{
+    margin-bottom:60px;
+}
+
+.mentorship-target-title h2{
+    font-size:40px;
+}
+
+.mentorship-target-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:768px){
+
+.mentorship-target{
+    padding:75px 24px;
+}
+
+.mentorship-target-title h2{
+    font-size:34px;
+}
+
+.mentorship-target-title p{
+    font-size:15px;
+}
+
+.mentorship-target-grid{
+    grid-template-columns:1fr;
+    gap:24px;
+}
+
+.mentorship-target-card{
+    padding:34px 24px;
+}
+
+.mentorship-target-icon{
+    width:70px;
+    height:70px;
+    font-size:28px;
+}
+
+}
+
+@media(max-width:480px){
+
+.mentorship-target{
+    padding:60px 18px;
+}
+
+.mentorship-target-title{
+    margin-bottom:45px;
+}
+
+.mentorship-target-label{
+    font-size:13px;
+    padding:9px 18px;
+}
+
+.mentorship-target-title h2{
+    font-size:28px;
+}
+
+.mentorship-target-title p{
+    font-size:14px;
+    line-height:1.8;
+}
+
+.mentorship-target-card h4{
+    font-size:20px;
+}
+
+.mentorship-target-card span{
+    font-size:13px;
+}
+
+}
+
+/*======================================================
+DOCUMENTATION SECTION
+======================================================*/
+
+.mentorship-dokumentasi{
+    width:100%;
+    padding:110px 7%;
+    background:#fafcff;
+    position:relative;
+    overflow:hidden;
+    font-family:"Poppins",sans-serif;
+}
+
+/*======================================================
+BACKGROUND DECORATION
+======================================================*/
+
+.mentorship-dokumentasi::before{
+    content:"";
+    position:absolute;
+    top:-120px;
+    left:-120px;
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    background:rgba(209,27,108,.05);
+    filter:blur(45px);
+}
+
+.mentorship-dokumentasi::after{
+    content:"";
+    position:absolute;
+    right:-120px;
+    bottom:-120px;
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:rgba(33,150,243,.05);
+    filter:blur(45px);
+}
+
+/*======================================================
+TITLE
+======================================================*/
+
+.mentorship-dokumentasi-title{
+
+    position:relative;
+    z-index:2;
+
+    text-align:center;
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+}
+
+.mentorship-dokumentasi-label{
+
+    display:inline-flex;
+    align-items:center;
+
+    padding:10px 22px;
+
+    border-radius:40px;
+
+    background:#ffe8f2;
+
+    color:#d11b6c;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    margin-bottom:25px;
+
+}
+
+.mentorship-dokumentasi-title h2{
+
+    font-size:48px;
+
+    font-weight:800;
+
+    color:#22315a;
+
+    line-height:1.2;
+
+    margin-bottom:22px;
+
+}
+
+.mentorship-dokumentasi-title h2 span{
+
+    color:#d11b6c;
+
+}
+
+.mentorship-dokumentasi-title p{
+
+    color:#687385;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+}
+
+/*======================================================
+GRID
+======================================================*/
+
+.mentorship-dokumentasi-grid{
+
+    position:relative;
+    z-index:2;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+
+    gap:32px;
+
+}
+
+/*======================================================
+CARD
+======================================================*/
+
+.mentorship-dokumentasi-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:24px;
+
+    background:#fff;
+
+    border:1px solid #edf2f7;
+
+    box-shadow:
+        0 14px 40px rgba(34,49,90,.07);
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+}
+
+.mentorship-dokumentasi-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 24px 55px rgba(34,49,90,.12);
+
+}
+
+/*======================================================
+IMAGE
+======================================================*/
+
+.mentorship-dokumentasi-card img{
+
+    width:100%;
+
+    height:290px;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.6s ease;
+
+}
+
+.mentorship-dokumentasi-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+/*======================================================
+OVERLAY
+======================================================*/
+
+.mentorship-dokumentasi-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        to top,
+        rgba(34,49,90,.18),
+        transparent
+    );
+
+    opacity:0;
+
+    transition:.35s;
+
+}
+
+.mentorship-dokumentasi-card:hover::after{
+
+    opacity:1;
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:992px){
+
+.mentorship-dokumentasi{
+
+    padding:90px 40px;
+
+}
+
+.mentorship-dokumentasi-title{
+
+    margin-bottom:60px;
+
+}
+
+.mentorship-dokumentasi-title h2{
+
+    font-size:40px;
+
+}
+
+.mentorship-dokumentasi-grid{
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+}
+
+}
+
+@media(max-width:768px){
+
+.mentorship-dokumentasi{
+
+    padding:75px 24px;
+
+}
+
+.mentorship-dokumentasi-title h2{
+
+    font-size:34px;
+
+}
+
+.mentorship-dokumentasi-title p{
+
+    font-size:15px;
+
+}
+
+.mentorship-dokumentasi-grid{
+
+    gap:24px;
+
+}
+
+.mentorship-dokumentasi-card{
+
+    border-radius:20px;
+
+}
+
+.mentorship-dokumentasi-card img{
+
+    height:240px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.mentorship-dokumentasi{
+
+    padding:60px 18px;
+
+}
+
+.mentorship-dokumentasi-title{
+
+    margin-bottom:45px;
+
+}
+
+.mentorship-dokumentasi-label{
+
+    font-size:13px;
+
+    padding:9px 18px;
+
+}
+
+.mentorship-dokumentasi-title h2{
+
+    font-size:28px;
+
+}
+
+.mentorship-dokumentasi-title p{
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+.mentorship-dokumentasi-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.mentorship-dokumentasi-card img{
+
+    height:220px;
+
+}
+
+}
+
+/* ===================================
+   TESTIMONI
+=================================== */
+
+.program-mentorship .testimonial-card {
+  background: white;
+  border-radius: 30px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.program-mentorship .quote h1 {
+  color: #d11b6c;
+  font-size: 5rem;
+  line-height: 1;
+}
+
+.program-mentorship .quote p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+}
+
+.program-mentorship .quote h4 {
+  margin-top: 20px;
+  color: #d11b6c;
+}
+
+.program-mentorship .testimonial-image img {
+  width: 100%;
+  border-radius: 25px;
+}
+
+/* ===================================
+   FORM & CERTIFICATE
+=================================== */
+
+.program-mentorship .bottom-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.program-mentorship .form-card,
+.program-mentorship .certificate-card {
+  background: white;
+  padding: 35px;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.program-mentorship .form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.program-mentorship .form-card input,
+.program-mentorship .form-card select,
+.program-mentorship .form-card textarea {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-family: inherit;
+}
+
+.program-mentorship .form-card textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.program-mentorship .form-card input:focus,
+.program-mentorship .form-card select:focus,
+.program-mentorship .form-card textarea:focus {
+  border-color: #2196f3;
+}
+
+.program-mentorship .form-card button {
+  background: linear-gradient(135deg, #d11b6c, #2196f3);
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.program-mentorship .form-card button:hover {
+  transform: translateY(-3px);
+}
+
+.program-mentorship .certificate-card img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media (max-width: 992px) {
+  .program-mentorship .hero-overlay,
+  .program-mentorship .testimonial-card,
+  .program-mentorship .bottom-section {
+    grid-template-columns: 1fr;
+  }
+
+  .program-mentorship .hero-text {
+    text-align: center;
+  }
+
+  .program-mentorship .hero-buttons {
+    justify-content: center;
+  }
+
+  .program-mentorship .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .program-mentorship .hero-text h1 {
+    font-size: 2.4rem;
+  }
+
+  .program-mentorship h2 {
+    font-size: 1.7rem;
+  }
+
+  .program-mentorship .timeline {
+    flex-direction: column;
+  }
+
+  .program-mentorship .timeline-line {
+    width: 4px;
+    height: 50px;
+  }
+}

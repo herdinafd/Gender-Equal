@@ -1,0 +1,1018 @@
+/* =====================================================
+HERO EDUKASI
+===================================================== */
+
+.hero-edukasi {
+background: linear-gradient(
+135deg,
+#fff7fb 0%,
+#ffe8f3 50%,
+#ffffff 100%
+);
+padding: 90px 8%;
+}
+
+.hero-content {
+max-width: 1300px;
+margin: auto;
+
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 60px;
+}
+
+.hero-text {
+flex: 1;
+}
+
+.hero-badge {
+display: inline-block;
+
+background: #ffd6e7;
+color: #d63384;
+
+padding: 10px 18px;
+border-radius: 50px;
+
+font-size: 14px;
+font-weight: 600;
+
+margin-bottom: 20px;
+}
+
+.hero-text h1 {
+font-size: 55px;
+line-height: 1.2;
+font-weight: 800;
+
+color: #222;
+
+margin-bottom: 25px;
+}
+
+.hero-text p {
+font-size: 18px;
+line-height: 1.8;
+
+color: #555;
+
+margin-bottom: 35px;
+
+max-width: 650px;
+}
+
+.hero-buttons {
+display: flex;
+gap: 20px;
+}
+
+.btn-primary {
+background: #d63384;
+color: white;
+
+text-decoration: none;
+
+padding: 15px 32px;
+border-radius: 50px;
+
+font-weight: 600;
+
+transition: 0.3s;
+}
+
+.btn-primary:hover {
+background: #b6256f;
+transform: translateY(-3px);
+}
+
+.btn-secondary {
+border: 2px solid #d63384;
+color: #d63384;
+
+text-decoration: none;
+
+padding: 15px 32px;
+border-radius: 50px;
+
+font-weight: 600;
+
+transition: 0.3s;
+}
+
+.btn-secondary:hover {
+background: #d63384;
+color: white;
+}
+
+.hero-image {
+flex: 1;
+
+display: flex;
+justify-content: center;
+}
+
+.hero-image img {
+width: 100%;
+max-width: 600px;
+
+animation: floatHero 5s ease-in-out infinite;
+}
+
+@keyframes floatHero {
+0% {
+transform: translateY(0px);
+}
+
+50% {
+transform: translateY(-15px);
+}
+
+100% {
+transform: translateY(0px);
+}
+}
+
+/* =====================================================
+SECTION TITLE GLOBAL
+===================================================== */
+
+.section-title {
+text-align: center;
+margin-bottom: 50px;
+}
+
+.section-title h2 {
+font-size: 40px;
+color: #222;
+font-weight: 700;
+margin-bottom: 15px;
+}
+
+.section-title p {
+max-width: 700px;
+margin: auto;
+
+color: #666;
+
+line-height: 1.8;
+font-size: 16px;
+}
+
+/* =====================================================
+STATISTIK SECTION
+===================================================== */
+
+.statistik-section {
+padding: 100px 8%;
+background: #ffffff;
+}
+
+.statistik-grid {
+display: grid;
+
+grid-template-columns:
+repeat(auto-fit, minmax(250px, 1fr));
+
+gap: 30px;
+}
+
+.stat-card {
+background: white;
+
+border-radius: 25px;
+
+padding: 35px;
+
+text-align: center;
+
+box-shadow:
+0 5px 20px rgba(0, 0, 0, 0.08);
+
+transition: 0.3s;
+}
+
+.stat-card:hover {
+transform: translateY(-8px);
+
+box-shadow:
+0 15px 30px rgba(214, 51, 132, 0.15);
+}
+
+.stat-card img {
+width: 60px;
+height: 60px;
+
+margin-bottom: 20px;
+}
+
+.stat-card h3 {
+font-size: 40px;
+
+color: #d63384;
+
+font-weight: 700;
+
+margin-bottom: 12px;
+}
+
+.stat-card p {
+color: #555;
+line-height: 1.7;
+}
+
+/* =====================================================
+TOPIK EDUKASI
+===================================================== */
+
+.edukasi {
+background: #fafafa;
+padding: 100px 8%;
+}
+
+.edukasi-container {
+display: grid;
+
+grid-template-columns:
+repeat(auto-fit, minmax(250px, 1fr));
+
+gap: 30px;
+}
+
+.edukasi-box {
+height: 300px;
+
+border-radius: 25px;
+
+overflow: hidden;
+
+position: relative;
+
+cursor: pointer;
+
+display: flex;
+align-items: center;
+justify-content: center;
+
+flex-direction: column;
+
+transition: 0.4s;
+
+background-size: cover;
+background-position: center;
+}
+
+.edukasi-box::after {
+content: "";
+
+position: absolute;
+
+inset: 0;
+
+background:
+linear-gradient(
+rgba(214, 51, 132, 0.55),
+rgba(214, 51, 132, 0.75)
+);
+}
+
+.edukasi-box:hover {
+transform: translateY(-8px);
+}
+
+.edukasi-box img {
+width: 70px;
+height: 70px;
+
+position: relative;
+z-index: 2;
+
+margin-bottom: 20px;
+}
+
+.edukasi-box p {
+position: relative;
+z-index: 2;
+
+color: white;
+
+font-size: 22px;
+font-weight: 700;
+
+text-align: center;
+
+line-height: 1.5;
+
+max-width: 230px;
+}
+
+/* =====================================================
+ARTIKEL TAG
+===================================================== */
+
+.artikel-tag {
+display: inline-block;
+
+background: #ffe3f0;
+color: #d63384;
+
+padding: 8px 14px;
+
+border-radius: 50px;
+
+font-size: 13px;
+font-weight: 600;
+
+margin-bottom: 15px;
+}
+
+/* =====================================================
+ARTIKEL EDUKASI PREMIUM
+===================================================== */
+
+.artikel-section {
+padding: 100px 8%;
+background: #ffffff;
+
+display: grid;
+
+grid-template-columns:
+repeat(auto-fit, minmax(420px, 1fr));
+
+gap: 40px;
+}
+
+.artikel-box {
+background: #fff;
+
+border-radius: 25px;
+
+overflow: hidden;
+
+box-shadow:
+0 8px 25px rgba(0, 0, 0, 0.08);
+
+transition: 0.4s;
+}
+
+.artikel-box:hover {
+transform: translateY(-10px);
+
+box-shadow:
+0 20px 40px rgba(214, 51, 132, 0.15);
+}
+
+.artikel-box img {
+width: 100%;
+height: 280px;
+
+object-fit: cover;
+
+transition: 0.5s;
+}
+
+.artikel-box:hover img {
+transform: scale(1.05);
+}
+
+.artikel-content {
+padding: 30px;
+}
+
+.artikel-content h3 {
+font-size: 24px;
+
+font-weight: 700;
+
+color: #222;
+
+line-height: 1.5;
+
+margin-bottom: 15px;
+}
+
+.artikel-content p {
+color: #666;
+
+line-height: 1.8;
+
+margin-bottom: 25px;
+}
+
+.btn-article {
+display: inline-block;
+
+text-decoration: none;
+
+background: #d63384;
+color: white;
+
+padding: 12px 25px;
+
+border-radius: 50px;
+
+font-weight: 600;
+
+transition: 0.3s;
+}
+
+.btn-article:hover {
+background: #b6256f;
+transform: translateY(-3px);
+}
+
+/* =====================================================
+INFOGRAFIS SECTION
+===================================================== */
+
+.infografis-section {
+padding: 100px 8%;
+background: #fff8fc;
+}
+
+.infografis-grid {
+display: grid;
+
+grid-template-columns:
+repeat(auto-fit, minmax(280px, 1fr));
+
+gap: 30px;
+}
+
+.info-card {
+background: white;
+
+border-radius: 25px;
+
+overflow: hidden;
+
+text-align: center;
+
+box-shadow:
+0 8px 25px rgba(0, 0, 0, 0.08);
+
+transition: 0.4s;
+}
+
+.info-card:hover {
+transform: translateY(-8px);
+
+box-shadow:
+0 15px 35px rgba(214, 51, 132, 0.15);
+}
+
+.info-card img {
+width: 100%;
+height: 220px;
+
+object-fit: cover;
+
+transition: 0.5s;
+}
+
+.info-card:hover img {
+transform: scale(1.05);
+}
+
+.info-card h4 {
+padding: 20px;
+
+color: #333;
+
+font-size: 20px;
+font-weight: 700;
+
+line-height: 1.5;
+}
+
+/* =====================================================
+VIDEO SECTION MODERN
+===================================================== */
+
+.video-section {
+padding: 110px 8%;
+text-align: center;
+
+background:
+linear-gradient(
+135deg,
+#ffffff 0%,
+#fff2f8 100%
+);
+}
+
+.video-section h2 {
+font-size: 42px;
+font-weight: 700;
+
+color: #222;
+
+margin-bottom: 20px;
+}
+
+.video-section p {
+max-width: 700px;
+
+margin: auto auto 50px;
+
+color: #666;
+
+line-height: 1.8;
+
+font-size: 17px;
+}
+
+.video-container {
+display: flex;
+justify-content: center;
+}
+
+.video-container iframe {
+width: 100%;
+max-width: 900px;
+
+height: 500px;
+
+border: none;
+
+border-radius: 30px;
+
+box-shadow:
+0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* =====================================================
+QUIZ INTERAKTIF
+===================================================== */
+
+.quiz-section {
+padding: 100px 8%;
+background: #ffffff;
+}
+
+.quiz-card {
+max-width: 850px;
+
+margin: auto;
+
+background: white;
+
+border-radius: 30px;
+
+padding: 50px;
+
+text-align: center;
+
+box-shadow:
+0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.quiz-card h3 {
+font-size: 30px;
+
+color: #222;
+
+margin-bottom: 40px;
+
+line-height: 1.5;
+}
+
+.quiz-options {
+display: flex;
+justify-content: center;
+gap: 25px;
+}
+
+.quiz-options button {
+border: none;
+
+padding: 16px 40px;
+
+border-radius: 50px;
+
+background: #d63384;
+
+color: white;
+
+font-size: 17px;
+font-weight: 600;
+
+cursor: pointer;
+
+transition: 0.3s;
+}
+
+.quiz-options button:hover {
+background: #b6256f;
+transform: translateY(-4px);
+}
+
+/* =====================================================
+ANIMASI UMUM
+===================================================== */
+
+.info-card,
+.artikel-box,
+.quiz-card {
+animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+from {
+opacity: 0;
+transform: translateY(25px);
+}
+
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+/* =====================================================
+TESTIMONI SECTION
+===================================================== */
+
+.testimoni-section {
+padding: 100px 8%;
+background: #fff8fc;
+}
+
+.testimoni-grid {
+display: grid;
+
+grid-template-columns:
+repeat(auto-fit, minmax(300px, 1fr));
+
+gap: 35px;
+}
+
+.testi-card {
+background: white;
+
+padding: 35px;
+
+border-radius: 25px;
+
+text-align: center;
+
+box-shadow:
+0 10px 30px rgba(0, 0, 0, 0.08);
+
+transition: 0.4s;
+}
+
+.testi-card:hover {
+transform: translateY(-8px);
+
+box-shadow:
+0 20px 40px rgba(214, 51, 132, 0.15);
+}
+
+.testi-image {
+margin-bottom: 20px;
+}
+
+.testi-image img {
+width: 90px;
+height: 90px;
+
+border-radius: 50%;
+
+object-fit: cover;
+
+border: 4px solid #ffd6e7;
+}
+
+.testi-card p {
+color: #555;
+
+line-height: 1.8;
+
+margin-bottom: 20px;
+
+font-style: italic;
+}
+
+.testi-card h4 {
+color: #d63384;
+
+font-size: 18px;
+font-weight: 700;
+}
+
+/* =====================================================
+FAQ SECTION
+===================================================== */
+
+.faq-section {
+padding: 100px 8%;
+background: #ffffff;
+}
+
+.faq-container {
+max-width: 900px;
+margin: auto;
+}
+
+.faq-container details {
+background: white;
+
+margin-bottom: 18px;
+
+border-radius: 18px;
+
+overflow: hidden;
+
+box-shadow:
+0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.faq-container summary {
+cursor: pointer;
+
+padding: 22px 25px;
+
+font-size: 18px;
+font-weight: 600;
+
+color: #333;
+
+list-style: none;
+}
+
+.faq-container summary::-webkit-details-marker {
+display: none;
+}
+
+.faq-container summary::after {
+content: "+";
+
+float: right;
+
+font-size: 24px;
+
+color: #d63384;
+}
+
+.faq-container details[open] summary::after {
+content: "−";
+}
+
+.faq-container details p {
+padding: 0 25px 25px;
+
+color: #666;
+
+line-height: 1.8;
+}
+
+/* =====================================================
+CTA MODERN
+===================================================== */
+
+.cta-section {
+padding: 120px 8%;
+
+text-align: center;
+
+background:
+linear-gradient(
+135deg,
+#d63384 0%,
+#f06292 100%
+);
+}
+
+.cta-content {
+max-width: 850px;
+margin: auto;
+}
+
+.cta-content h2 {
+color: white;
+
+font-size: 48px;
+font-weight: 800;
+
+margin-bottom: 25px;
+}
+
+.cta-content p {
+color: rgba(255,255,255,0.92);
+
+font-size: 18px;
+
+line-height: 1.9;
+
+margin-bottom: 40px;
+}
+
+.cta-buttons {
+display: flex;
+justify-content: center;
+gap: 20px;
+}
+
+.cta-button {
+background: white;
+color: #d63384;
+
+text-decoration: none;
+
+padding: 15px 35px;
+
+border-radius: 50px;
+
+font-weight: 700;
+
+transition: 0.3s;
+}
+
+.cta-button:hover {
+transform: translateY(-4px);
+}
+
+.cta-button-outline {
+border: 2px solid white;
+
+color: white;
+
+text-decoration: none;
+
+padding: 15px 35px;
+
+border-radius: 50px;
+
+font-weight: 700;
+
+transition: 0.3s;
+}
+
+.cta-button-outline:hover {
+background: white;
+color: #d63384;
+}
+
+/* =====================================================
+RESPONSIVE TABLET
+===================================================== */
+
+@media (max-width: 992px) {
+
+.hero-content {
+flex-direction: column;
+text-align: center;
+}
+
+.hero-text p {
+margin-left: auto;
+margin-right: auto;
+}
+
+.hero-buttons {
+justify-content: center;
+}
+
+.hero-text h1 {
+font-size: 42px;
+}
+
+.video-container iframe {
+height: 420px;
+}
+
+.cta-content h2 {
+font-size: 38px;
+}
+}
+
+/* =====================================================
+RESPONSIVE MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+.hero-edukasi,
+.statistik-section,
+.edukasi,
+.artikel-section,
+.infografis-section,
+.video-section,
+.quiz-section,
+.testimoni-section,
+.faq-section,
+.cta-section {
+padding-left: 20px;
+padding-right: 20px;
+}
+
+.hero-text h1 {
+font-size: 34px;
+}
+
+.hero-text p {
+font-size: 16px;
+}
+
+.section-title h2 {
+font-size: 30px;
+}
+
+.video-container iframe {
+height: 250px;
+border-radius: 20px;
+}
+
+.quiz-card {
+padding: 30px 20px;
+}
+
+.quiz-card h3 {
+font-size: 22px;
+}
+
+.quiz-options {
+flex-direction: column;
+}
+
+.cta-buttons {
+flex-direction: column;
+align-items: center;
+}
+
+.cta-content h2 {
+font-size: 32px;
+}
+
+.cta-content p {
+font-size: 16px;
+}
+}
+
+/* =====================================================
+EXTRA SMALL DEVICE
+===================================================== */
+
+@media (max-width: 480px) {
+
+.hero-text h1 {
+font-size: 28px;
+}
+
+.hero-badge {
+font-size: 12px;
+}
+
+.btn-primary,
+.btn-secondary,
+.cta-button,
+.cta-button-outline {
+width: 100%;
+text-align: center;
+}
+
+.stat-card,
+.quiz-card,
+.testi-card,
+.info-card {
+border-radius: 20px;
+}
+
+.artikel-content h3 {
+font-size: 20px;
+}
+
+.artikel-content p {
+font-size: 14px;
+}
+}
+
+/* =====================================================
+SMOOTH SCROLL
+===================================================== */
+
+html {
+scroll-behavior: smooth;
+}
+
+/* =====================================================
+GLOBAL IMAGE FIX
+===================================================== */
+
+img {
+max-width: 100%;
+display: block;
+}
+
+/* =====================================================
+UTILITY
+===================================================== */
+
+.text-center {
+text-align: center;
+}
+
+.shadow-hover:hover {
+transform: translateY(-5px);
+}
