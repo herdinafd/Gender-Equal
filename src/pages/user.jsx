@@ -463,7 +463,7 @@ const User = () => {
 
         <div className="socials-container">
 
-          <a href="#">
+          <a href="facebook">
 
             <img
               src="/assets/icons-facebook.png"
@@ -473,7 +473,7 @@ const User = () => {
 
           </a>
 
-          <a href="#">
+          <a href="instagram">
 
             <img
               src="/assets/icons-instagram.png"
@@ -483,7 +483,7 @@ const User = () => {
 
           </a>
 
-          <a href="#">
+          <a href="twitter">
 
             <img
               src="/assets/icons-twitter.png"
@@ -493,7 +493,7 @@ const User = () => {
 
           </a>
 
-          <a href="#">
+          <a href="youtube">
 
             <img
               src="/assets/icons-youtube.png"
@@ -509,9 +509,9 @@ const User = () => {
 
           <a href="/tentangkami">Tentang Kami</a>
 
-          <a href="#">FAQ</a>
+          <a href="FAQ">FAQ</a>
 
-          <a href="#">Hubungi Kami</a>
+          <a href="Hubungi Kami">Hubungi Kami</a>
 
         </div>
 
